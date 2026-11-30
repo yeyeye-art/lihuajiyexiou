@@ -10,10 +10,10 @@ export const PatternDetailModal: React.FC<{ pattern: Pattern; onClose: () => voi
   return (
     <div>
       <h2>{p.title}</h2>
-      <img className="image-fit" src={resolveAsset(p.image)} alt={p.title} />
+      {p.image && <img className="image-fit" src={resolveAsset(p.image)} alt={p.title} />}
       <p>{p.description || ''}</p>
       <p>
-        {p.region} · {p.source || ''} · {p.license || ''}
+        {p.region} · {p.source || p.sourceName || ''} · {p.license || ''}
       </p>
       <p>作者：{p.author || '请查看原始出处'}</p>
       <div className="row">
@@ -23,17 +23,17 @@ export const PatternDetailModal: React.FC<{ pattern: Pattern; onClose: () => voi
         <a className="btn" href={safeLink(p.licenseUrl)} target="_blank" rel="noopener noreferrer">
           使用许可
         </a>
-        <a
+        {p.collection === 'teaching' ? <a className="btn primary" href={resolveAsset(p.image)} download>下载教学 SVG</a> : p.collection !== 'world' && <a
           className="btn primary"
           href={`#create/${encodeURIComponent(p.id)}`}
           onClick={onClose}
         >
           以此纹样练习转稿
-        </a>
+        </a>}
       </div>
-      <p className="small">本站展示图片来自馆方开放资源；使用与改编请遵守原始许可。</p>
+      <p className="small">{p.collection === 'teaching' ? '本图为项目独立教学重绘，请参阅原始藏品和使用许可。' : '请查阅馆方原始出处及使用许可。'}</p>
 
-      {p.batch && (
+      {p.batch && p.collection !== 'world' && (
         <details className="pattern-source-details">
           <summary>纹样资料与取样建议</summary>
           <p>原作名称：{p.originalTitle}</p>
@@ -77,7 +77,7 @@ export const PatternCard: React.FC<{ pattern: Pattern }> = ({ pattern: p }) => {
 
   return (
     <button className="card card-image" data-pattern={p.id} onClick={handleClick}>
-      <div className="pattern-img-wrap">
+      {p.thumbnail && <div className="pattern-img-wrap">
         {!loaded && <div className="img-skeleton shimmer" />}
         <img
           src={resolveAsset(p.thumbnail)}
@@ -89,12 +89,12 @@ export const PatternCard: React.FC<{ pattern: Pattern }> = ({ pattern: p }) => {
           className={loaded ? 'loaded' : 'loading'}
           onLoad={() => setLoaded(true)}
         />
-      </div>
+      </div>}
       <div className="card-body">
         <h3>{p.title}</h3>
         <p className="sub">
           {p.region} ·{' '}
-          {p.sourcePlatform === 'The Met'
+          {p.collection === 'world' ? '馆藏原作参考' : p.collection === 'teaching' ? '独立教学 SVG' : p.sourcePlatform === 'The Met'
             ? 'The Met · 精选馆藏参考'
             : p.collection === 'basic'
             ? '简易'

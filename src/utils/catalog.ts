@@ -44,3 +44,31 @@ export async function loadPatterns(): Promise<Pattern[]> {
 export function loadProducts() {
   return loadCatalog<Product[]>('products');
 }
+
+
+type Supplement = Omit<Pattern, 'culture' | 'thumbnail' | 'image'> & {
+  culture: string;
+  image?: string;
+};
+
+export async function loadSearchCatalog(): Promise<Pattern[]> {
+  const files = ['world-motifs', 'world-motifs-aic', 'world-motifs-cma', 'world-motifs-cma-expansion', 'basic-elements-v1'];
+  const [patterns, archives] = await Promise.all([
+    loadPatterns(),
+    Promise.all(files.map(name => loadCatalog<{ records: Supplement[] }>(name))),
+  ]);
+  return patterns.concat(archives.flatMap(({ records }) => records.map(row => ({
+    ...row,
+    collection: row.collection === 'world' ? 'world' : 'teaching',
+    culture: [row.culture],
+    image: row.image || '',
+    thumbnail: row.image || '',
+  }))));
+}
+
+export function matchesPattern(p: Pattern, query: string) {
+  return [p.id, p.title, p.originalTitle, p.region, p.description, p.source, p.sourceName,
+    p.sourcePlatform, p.museumObjectId, p.museumObjectTitle, p.accession, p.date, p.period,
+    p.technique, p.batch, p.searchTerms, ...(p.tags || [])]
+    .join(' ').toLowerCase().includes(query.trim().toLowerCase());
+}
