@@ -4,7 +4,8 @@ import {navigate,pageNames} from '../utils/router';
 import {destinations,destinationName,pageHelp,guideAnswer,tours,quietPage,type TourId,type Help} from '../features/libao/guide';
 import {queueQuestion,handoffEvent} from '../features/libao/handoff';
 import {readConversation} from '../features/xiaoli/session';
-import {LibaoAvatar} from './LibaoAvatar';
+import {LibaoPreview} from './LibaoAvatar';
+import {resolveAsset} from '../utils/config';
 import {LibaoVoice} from './LibaoVoice';
 import '../styles/libao.css';
 
@@ -100,11 +101,12 @@ export function LibaoGuide({page,param}:{page:string;param:string}){
       <form onSubmit={event=>{event.preventDefault();if(input.trim())setReply(guideAnswer(input,page,param,reply));}}><label htmlFor="libao-question">告诉梨宝你想做什么</label><div className="libao-input"><input id="libao-question" maxLength={500} value={input} onChange={event=>setInput(event.target.value)} placeholder="比如：图片在哪里上传"/><button type="submit" disabled={!input.trim()}>找入口</button></div></form>
       <LibaoVoice text={answer.text} onTranscript={text=>{setInput(text);panel.current?.querySelector<HTMLInputElement>('#libao-question')?.focus();}}/>
       <details className="libao-directory"><summary>每一页有什么</summary><nav aria-label="梨宝网站入口">{destinations.map(item=><a href={item.href} key={item.page} onClick={()=>setOpen(false)}><strong>{destinationName(item)}</strong><small>{item.description}</small></a>)}</nav></details>
+      {!compact&&<LibaoPreview/>}
       <div className="libao-settings"><button onClick={()=>setReply(currentHelp)}>这一页怎么用</button><button aria-pressed={muted} onClick={quiet}>{muted?'恢复梨宝形象':'免打扰 · 收起形象'}</button></div>
       {notice&&<p role="status" className="libao-note">{notice}</p>}<p className="libao-note">文字指路在本机完成。选择后才开始导览或录音；游戏和相机体验时隐藏。迎宾与免打扰偏好只存在本机。</p>
     </section>}
     <button type="button" className="libao-launcher" ref={launcher} aria-expanded={open} aria-controls="libao-panel" aria-label={open?'收起梨宝导览':'打开梨宝导览'} onClick={()=>{dismissWelcome();setOpen(value=>!value);}}>
-      {!compact&&visible&&<LibaoAvatar/>}<span>梨宝带路</span>
+      {!compact&&visible&&<img className="libao-portrait" src={resolveAsset('assets/models/libao-avatar.webp')} width="64" height="76" alt=""/>}<span>梨宝带路</span>
     </button>
   </div>;
 }

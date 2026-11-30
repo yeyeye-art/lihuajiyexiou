@@ -14,6 +14,8 @@ with sync_playwright() as p:
  b=p.chromium.launch(executable_path=args.browser,headless=True,args=['--enable-unsafe-swiftshader'])
  page=b.new_page(viewport={'width':1440,'height':1000},service_workers='block',reduced_motion='reduce');page.set_default_timeout(30000)
  page.on('pageerror',lambda e:errors.append(str(e)))
+ model_requests=[]
+ page.on('request',lambda req: model_requests.append(req.url) if req.url.split('?')[0].endswith('/libao.glb') else None)
  page.goto(base,wait_until='domcontentloaded',timeout=90000)
  page.locator('.hero-cta').wait_for(timeout=60000)
  page.get_by_role('button',name='打开梨宝导览',exact=True).wait_for()
@@ -21,6 +23,11 @@ with sync_playwright() as p:
  page.get_by_role('button',name='打开梨宝导览',exact=True).click()
  page.get_by_role('button',name='第一次逛梨花季',exact=False).wait_for()
  page.screenshot(path=str(out/'desktop-panel.png'),full_page=True)
+ assert model_requests==[]
+ page.get_by_role('button',name='看 3D 梨宝',exact=True).click()
+ page.locator('.libao-avatar[data-status=ready]').wait_for()
+ assert len(model_requests)==1
+ page.get_by_role('button',name='收起 3D 梨宝',exact=True).click()
  page.get_by_role('button',name='第一次逛梨花季',exact=False).click()
  page.wait_for_function("document.querySelector('.driver-popover-title')?.textContent.includes('1/4')")
  page.screenshot(path=str(out/'visit-step1.png'),full_page=True)
