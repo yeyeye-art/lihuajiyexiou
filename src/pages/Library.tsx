@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
-import { useApp } from '../context/AppContext';
+import { loadSearchCatalog, matchesPattern } from '../utils/catalog';
 import { PageTitle } from '../components/PageTitle';
 import { PatternCard } from '../components/PatternCard';
 import type { Pattern } from '../types';
@@ -19,7 +19,9 @@ const QUICK_CHIPS = [
 ];
 
 export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
-  const { patterns, ensurePatternsLoaded } = useApp();
+  const [patterns, setPatterns] = useState<Pattern[]>([]);
+  const [error, setError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const [q, setQ] = useState(initialQuery);
   const [kind, setKind] = useState('');
   const [region, setRegion] = useState('');
@@ -29,8 +31,14 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
   const paginationRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    ensurePatternsLoaded().finally(() => setLoading(false));
-  }, [ensurePatternsLoaded]);
+    let active = true;
+    setLoading(true);
+    setError(false);
+    loadSearchCatalog().then(rows => { if (active) setPatterns(rows); })
+      .catch(() => { if (active) setError(true); })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [attempt]);
 
   useEffect(() => {
     if (initialQuery) {
@@ -79,25 +87,7 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
         if (kind && p.collection !== kind) return false;
         if (region && p.region !== region) return false;
         if (!query) return true;
-        const searchCorpus = [
-          p.title,
-          p.originalTitle,
-          p.region,
-          p.description,
-          p.source,
-          p.sourcePlatform,
-          p.museumObjectId,
-          p.museumObjectTitle,
-          p.accession,
-          p.date,
-          p.technique,
-          p.batch,
-          p.searchTerms,
-          JSON.stringify(p.tags || []),
-        ]
-          .join(' ')
-          .toLowerCase();
-        return searchCorpus.includes(query);
+        return matchesPattern(p, query);
       })
       .sort((a, b) => {
         const featDiff = Number(Boolean(b.featured)) - Number(Boolean(a.featured));
@@ -146,10 +136,10 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
     <>
       <PageTitle
         title="灵感图录 · 祥云纹样库"
-        sub={`${patterns.length}份传统纹样，${basicCount}份简易练习与${archiveCount}份复杂参考。沿着花鸟、人物与几何，走近九个文化地区。`}
+        sub={loading ? "正在载入图录…" : error ? "图录暂时无法载入" : `共${patterns.length}条 · 传统纹样 ${basicCount + archiveCount} 份 · 馆藏原作参考 ${patterns.filter(p => p.collection === "world").length} 件 · 独立教学 SVG ${patterns.filter(p => p.collection === "teaching").length} 件`}
       />
 
-      {/* Quick Filter Chips */}
+      {error && <button onClick={() => setAttempt(n => n + 1)}>重新载入图录</button>}
       <div className="quick-chips" role="tablist" aria-label="快捷题材分类">
         {QUICK_CHIPS.map((chip) => (
           <button
@@ -191,6 +181,8 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
             <option value="">全部</option>
             <option value="basic">简易{basicCount}份</option>
             <option value="archive">复杂{archiveCount}份</option>
+            <option value="world">馆藏原作参考</option>
+            <option value="teaching">独立教学 SVG</option>
           </select>
         </label>
         <label>
@@ -238,7 +230,7 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
         </div>
       )}
 
-      {visibleItems.length === 0 && !loading && (
+      {visibleItems.length === 0 && !error && !loading && (
         <p className="empty">没有匹配结果，请换个关键词。</p>
       )}
 

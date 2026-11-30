@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useApp } from '../context/AppContext';
+import { loadSearchCatalog, loadProducts, matchesPattern } from '../utils/catalog';
 import { PageTitle } from '../components/PageTitle';
 import { PatternCard } from '../components/PatternCard';
 import { ProductCard } from '../components/ProductCard';
@@ -12,7 +12,6 @@ interface SearchProps {
 }
 
 export const Search: React.FC<SearchProps> = ({ query = '' }) => {
-  const { patterns, products, ensurePatternsLoaded, ensureProductsLoaded } = useApp();
   const [matchedPatterns, setMatchedPatterns] = useState<Pattern[]>([]);
   const [matchedProducts, setMatchedProducts] = useState<Product[]>([]);
   const [officialKnowledge, setOfficialKnowledge] = useState<SuxiuKnowledgeItem[]>([]);
@@ -23,10 +22,7 @@ export const Search: React.FC<SearchProps> = ({ query = '' }) => {
   const [digitalTools, setDigitalTools] = useState<any[]>([]);
   const [loading, setLoading] = useState(false);
 
-  useEffect(() => {
-    ensurePatternsLoaded();
-    ensureProductsLoaded();
-  }, [ensurePatternsLoaded, ensureProductsLoaded]);
+
 
   useEffect(() => {
     const q = query.trim().toLowerCase();
@@ -44,8 +40,8 @@ export const Search: React.FC<SearchProps> = ({ query = '' }) => {
     setLoading(true);
 
     Promise.all([
-      ensurePatternsLoaded(),
-      ensureProductsLoaded(),
+      loadSearchCatalog(),
+      loadProducts(),
       import('../assets-proxy/suxiu-store.js'),
       import('../assets-proxy/knowledge-store.js'),
       import('../assets-proxy/stitch-video-store.js'),
@@ -57,27 +53,7 @@ export const Search: React.FC<SearchProps> = ({ query = '' }) => {
         toolsModule.ensureDigitalToolsStyles?.();
 
         const pMatches = pList
-          .filter((p) =>
-            [
-              p.title,
-              p.originalTitle,
-              p.region,
-              p.description,
-              p.source,
-              p.sourcePlatform,
-              p.museumObjectId,
-              p.museumObjectTitle,
-              p.accession,
-              p.date,
-              p.technique,
-              p.batch,
-              p.searchTerms,
-              JSON.stringify(p.tags || []),
-            ]
-              .join(' ')
-              .toLowerCase()
-              .includes(q)
-          )
+          .filter(p => matchesPattern(p, q))
           .sort(
             (a, b) =>
               Number(Boolean(b.featured)) - Number(Boolean(a.featured)) ||
@@ -108,7 +84,7 @@ export const Search: React.FC<SearchProps> = ({ query = '' }) => {
       })
       .catch(console.error)
       .finally(() => setLoading(false));
-  }, [query, ensurePatternsLoaded, ensureProductsLoaded]);
+  }, [query]);
 
   const q = query.trim().toLowerCase();
   const learningTerms = ['学习路径', '套针学习', '滚针学习', '今日学一针'];
