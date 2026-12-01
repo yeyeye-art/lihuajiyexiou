@@ -321,3 +321,4 @@ nav a:hover {
 }
 
 .restored-section { min-width: 0; max-width: 100%; }
+.teaching-study{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.teaching-study section{min-width:0}.teaching-study img{width:100%;height:clamp(9rem,24vw,16rem);object-fit:contain;background:#f8f6ef}.teaching-study h4{margin:.75rem 0 .25rem}.teaching-study p{overflow-wrap:anywhere}@media(max-width:600px){.teaching-study{grid-template-columns:1fr}}

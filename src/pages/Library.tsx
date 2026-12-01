@@ -24,6 +24,8 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
   const [attempt, setAttempt] = useState(0);
   const [q, setQ] = useState(initialQuery);
   const [kind, setKind] = useState('');
+  const [designTerm, setDesignTerm] = useState('');
+  const [studyDate, setStudyDate] = useState('');
   const [region, setRegion] = useState('');
   const [activeChip, setActiveChip] = useState('all');
   const [page, setPage] = useState(1);
@@ -62,6 +64,7 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
   );
 
   const handleChipClick = (chip: (typeof QUICK_CHIPS)[0]) => {
+    setStudyDate(''); setDesignTerm('');
     setActiveChip(chip.id);
     setPage(1);
 
@@ -85,6 +88,8 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
     return patterns
       .filter((p) => {
         if (kind && p.collection !== kind) return false;
+        if (kind === 'teaching' && designTerm && !p.study?.designTerms.includes(designTerm)) return false;
+        if (kind === 'teaching' && studyDate && p.study?.dateLabel !== studyDate) return false;
         if (region && p.region !== region) return false;
         if (!query) return true;
         return matchesPattern(p, query);
@@ -94,7 +99,7 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
         if (featDiff !== 0) return featDiff;
         return (b.sortWeight || 0) - (a.sortWeight || 0);
       });
-  }, [patterns, q, kind, region]);
+  }, [patterns, q, kind, region, studyDate, designTerm]);
 
   const pageSize = 24;
   const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
@@ -174,6 +179,7 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
             value={kind}
             onChange={(e) => {
               setKind(e.target.value);
+              setStudyDate(''); setDesignTerm('');
               setActiveChip('all');
               setPage(1);
             }}
@@ -185,6 +191,18 @@ export const Library: React.FC<LibraryProps> = ({ initialQuery = '' }) => {
             <option value="teaching">独立教学 SVG</option>
           </select>
         </label>
+        {kind === 'teaching' && <label>原件年代（馆方断代）
+          <select value={studyDate} onChange={e => {setStudyDate(e.target.value); setPage(1);}}>
+            <option value="">全部原件年代</option>
+            {Array.from(new Set(patterns.flatMap(p => p.study ? [p.study.dateLabel] : []))).map(d => <option key={d}>{d}</option>)}
+          </select>
+        </label>}
+        {kind === 'teaching' && <label>设计联想词
+          <select value={designTerm} onChange={e => {setDesignTerm(e.target.value); setPage(1);}}>
+            <option value="">全部设计联想</option>
+            {Array.from(new Set(patterns.flatMap(p => p.study?.designTerms || []))).sort((a,b) => a.localeCompare(b, 'zh')).map(t => <option key={t}>{t}</option>)}
+          </select>
+        </label>}
         <label>
           文化地区
           <select

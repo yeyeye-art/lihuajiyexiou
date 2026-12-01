@@ -69,6 +69,6 @@ export async function loadSearchCatalog(): Promise<Pattern[]> {
 export function matchesPattern(p: Pattern, query: string) {
   return [p.id, p.title, p.originalTitle, p.region, p.description, p.source, p.sourceName,
     p.sourcePlatform, p.museumObjectId, p.museumObjectTitle, p.accession, p.date, p.period,
-    p.technique, p.batch, p.searchTerms, ...(p.tags || [])]
+    p.study?.objectLabel, p.study?.dateLabel, p.study?.medium, ...(p.study?.designTerms || []), p.technique, p.batch, p.searchTerms, ...(p.tags || [])]
     .join(' ').toLowerCase().includes(query.trim().toLowerCase());
 }

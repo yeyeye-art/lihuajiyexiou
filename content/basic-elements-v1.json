@@ -1,7 +1,7 @@
 {
   "version": 1,
   "batch": "basic-elements-editorial-study-20261020",
-  "updated": "2026-10-20",
+  "updated": "2026-12-01",
   "type": "independent-educational-vector-studies",
   "editorialNote": "22件有官方馆藏出处的独立SVG教学矢量简化示意；不表示对原作图案的精确裁切或历史复原。源藏品文化、视觉吻合度仍需逐件策展复核，尤其跨文化及原住民资料。",
   "records": [
@@ -32,11 +32,10 @@
       "semanticScope": "元素仅供学习与二次设计；不推定吉祥寓意或跨文化通用象征",
       "designReferenceOnly": true,
       "historicalOriginCertified": false,
-      "searchTerms": "莲花 莲瓣 宋元 绣瓣",
+      "searchTerms": "莲花 莲瓣 绣瓣",
       "tags": [
         "莲花",
         "莲瓣",
-        "宋元",
         "绣瓣"
       ],
       "rotationReady": true,
@@ -53,7 +52,23 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Covered Jar with Carved Lotus Petals",
+      "technique": "Glazed stoneware",
+      "study": {
+        "dateLabel": "北朝，公元386–581年",
+        "medium": "施釉炻器",
+        "redraw": "把罐肩和盖面的层叠莲瓣缩为一枚尖瓣，用中轴和一条横弧提示鼓起的瓣面。",
+        "practice": "沿中轴折叠纸样，检查左右轮廓能否重合，再用两档线色区分瓣尖和瓣腹。",
+        "designTerms": [
+          "瓣尖",
+          "中轴",
+          "弧线"
+        ],
+        "objectLabel": "刻莲瓣纹带盖罐",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/2017.16/2017.16_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-cn-lotus-bloom",
@@ -103,7 +118,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Bowl with Carved Lotus Design",
+      "technique": "Stoneware with pale green (celadon) glaze",
+      "study": {
+        "dateLabel": "南宋至元，12–14世纪",
+        "medium": "青釉炻器",
+        "redraw": "将碗上的莲花题材画成中央尖瓣、左右侧瓣和一个圆形花心。",
+        "practice": "先标出花心和瓣根，再从中心向两侧临摹，比较三瓣的宽窄。",
+        "designTerms": [
+          "对称",
+          "花心"
+        ],
+        "objectLabel": "刻莲花纹碗",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/2020.181/2020.181_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-kr-single-crane",
@@ -152,7 +182,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Rank Badge with Single Crane Motif",
+      "technique": "Silk, satin damask weave; silk thread embroidery",
+      "study": {
+        "dateLabel": "19世纪",
+        "medium": "丝质缎纹织物、丝线刺绣",
+        "redraw": "从补子上的单鹤题材取长喙、弯颈与细腿，羽毛收成一条翼线。",
+        "practice": "单独描出颈部的两条曲线，缩小纸样后观察两线还能否分清。",
+        "designTerms": [
+          "剪影",
+          "留白"
+        ],
+        "objectLabel": "单鹤纹补子",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/2019.78.1/2019.78.1_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-kr-bird-sprig",
@@ -201,7 +246,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Jar with Bird and Flower Decoration",
+      "technique": "stoneware with underglaze blue designs",
+      "study": {
+        "dateLabel": "18世纪",
+        "medium": "釉下青花炻器",
+        "redraw": "将罐上的花鸟题材整理成侧身鸟、一段横枝和两处小枝。",
+        "practice": "先画枝条，再定位两只脚与枝条的交点，最后补鸟身。",
+        "designTerms": [
+          "栖枝",
+          "交点"
+        ],
+        "objectLabel": "花鸟纹罐",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1985.19/1985.19_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-ph-lace-loop",
@@ -250,7 +310,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Lace Border",
+      "technique": "Plain weave piña cloth: needle lace and embroidery",
+      "study": {
+        "dateLabel": "19世纪",
+        "medium": "菠萝叶纤维平纹布、针制蕾丝和刺绣",
+        "redraw": "将边饰组织成两条基线、上下环弧和中间的圆孔。",
+        "practice": "并排描两组环弧，检查接缝处的节距和开口大小。",
+        "designTerms": [
+          "环形",
+          "重复"
+        ],
+        "objectLabel": "蕾丝边饰",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1928.11/1928.11_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-in-scroll-vine",
@@ -299,7 +374,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Scrolling Floral Vines (verso)",
+      "technique": "Gum tempera and gold on paper",
+      "study": {
+        "dateLabel": "1755年",
+        "medium": "纸本胶彩与金",
+        "redraw": "以向内回旋的主藤连接两条侧枝，把叶片缩成尖叶轮廓。",
+        "practice": "从主藤末端向内描线，标出转弯最紧的位置，再叠加侧枝。",
+        "designTerms": [
+          "旋转",
+          "分枝"
+        ],
+        "objectLabel": "卷枝花藤（背面）",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/2013.343.b/2013.343.b_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-np-lotus-stem",
@@ -348,7 +438,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Avalokitesvara Padmapani:  Bodhisattva of Mercy Bearing a Lotus",
+      "technique": "bronze with gilding, pigment, and semiprecious stones",
+      "study": {
+        "dateLabel": "约11世纪",
+        "medium": "鎏金青铜、颜料与半宝石",
+        "redraw": "选取持莲题材，只画莲花和细长花茎，省去人物与装饰。",
+        "practice": "先找花茎的方向，再围绕它安排左右花瓣，比较上重下轻的效果。",
+        "designTerms": [
+          "花茎",
+          "平衡"
+        ],
+        "objectLabel": "持莲观音像",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1976.3/1976.3_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-gd-fish-silhouette",
@@ -397,7 +502,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Painted Bowl with Fish and Lotus Design",
+      "technique": "Terracotta with black pigment",
+      "study": {
+        "dateLabel": "5世纪",
+        "medium": "陶胎、黑色颜料",
+        "redraw": "围绕碗上的鱼题材，用两段弧线构成鱼身，以三角形概括鱼尾。",
+        "practice": "分别描鱼身和鱼尾，缩小图样后检查尾根是否仍清楚。",
+        "designTerms": [
+          "轮廓",
+          "三角尾"
+        ],
+        "objectLabel": "鱼莲纹彩绘碗",
+        "verifiedImage": "https://www.artic.edu/iiif/2/82d1cfde-b339-5748-1f0a-f9f268dd2fd9/full/400,/0/default.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-iq-diamond",
@@ -446,7 +566,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Fragment with diamond pattern",
+      "technique": "plain weave, brocaded: silk",
+      "study": {
+        "dateLabel": "9世纪",
+        "medium": "丝质平纹地起花织物",
+        "redraw": "用三圈共心菱形和一个圆点概括层层内收的几何结构。",
+        "practice": "先标中心与四个顶点，再画三圈，在轴线上比较各圈间距。",
+        "designTerms": [
+          "套叠",
+          "中心"
+        ],
+        "objectLabel": "菱纹织物残片",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1950.351/1950.351_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-sy-eightstar",
@@ -495,7 +630,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Textile Fragment with Portions of Eight-Pointed Star and Birds",
+      "technique": "silk: lampas weave",
+      "study": {
+        "dateLabel": "11–12世纪",
+        "medium": "丝质兰帕斯织物",
+        "redraw": "馆方题名记载八角星与鸟。教学线稿改画两圈六尖折线，省去鸟形，用来观察套叠与放射。",
+        "practice": "沿每圈逐个标出实际尖角，再与馆图对照，记录角数和转向的差别。",
+        "designTerms": [
+          "放射",
+          "套叠"
+        ],
+        "objectLabel": "八角星与鸟纹织物残片",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1983.126/1983.126_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-sy-palmette",
@@ -544,7 +694,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Fragment of a Segmentum with Palmette Tree",
+      "technique": "compound twill, silk",
+      "study": {
+        "dateLabel": "7–8世纪",
+        "medium": "丝质复合斜纹织物",
+        "redraw": "将棕榈叶式树纹概括为一条中轴、长叶外框和成对的侧叶。",
+        "practice": "先描半边侧叶，镜像到另一侧，再比较叶间留白。",
+        "designTerms": [
+          "轴对称",
+          "侧叶"
+        ],
+        "objectLabel": "棕榈叶式树纹饰片",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1983.249/1983.249_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-ir-lion-profile",
@@ -593,7 +758,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Fragment with gold leaf lions",
+      "technique": "Silk warp and cotton weft (mulham): plain weave; gold leaf, block printed",
+      "study": {
+        "dateLabel": "11–12世纪",
+        "medium": "丝经棉纬平纹织物、木版印金箔",
+        "redraw": "用一条侧身外形概括金狮，尾、鬃部和足端以短线交代。",
+        "practice": "先遮住内部线条，只看剪影能否辨认；再补眼睛与尾部。",
+        "designTerms": [
+          "剪影",
+          "弯尾"
+        ],
+        "objectLabel": "金箔狮纹织物残片",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1950.558/1950.558_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-eg-grape-leaf",
@@ -642,7 +822,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Grape Leaf from a Curtain",
+      "technique": "weft-faced plain weave with tapestry weave and supplementary weft wrapping; undyed linen and dyed wool",
+      "study": {
+        "dateLabel": "5–6世纪",
+        "medium": "亚麻与染色羊毛，挂毯织及绕纬",
+        "redraw": "把帘上的葡萄叶概括成带缺口的叶缘、一条主脉和四条侧脉。",
+        "practice": "先描主脉，再交替加左右侧脉，留出叶缘尖角处的空隙。",
+        "designTerms": [
+          "叶脉",
+          "缺口"
+        ],
+        "objectLabel": "帘上葡萄叶饰",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1983.262.a/1983.262.a_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-eg-diamond-border",
@@ -691,7 +886,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Fragment of linen damask with diamond designs in bands",
+      "technique": "lozenge twill with areas of weft floats: linen",
+      "study": {
+        "dateLabel": "可能为11世纪",
+        "medium": "亚麻，菱形斜纹和浮纬",
+        "redraw": "用两条平行边界夹住横向相接的菱形，菱心各留短横线。",
+        "practice": "复制两枚相邻单位，对齐中轴，检查接头是否出现双线。",
+        "designTerms": [
+          "重复",
+          "节距"
+        ],
+        "objectLabel": "带状菱纹亚麻织物残片",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1930.90/1930.90_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-it-tendril",
@@ -740,7 +950,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Fragment with a Floral (tendril) Motif",
+      "technique": "Bleached and blue dyed linen (est.): needle lace, filet/lacis (knotted ground and darned in one and two directions)",
+      "study": {
+        "dateLabel": "16–17世纪",
+        "medium": "漂白和蓝染亚麻（馆方推定），网眼针绣",
+        "redraw": "将花枝化为卷曲主线、分叉小枝与一片悬垂叶。",
+        "practice": "先描主线，再逐枝添加；在交汇处留出能辨认枝向的空隙。",
+        "designTerms": [
+          "回旋",
+          "分叉"
+        ],
+        "objectLabel": "卷枝花纹残片",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1920.1126/1920.1126_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-es-palmette-arch",
@@ -789,7 +1014,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Fragment with palmette arches with Alhambra wall pattern",
+      "technique": "Silk and gilt-metal thread: lampas weave",
+      "study": {
+        "dateLabel": "14世纪",
+        "medium": "丝与鎏金金属线，兰帕斯织",
+        "redraw": "保留相邻两拱的轮廓，各拱内以一枚细长叶形提示棕榈叶式装饰。",
+        "practice": "先标两拱的起止点和共用交点，再比较左右拱高。",
+        "designTerms": [
+          "拱形",
+          "成对"
+        ],
+        "objectLabel": "棕榈叶式拱纹残片",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1939.35/1939.35_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-fr-flower",
@@ -838,7 +1078,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Fragment with Floral Design on a Silver Ground",
+      "technique": "Droguets Lisèrés; silk",
+      "study": {
+        "dateLabel": "18世纪",
+        "medium": "丝织物，Droguets Lisèrés 织法",
+        "redraw": "将花形画成围绕圆心旋转的四瓣，花心以两个同心圆表示。",
+        "practice": "先排四个瓣尖，再连外缘；转动纸样检查花瓣的旋向。",
+        "designTerms": [
+          "旋转",
+          "四瓣"
+        ],
+        "objectLabel": "银地花纹织物残片",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1915.672/1915.672_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-es-star-cross",
@@ -887,7 +1142,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Taqueté fragment with star and cross pattern",
+      "technique": "taqueté: silk and gold thread",
+      "study": {
+        "dateLabel": "13世纪",
+        "medium": "丝线与金线，taqueté 织法",
+        "redraw": "将星与十字叠在同一中心，分别保留尖角外形与直角台阶。",
+        "practice": "用两种颜色分别描星形和十字，辨认共有中心与各自边界。",
+        "designTerms": [
+          "叠形",
+          "直角"
+        ],
+        "objectLabel": "星纹与十字纹织物残片",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1927.380/1927.380_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-gh-fish-weight",
@@ -936,7 +1206,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Gold Weight (abrammuo): Fish",
+      "technique": "Copper alloy",
+      "study": {
+        "dateLabel": "19世纪",
+        "medium": "铜合金",
+        "redraw": "从鱼形称金砝码取梭形鱼身、三角尾和圆眼，以弧线提示身体分区。",
+        "practice": "先描鱼身与尾根的连接，再加眼和分区线，比较粗细两版的可读性。",
+        "designTerms": [
+          "梭形",
+          "弧线"
+        ],
+        "objectLabel": "鱼形称金砝码",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1961.399/1961.399_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-gh-geometric-weight",
@@ -985,7 +1270,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Gold Weight (abrammuo): Geometric Form",
+      "technique": "Copper alloy",
+      "study": {
+        "dateLabel": "19世纪",
+        "medium": "铜合金",
+        "redraw": "将几何砝码题材画成六边形外框和两层菱形，左右短线连接内外层。",
+        "practice": "先画外框再定菱心，比较两侧短线是否对齐。",
+        "designTerms": [
+          "套叠",
+          "折角"
+        ],
+        "objectLabel": "几何形称金砝码",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1962.244/1962.244_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-pe-fish-applique",
@@ -1034,7 +1334,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘"
+      "usageCaution": "尊重原作文化语境；本矢量是现代教学重绘",
+      "originalTitle": "Fish-Shaped Applique",
+      "technique": "cotton and camelid fiber, tapestry weave with areas of eccentric weft floats",
+      "study": {
+        "dateLabel": "1400–1532年",
+        "medium": "棉与骆驼科动物纤维，挂毯织及局部浮纬",
+        "redraw": "将贴花鱼身概括成折线轮廓，用竖线分区，尾部留三角形。",
+        "practice": "将鱼身各分区分别上色，缩小后检查相邻色块是否仍可区分。",
+        "designTerms": [
+          "分区",
+          "色块"
+        ],
+        "objectLabel": "鱼形贴花",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1933.392/1933.392_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     },
     {
       "id": "basic-na-diamond-grid",
@@ -1084,7 +1399,22 @@
         "referencedMuseumRecord": true,
         "curatorialFaithfulnessVerified": false
       },
-      "usageCaution": "涉及Diné传统纺织文化；仅作为通用菱格几何学习示意，避免未经文化核对的图样商业挪用"
+      "usageCaution": "涉及Diné传统纺织文化；仅作为通用菱格几何学习示意，避免未经文化核对的图样商业挪用",
+      "originalTitle": "Diamond Network Style Rug",
+      "technique": "wool (handspun): tapestry weave",
+      "study": {
+        "dateLabel": "约1890–1900年",
+        "medium": "手纺羊毛，挂毯织",
+        "redraw": "只取层叠菱格与四角斜线作几何观察，保留迪内织毯的文化归属。",
+        "practice": "在方格纸上标出四角斜线，拼接两格比较接缝；引用时保留原物出处。",
+        "designTerms": [
+          "菱格",
+          "拼接"
+        ],
+        "objectLabel": "菱格纹织毯",
+        "verifiedImage": "https://openaccess-cdn.clevelandart.org/1937.857/1937.857_web.jpg",
+        "checkedOn": "2026-12-01"
+      }
     }
   ]
 }

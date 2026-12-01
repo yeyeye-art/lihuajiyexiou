@@ -38,3 +38,17 @@ test('all new display images and thumbnails are local WebP files with verified b
   assert.equal(b.subarray(0,4).toString(),'RIFF');assert.equal(b.subarray(8,12).toString(),'WEBP');assert.equal(hash(b),p[sha]);
  }
 });
+
+test('all 22 teaching studies separate source dates, design vocabulary and practice',()=>{
+  const rows=read('content/basic-elements-v1.json').records;
+  assert.equal(rows.length,22);
+  for(const r of rows){
+    for(const value of [r.originalTitle,r.technique,r.study.objectLabel,r.study.dateLabel,r.study.medium,r.study.redraw,r.study.practice]) assert.ok(value.trim(),r.id);
+    assert.ok(r.study.designTerms.length>=2,r.id);
+    assert.ok(!r.study.designTerms.includes(r.study.dateLabel),r.id);
+  }
+  const lotus=rows.find(r=>r.id==='basic-cn-lotus-petal');
+  assert.equal(lotus.accession,'2017.16');
+  assert.match(lotus.study.dateLabel,/北朝/);
+  assert.doesNotMatch([lotus.searchTerms,...lotus.tags,...lotus.study.designTerms].join(' '),/宋元/);
+});
