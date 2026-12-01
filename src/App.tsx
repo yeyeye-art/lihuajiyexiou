@@ -1,4 +1,4 @@
-import React, { useEffect, Suspense, lazy } from 'react';
+import React, { useEffect, useRef, Suspense, lazy } from 'react';
 import { useHashRoute, pageNames } from './utils/router';
 import { useApp } from './context/AppContext';
 import { Header } from './components/Header';
@@ -31,6 +31,7 @@ const Exhibit = lazy(() => import('./pages/Exhibit').then((m) => ({ default: m.E
 export const App: React.FC = () => {
   const { page, param } = useHashRoute();
   const { isMenuOpen } = useApp();
+  const mainRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     loadRestoredSections().then((module) => module.cloudReady()).catch(console.warn);
@@ -90,13 +91,13 @@ export const App: React.FC = () => {
 
   return (
     <>
-      <a className="skip-link" href="#main">
+      <button type="button" className="skip-link" onClick={() => mainRef.current?.focus()}>
         跳到主要内容
-      </a>
+      </button>
       <Sidebar currentPage={page} />
       <div className="workspace">
         <Header currentPage={page} />
-        <main id="main" tabIndex={-1}>
+        <main ref={mainRef} id="main" tabIndex={-1}>
           <Suspense fallback={<PageSkeleton />}>{renderPage()}</Suspense>
         </main>
         <Footer />
