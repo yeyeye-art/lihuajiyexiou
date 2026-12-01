@@ -89,6 +89,8 @@ npm run build
 
 ## 朋友如何协同修改
 
+**教学纹样实绣。** 拟邀请苏绣教师从 22 件教学 SVG 中任选三件试绣。[邀请稿（待联系）](docs/teaching-studies/invitation-draft.txt)和[试绣记录单](docs/teaching-studies/stitch-trial.md)可供协作使用。实测图文经教师确认后再发布。
+
 所有者打开 https://github.com/yeyeye-art/lihuajiyexiou/settings/access ，点击 **Add people**，填写朋友的 GitHub 用户名。朋友接受邀请后即可编辑文件。
 
 - `src/`：页面交互与组件源码（React 18/19、TypeScript）。
