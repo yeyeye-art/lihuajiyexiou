@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import type { Pattern } from '../types';
 import { safeLink, resolveAsset } from '../utils/download';
+import { TeachingStudy } from './TeachingStudy';
 import { useApp } from '../context/AppContext';
 
 export const PatternDetailModal: React.FC<{ pattern: Pattern; onClose: () => void }> = ({
@@ -10,12 +11,12 @@ export const PatternDetailModal: React.FC<{ pattern: Pattern; onClose: () => voi
   return (
     <div>
       <h2>{p.title}</h2>
-      {p.image && <img className="image-fit" src={resolveAsset(p.image)} alt={p.title} />}
+      {p.study ? <TeachingStudy pattern={p} study={p.study}/> : p.image && <img className="image-fit" src={resolveAsset(p.image)} alt={p.title} />}
       <p>{p.description || ''}</p>
       <p>
         {p.region} · {p.source || p.sourceName || ''} · {p.license || ''}
       </p>
-      <p>作者：{p.author || '请查看原始出处'}</p>
+      {!p.study && <p>作者：{p.author || '请查看原始出处'}</p>}
       <div className="row">
         <a className="btn" href={safeLink(p.sourceUrl)} target="_blank" rel="noopener noreferrer">
           原始出处

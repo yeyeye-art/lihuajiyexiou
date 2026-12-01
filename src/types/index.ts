@@ -7,6 +7,7 @@ export interface PatternVariant {
 }
 
 export interface Pattern {
+  study?: { verifiedImage: string; checkedOn: string; objectLabel: string; dateLabel: string; medium: string; redraw: string; practice: string; designTerms: string[] };
   id: string;
   title: string;
   originalTitle?: string;
