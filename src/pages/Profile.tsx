@@ -1,4 +1,5 @@
 import React from 'react';
+import { StorageGuide } from '../components/StorageGuide';
 import { useApp } from '../context/AppContext';
 import { RestoredSection } from '../components/RestoredSection';
 import { PageTitle } from '../components/PageTitle';
@@ -22,7 +23,7 @@ export const Profile: React.FC = () => {
     <>
       <PageTitle
         title="我的 · 慢绣日常"
-        sub="练习记录保存在本机；登录后可同步游戏关卡、绣点和道具。"
+        sub="在这里导出练习记录，或查看游戏账号与云端同步状态。"
       />
 
       <RestoredSection page="account" />
@@ -49,6 +50,8 @@ export const Profile: React.FC = () => {
           导出本机学习记录
         </button>
       </div>
+
+      <section className="card docs-text"><StorageGuide /></section>
 
       <div className="profile-links">
         <a className="card" href="#game">

@@ -225,3 +225,10 @@ test('Two tabs sharing localStorage must not mix users or upload another account
  assert.equal(backend.saves.get(uid(2)).data.park.results.link[1].stars,3);
  assert.equal(backend.saves.get(uid(1)).data.park.results.link?.[1],undefined,'Player two data cannot be copied into player one save');
 });
+
+test('README publishes the same storage guide as the privacy and profile pages',()=>{
+ const fs=require('node:fs'),path=require('node:path');
+ const readme=fs.readFileSync(path.join(__dirname,'../README.md'),'utf8');
+ const rows=require('../src/components/storage-guide.json');
+ for(const [question,answer] of rows)assert.ok(readme.includes('| '+question+' | '+answer+' |'),question);
+});
