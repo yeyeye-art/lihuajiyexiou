@@ -41,7 +41,7 @@ export const Create: React.FC<CreateProps> = ({ id = '', active = true }) => {
               setSource(dataURL(session.selected.svg));
               setSourceRecord(null);
               setResult(null);
-              setTitle('故事数字工艺参考稿');
+              setTitle(session.selected.title || '故事数字工艺参考稿');
             }
           });
         }
@@ -170,11 +170,11 @@ export const Create: React.FC<CreateProps> = ({ id = '', active = true }) => {
   return (
     <>
       <h2>{id === 'story' ? '把故事纹样转成绣稿' : '照片转化 · 把画面绣出来'}</h2>
-      <p className="sub">从一张图片出发，试着安排线色与针路。图像在本机处理，工艺评估仅供小样参考。</p>
+      <p className="sub">{id === 'story' ? '已带入你选的方案。可以直接使用默认线色和针法生成参考稿，再下载 SVG。' : '从一张图片出发，试着安排线色与针路。图像在本机处理，工艺评估仅供小样参考。'}</p>
 
       <ol className="step-strip">
         <li>
-          <b>01</b> 选择图片
+          <b>01</b> {id === 'story' ? '确认故事纹样' : '选择图片'}
         </li>
         <li>
           <b>02</b> 调整线色
@@ -187,6 +187,9 @@ export const Create: React.FC<CreateProps> = ({ id = '', active = true }) => {
       <div className="split create-layout">
         <div className="card" data-guide="photo-source" data-source-state={sourceState}>
           <img id="source-preview" className="image-fit" src={source} alt="当前转稿素材" />
+          {id === 'story' ? (
+            <div><p>已选方案 · {storySession.selected.title}</p><a href="#create/text">返回调整方案</a> · <a href="#create">改用自己的照片</a></div>
+          ) : <>
           <label>
             选择自己有权使用的图片
             <input
@@ -197,6 +200,7 @@ export const Create: React.FC<CreateProps> = ({ id = '', active = true }) => {
             />
           </label>
           <p className="small">照片不上传，不保存到公共仓库。刷新页面会清除当前照片。</p>
+          </>}
         </div>
 
         <form id="create-form" className="card" onSubmit={handleGenerate}>
@@ -267,7 +271,7 @@ export const Create: React.FC<CreateProps> = ({ id = '', active = true }) => {
               checked={agreed}
               onChange={(e) => setAgreed(e.target.checked)}
             />
-            我有权使用该图片，并会遵守素材的署名与使用许可。
+            {id === 'story' ? '我有权使用所选纹样，并会遵守素材的署名与使用许可。' : '我有权使用该图片，并会遵守素材的署名与使用许可。'}
           </label>
           <button id="generate" className="primary" disabled={isProcessing || !agreed}>
             生成工艺参考稿

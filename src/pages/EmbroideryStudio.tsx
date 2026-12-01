@@ -39,7 +39,7 @@ export const EmbroideryStudio: React.FC<EmbroideryStudioProps> = ({ param }) => 
       {/* Keep visited tools mounted so switching modes retains unfinished work. */}
       <section hidden={isStory} aria-label="照片转化工作区">
         <Suspense fallback={<PageSkeleton />}>
-          {(visitedPhoto || !isStory) && <Create id={isStory ? photoId : param} active={!isStory} />}
+          {(visitedPhoto || !isStory) && <Create key={(isStory ? photoId : param) === 'story' ? 'story' : 'photo'} id={isStory ? photoId : param} active={!isStory} />}
         </Suspense>
       </section>
       <section hidden={!isStory} aria-label="故事译绣工作区">
