@@ -5,88 +5,91 @@ import { PatternCard } from '../components/PatternCard';
 import { ProductCard } from '../components/ProductCard';
 import { Icon } from '../components/Icon';
 import { safeLink } from '../utils/download';
-import type { Pattern, Product, SuxiuKnowledgeItem, PracticeKnowledge } from '../types';
+import type { SuxiuKnowledgeItem, PracticeKnowledge } from '../types';
 
 interface SearchProps {
   query?: string;
 }
 
-export const Search: React.FC<SearchProps> = ({ query = '' }) => {
-  const [matchedPatterns, setMatchedPatterns] = useState<Pattern[]>([]);
-  const [matchedProducts, setMatchedProducts] = useState<Product[]>([]);
-  const [officialKnowledge, setOfficialKnowledge] = useState<SuxiuKnowledgeItem[]>([]);
-  const [suxiuData, setSuxiuData] = useState<any>(null);
-  const [matchedPractice, setMatchedPractice] = useState<PracticeKnowledge[]>([]);
-  const [courses, setCourses] = useState<any[]>([]);
-  const [mediaVideos, setMediaVideos] = useState<any[]>([]);
-  const [digitalTools, setDigitalTools] = useState<any[]>([]);
-  const [loading, setLoading] = useState(false);
+async function searchPatterns(q: string) {
+  return (await loadSearchCatalog()).filter(p => matchesPattern(p, q)).sort((a, b) =>
+    Number(Boolean(b.featured)) - Number(Boolean(a.featured)) || (b.sortWeight || 0) - (a.sortWeight || 0));
+}
 
+async function searchProducts(q: string) {
+  return (await loadProducts()).filter(p => (p.title + p.category).toLowerCase().includes(q));
+}
 
+async function searchPractice(q: string): Promise<PracticeKnowledge[]> {
+  const { knowledge } = await import('../assets-proxy/knowledge-store.js');
+  return knowledge.filter((k: PracticeKnowledge) => (k.title + (k.tags || '') + k.body).toLowerCase().includes(q));
+}
 
+async function searchKnowledge(q: string): Promise<SuxiuKnowledgeItem[]> {
+  const { searchSuxiuKnowledge } = await import('../assets-proxy/suxiu-store.js');
+  return searchSuxiuKnowledge(q);
+}
+
+async function searchVideos(q: string) {
+  const { stitchVideoStore } = await import('../assets-proxy/stitch-video-store.js');
+  const lab = await import('../assets-proxy/stitch-lab.js');
+  lab.ensureStitchStyles?.();
+  return stitchVideoStore.search(q);
+}
+
+async function searchTools(q: string) {
+  const { digitalToolStore, ensureDigitalToolsStyles } = await import('../assets-proxy/digital-tools-store.js');
+  ensureDigitalToolsStyles?.();
+  return digitalToolStore.search(q);
+}
+
+function useSearchGroup<T>(query: string, label: string, search: (query: string) => Promise<T[]>) {
+  const [rows, setRows] = useState<T[]>([]);
+  const [status, setStatus] = useState<'loading' | 'ready' | 'error'>(query ? 'loading' : 'ready');
+  const [attempt, setAttempt] = useState(0);
   useEffect(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) {
-      setMatchedPatterns([]);
-      setMatchedProducts([]);
-      setOfficialKnowledge([]);
-      setMatchedPractice([]);
-      setCourses([]);
-      setMediaVideos([]);
-      setDigitalTools([]);
-      return;
-    }
+    if (!query) return;
+    let active = true;
+    search(query).then(matches => {
+      if (active) {
+        setRows(matches);
+        setStatus('ready');
+      }
+    }).catch(() => {
+      if (active) setStatus('error');
+    });
+    return () => { active = false; };
+  }, [query, search, attempt]);
+  function retry() {
+    setStatus('loading');
+    setAttempt(n => n + 1);
+  }
+  return { rows, label, status, retry };
+}
 
-    setLoading(true);
+export const Search: React.FC<SearchProps> = ({ query = '' }) => (
+  <SearchResults key={query.trim()} query={query.trim()} />
+);
 
-    Promise.all([
-      loadSearchCatalog(),
-      loadProducts(),
-      import('../assets-proxy/suxiu-store.js'),
-      import('../assets-proxy/knowledge-store.js'),
-      import('../assets-proxy/stitch-video-store.js'),
-      import('../assets-proxy/digital-tools-store.js'),
-      import('../assets-proxy/stitch-lab.js'),
-    ])
-      .then(async ([pList, prodList, suxiuStore, knowledgeModule, videoModule, toolsModule, labModule]) => {
-        labModule.ensureStitchStyles?.();
-        toolsModule.ensureDigitalToolsStyles?.();
+function SearchResults({ query }: { query: string }) {
+  const q = query.toLowerCase();
+  const patterns = useSearchGroup(q, '灵感图录', searchPatterns);
+  const products = useSearchGroup(q, '文创目录', searchProducts);
+  const knowledge = useSearchGroup(q, '苏绣知识', searchKnowledge);
+  const practice = useSearchGroup(q, '针法与知识', searchPractice);
+  const videos = useSearchGroup<any>(q, '课程与影像', searchVideos);
+  const tools = useSearchGroup<any>(q, '数字刺绣工具', searchTools);
+  const groups = [patterns, products, knowledge, practice, videos, tools];
+  const loading = groups.some(group => group.status === 'loading');
+  const errors = groups.filter(group => group.status === 'error');
+  const matchedPatterns = patterns.rows;
+  const matchedProducts = products.rows;
+  const officialKnowledge = knowledge.rows;
+  const matchedPractice = practice.rows;
+  const courses = videos.rows.filter(row => row.sourceType === 'official-course');
+  const mediaVideos = videos.rows.filter(row => row.sourceType !== 'official-course');
+  const digitalTools = tools.rows;
 
-        const pMatches = pList
-          .filter(p => matchesPattern(p, q))
-          .sort(
-            (a, b) =>
-              Number(Boolean(b.featured)) - Number(Boolean(a.featured)) ||
-              (b.sortWeight || 0) - (a.sortWeight || 0)
-          );
-
-        const prodMatches = prodList.filter((p) =>
-          (p.title + p.category).toLowerCase().includes(q)
-        );
-
-        const kMatches = knowledgeModule.knowledge.filter((k: any) =>
-          (k.title + (k.tags || '') + k.body).toLowerCase().includes(q)
-        );
-
-        const sData = await suxiuStore.loadSuxiuKnowledge();
-        const sResults = await suxiuStore.searchSuxiuKnowledge(q);
-        const vResults = await videoModule.stitchVideoStore.search(q);
-        const tResults = await toolsModule.digitalToolStore.search(q);
-
-        setSuxiuData(sData);
-        setMatchedPatterns(pMatches);
-        setMatchedProducts(prodMatches);
-        setMatchedPractice(kMatches);
-        setOfficialKnowledge(sResults);
-        setCourses(vResults.filter((r: any) => r.sourceType === 'official-course'));
-        setMediaVideos(vResults.filter((r: any) => r.sourceType !== 'official-course'));
-        setDigitalTools(tResults);
-      })
-      .catch(console.error)
-      .finally(() => setLoading(false));
-  }, [query]);
-
-  const q = query.trim().toLowerCase();
   const learningTerms = ['学习路径', '套针学习', '滚针学习', '今日学一针'];
   const hasLearningQuery = learningTerms.some((term) => q.includes(term));
   const learningTargets = q.includes('滚针') ? ['gun'] : q.includes('套针') ? ['tao'] : ['tao', 'gun'];
@@ -128,6 +131,14 @@ export const Search: React.FC<SearchProps> = ({ query = '' }) => {
 
       {loading && <p className="status">正在搜索相关内容…</p>}
 
+      {errors.map(group => (
+        <section className="search-section" key={group.label}>
+          <h2>{group.label}</h2>
+          <p role="status">{group.label}加载失败。</p>
+          <button className="btn" onClick={group.retry}>重试{group.label}</button>
+        </section>
+      ))}
+
       {hasLearningQuery && (
         <section className="search-section">
           <h2>今日学一针 · 学习路径</h2>
@@ -146,7 +157,7 @@ export const Search: React.FC<SearchProps> = ({ query = '' }) => {
         </section>
       )}
 
-      {officialKnowledge.length > 0 && suxiuData && (
+      {officialKnowledge.length > 0 && (
         <section className="search-section">
           <h2>苏绣知识 · {officialKnowledge.length}条</h2>
           <div className="grid search-knowledge">
@@ -263,7 +274,7 @@ export const Search: React.FC<SearchProps> = ({ query = '' }) => {
         </section>
       )}
 
-      {query && !loading && !hasAnyResults && (
+      {query && !loading && errors.length === 0 && !hasAnyResults && (
         <div className="empty">
           <p>暂未找到相关内容，试试“花”“套针”或“眼罩”。</p>
           <a className="btn" href="#library">
@@ -273,4 +284,4 @@ export const Search: React.FC<SearchProps> = ({ query = '' }) => {
       )}
     </>
   );
-};
+}
