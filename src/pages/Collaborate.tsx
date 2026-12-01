@@ -4,7 +4,7 @@ import { PageTitle } from '../components/PageTitle';
 
 export const Collaborate: React.FC = () => {
   const { site } = useApp();
-  const repoUrl = site?.repository || 'https://github.com';
+  const repoUrl = site?.repository || 'https://github.com/yeyeye-art/lihuajiyexiou';
 
   return (
     <>
@@ -32,6 +32,10 @@ export const Collaborate: React.FC = () => {
           </a>
         </div>
 
+        <h2>复用代码与素材</h2>
+        <p>许可清单列出可按 MIT 许可复用的小梨、梨宝原创代码。复用时请保留版权与许可声明。历史代码和第三方库沿用各自的许可。</p>
+        <p>使用图片、字体、教学图样、文创照片或 3D 模型前，请逐件查看来源、署名要求和授权范围。</p>
+        <a href={repoUrl + '/blob/main/OPEN_SOURCE.md'} target="_blank" rel="noopener noreferrer">查看开源文件清单与资源许可</a>
         <h2>从哪里改内容</h2>
         <ul>
           <li>content/site.json：网站标题、介绍和提示。</li>
