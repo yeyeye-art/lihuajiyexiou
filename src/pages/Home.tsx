@@ -72,9 +72,12 @@ export const Home: React.FC = () => {
             )}
           </h1>
           <p>{introText}</p>
-          <a className="btn primary hero-cta" href="#create">
-            开始译绣 <Icon name="arrow" />
-          </a>
+          <div className="row hero-actions">
+            <a className="btn primary hero-cta" href="#create/text">
+              用一句话做绣稿 <Icon name="arrow" />
+            </a>
+            <a className="text-link" href="#create">用照片转稿</a>
+          </div>
           <span className="english hero-caption">TRADITION MEETS THE FUTURE</span>
         </div>
         <div className="hero-art">
