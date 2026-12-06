@@ -5,12 +5,16 @@ import { readMaterial, rasterURL } from './utils/material';
 import TracePanel from './tracing/TracePanel';
 import './editor.css';
 
-type Props = { project: EmbroideryProject; change: (p: EmbroideryProject) => void; startTrace?: boolean };
+type Props = {
+  project: EmbroideryProject;
+  change: (p: EmbroideryProject) => void;
+  startTrace?: boolean;
+};
 type Gesture = { start: Point; ids: string[]; pan: boolean; dx: number; dy: number };
 const uid = () => crypto.randomUUID();
 
-export default function Editor({ project, change,startTrace=false }: Props) {
-  const [tracing,setTracing]=useState(startTrace);
+export default function Editor({ project, change, startTrace = false }: Props) {
+  const [tracing, setTracing] = useState(startTrace);
   const [active, setActive] = useState(project.layers[0]?.id || '');
   const [selected, select] = useState<string[]>([]);
   const [view, setView] = useState({ x: 0, y: 0, zoom: 1 });
@@ -153,10 +157,24 @@ export default function Editor({ project, change,startTrace=false }: Props) {
     }
   }
   const g = drag.current;
-  return (
-    tracing ? <TracePanel initial={current?.objects.find(o=>o.reference)} close={()=>setTracing(false)} onApply={added=>{commit([...layers,...added]);setActive(added[added.length-1].id);select([]);setTracing(false)}}/> : <div className="lh-editor">
+  return tracing ? (
+    <TracePanel
+      width={w}
+      height={h}
+      initial={current?.objects.find((o) => o.reference)}
+      close={() => setTracing(false)}
+      onApply={(added) => {
+        commit([...layers, ...added]);
+        setActive(added[added.length - 1].id);
+        select([]);
+        setTracing(false);
+      }}
+    />
+  ) : (
+    <div className="lh-editor">
       <aside>
-        <h3>图层</h3><button onClick={()=>setTracing(true)}>智能描摹</button>
+        <h3>图层</h3>
+        <button onClick={() => setTracing(true)}>智能描摹</button>
         <button onClick={() => addLayer(false)}>新增图层</button>
         {layers.map((l) => (
           <button
@@ -319,7 +337,8 @@ export default function Editor({ project, change,startTrace=false }: Props) {
                               o.points?.map((p, i) => (i ? 'L' : 'M') + p.x + ' ' + p.y).join(' ') +
                                 (o.closed ? 'Z' : '')
                             }
-                            fill={o.fillColor} fillOpacity={o.trace?.opacity}
+                            fill={o.fillColor}
+                            fillOpacity={o.trace?.opacity}
                             stroke={o.strokeColor}
                             strokeWidth={o.strokeWidth}
                           />

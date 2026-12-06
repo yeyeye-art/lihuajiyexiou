@@ -2,7 +2,11 @@ import { useEffect, useReducer, useState } from 'react';
 import Editor from './Editor';
 import type { EmbroideryProject } from './embroidery/types';
 import { createLihuaDemo } from './utils/demoProject';
-import { createBlankProject, importProject, exportProject } from './utils/projectIO';
+import {
+  createBlankProject,
+  importProject,
+  exportProject,
+} from './utils/projectIO';
 import { validProject } from './utils/validate';
 import { draft, save } from './draft';
 
@@ -11,12 +15,18 @@ type State = {
   past: EmbroideryProject[];
   future: EmbroideryProject[];
 };
-type Action = { type: 'open' | 'edit'; project: EmbroideryProject } | { type: 'undo' | 'redo' };
+type Action =
+  | { type: 'open' | 'edit'; project: EmbroideryProject }
+  | { type: 'undo' | 'redo' };
 function reduce(s: State, a: Action): State {
   if (a.type === 'open') return { current: a.project, past: [], future: [] };
   if (!s.current) return s;
   if (a.type === 'edit')
-    return { current: a.project, past: [...s.past, s.current].slice(-50), future: [] };
+    return {
+      current: a.project,
+      past: [...s.past, s.current].slice(-50),
+      future: [],
+    };
   if (a.type === 'undo' && s.past.length)
     return {
       current: s.past[s.past.length - 1],
@@ -24,12 +34,19 @@ function reduce(s: State, a: Action): State {
       future: [s.current, ...s.future],
     };
   if (a.type === 'redo' && s.future.length)
-    return { current: s.future[0], past: [...s.past, s.current], future: s.future.slice(1) };
+    return {
+      current: s.future[0],
+      past: [...s.past, s.current],
+      future: s.future.slice(1),
+    };
   return s;
 }
 export default function Workbench() {
   const [s, dispatch] = useReducer(reduce, { past: [], future: [] });
-  const [status, setStatus] = useState('读取草稿…'),
+  const [saved, setSaved] = useState<{
+      project: EmbroideryProject;
+      message: string;
+    }>(),
     [notice, say] = useState('');
   const [persist, setPersist] = useState(true);
   useEffect(() => {
@@ -43,7 +60,6 @@ export default function Workbench() {
         if (active) {
           setPersist(false);
           dispatch({ type: 'open', project: createLihuaDemo() });
-          setStatus('草稿读取失败，请使用工程文件保存');
         }
       });
     return () => {
@@ -53,13 +69,14 @@ export default function Workbench() {
   useEffect(() => {
     if (!s.current || !persist) return;
     let active = true;
-    setStatus('正在保存');
-    save(s.current)
+    const project = s.current;
+    setSaved(undefined);
+    save(project)
       .then(() => {
-        if (active) setStatus('已保存到本机');
+        if (active) setSaved({ project, message: '已保存到本机' });
       })
       .catch(() => {
-        if (active) setStatus('保存失败，请导出工程');
+        if (active) setSaved({ project, message: '保存失败，请导出工程' });
       });
     return () => {
       active = false;
@@ -73,12 +90,19 @@ export default function Workbench() {
           disabled={!s.current}
           onClick={() => {
             const name = prompt('新建工程名称');
-            if (name?.trim()) dispatch({ type: 'open', project: createBlankProject(name.trim()) });
+            if (name?.trim())
+              dispatch({
+                type: 'open',
+                project: createBlankProject(name.trim()),
+              });
           }}
         >
           新建工程
         </button>
-        <button disabled={!s.current} onClick={() => s.current && exportProject(s.current)}>
+        <button
+          disabled={!s.current}
+          onClick={() => s.current && exportProject(s.current)}
+        >
           导出工程
         </button>
         <label>
@@ -100,14 +124,28 @@ export default function Workbench() {
             }}
           />
         </label>
-        <button disabled={!s.past.length} onClick={() => dispatch({ type: 'undo' })}>
+        <button
+          disabled={!s.past.length}
+          onClick={() => dispatch({ type: 'undo' })}
+        >
           撤销
         </button>
-        <button disabled={!s.future.length} onClick={() => dispatch({ type: 'redo' })}>
+        <button
+          disabled={!s.future.length}
+          onClick={() => dispatch({ type: 'redo' })}
+        >
           重做
         </button>
         <span role="status">
-          {s.current?.name} · {status} {notice}
+          {s.current?.name} ·{' '}
+          {!persist
+            ? '草稿读取失败，请使用工程文件保存'
+            : !s.current
+              ? '读取草稿…'
+              : saved?.project === s.current
+                ? saved.message
+                : '正在保存'}{' '}
+          {notice}
         </span>
       </div>
       {s.current && (

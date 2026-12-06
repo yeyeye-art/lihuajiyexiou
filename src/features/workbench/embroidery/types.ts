@@ -44,7 +44,14 @@ export interface DesignObject {
   mask?: import('../tracing/mask').MaskSettings;
   sourceImage?: { src: string; width: number; height: number };
   preprocess?: import('../tracing/preprocess').PreprocessParams;
-  trace?: {sourceId:string;regionId:number;area:number;holes:number;neighbors:number[];opacity:number};
+  trace?: {
+    sourceId: string;
+    regionId: number;
+    area: number;
+    holes: number;
+    neighbors: number[];
+    opacity: number;
+  };
   pivot?: Point;
   closed?: boolean; // 是否闭合
   // 变换

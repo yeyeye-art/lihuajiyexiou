@@ -41,9 +41,32 @@ export function validProject(p: EmbroideryProject): boolean {
               o.transform.rotation,
               o.strokeWidth,
             ].every(Number.isFinite) &&
-            (!o.sourceImage || (rasterURL(o.sourceImage.src) && positive(o.sourceImage.width) && positive(o.sourceImage.height))) &&
-            (!o.mask || (typeof o.mask.auto==='boolean' && Number.isFinite(o.mask.tolerance) && Array.isArray(o.mask.marks) && o.mask.marks.every(m=>m&&['keep','remove','brush','erase'].includes(m.kind)&&[m.x,m.y].every(v=>Number.isFinite(v)&&v>=0&&v<=1)))) &&
-            (!o.preprocess || ([o.preprocess.cropX,o.preprocess.cropY,o.preprocess.cropW,o.preprocess.cropH,o.preprocess.brightness,o.preprocess.contrast,o.preprocess.saturation].every(Number.isFinite) && positive(o.preprocess.scale) && [0,90,180,270].includes(o.preprocess.rotation))) &&
+            (!o.sourceImage ||
+              (rasterURL(o.sourceImage.src) &&
+                positive(o.sourceImage.width) &&
+                positive(o.sourceImage.height))) &&
+            (!o.mask ||
+              (typeof o.mask.auto === 'boolean' &&
+                Number.isFinite(o.mask.tolerance) &&
+                Array.isArray(o.mask.marks) &&
+                o.mask.marks.every(
+                  (m) =>
+                    m &&
+                    ['keep', 'remove', 'brush', 'erase'].includes(m.kind) &&
+                    [m.x, m.y].every((v) => Number.isFinite(v) && v >= 0 && v <= 1),
+                ))) &&
+            (!o.preprocess ||
+              ([
+                o.preprocess.cropX,
+                o.preprocess.cropY,
+                o.preprocess.cropW,
+                o.preprocess.cropH,
+                o.preprocess.brightness,
+                o.preprocess.contrast,
+                o.preprocess.saturation,
+              ].every(Number.isFinite) &&
+                positive(o.preprocess.scale) &&
+                [0, 90, 180, 270].includes(o.preprocess.rotation))) &&
             safePaint(o.fillColor) &&
             safePaint(o.strokeColor) &&
             o.stitch &&
