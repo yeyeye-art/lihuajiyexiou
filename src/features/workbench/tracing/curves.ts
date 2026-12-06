@@ -72,7 +72,7 @@ export function smooth(rings: Rings, amount: number): Rings {
   });
 }
 // Flatten curves to subpixel precision before testing a manual edit for crossings.
-function flatten(r: Knot[]) {
+export function flatten(r: Knot[]) {
   const v: XY[] = [];
   const mid = (a: XY, b: XY): XY => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
   function curve(a: XY, b: XY, c: XY, d: XY, depth: number) {

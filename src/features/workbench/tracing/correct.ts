@@ -147,6 +147,42 @@ export function correct(
         dot(sx + ((x - sx) * t) / steps, sy + ((y - sy) * t) / steps);
     });
   }
+  // Painting, cutting or erasing may leave several islands with the same label.
+  // Retain the original ID on the largest remaining island.
+  if (['split', 'paint', 'erase', 'new'].includes(edit.kind)) {
+    const visited = new Uint8Array(labels.length);
+    const queue = new Int32Array(labels.length);
+    let nextId = fresh + 1;
+    const largest = new Map<number, Int32Array>();
+    for (let start = 0; start < labels.length; start++) {
+      const id = labels[start];
+      if (visited[start] || !id || (id !== edit.id && id !== fresh)) continue;
+      let count = 1;
+      queue[0] = start;
+      visited[start] = 1;
+      function visit(i: number) {
+        if (labels[i] !== id || visited[i]) return;
+        visited[i] = 1;
+        queue[count++] = i;
+      }
+      for (let j = 0; j < count; j++) {
+        const i = queue[j];
+        if (i % width) visit(i - 1);
+        if (i % width < width - 1) visit(i + 1);
+        if (i >= width) visit(i - width);
+        if (i + width < labels.length) visit(i + width);
+      }
+      const previous = largest.get(id);
+      const keep = !previous || count > previous.length;
+      const moved = keep ? previous : queue.subarray(0, count);
+      if (keep) largest.set(id, queue.slice(0, count));
+      if (moved) {
+        old.set(nextId, { ...old.get(id)!, id: nextId, geometry: undefined });
+        for (const i of moved) labels[i] = nextId;
+        nextId++;
+      }
+    }
+  }
   const areas = new Map<number, number>(),
     adj = new Map<number, Set<number>>();
   for (let i = 0; i < labels.length; i++) {

@@ -57,6 +57,26 @@ test('merge, split, recolor and brush change the selected label only', () => {
   assert.equal(before.regions.length, 3);
 });
 import { maskPixels } from '../../src/features/workbench/tracing/mask.ts';
+import { regionMillimeters } from '../../src/features/workbench/tracing/regionMillimeters.ts';
+test('fabric conversion follows the editor transform and preserves a reflected hole',()=>{
+  const project={fabric:{width:100,height:60},settings:{canvasWidth:200,canvasHeight:240}};
+  const obj={trace:{},pathData:'M0 0L10 0L10 10L0 10ZM2 2L2 4L4 4L4 2Z',
+    transform:{x:40,y:20,rotation:90,scaleX:-1,scaleY:2}};
+  const {outer,holes}=regionMillimeters(project,obj);
+  assert.deepEqual(outer[0],{x:20,y:5});assert.equal(holes.length,1);
+  assert.ok(Math.abs(outer[2].x-10)<1e-7 && Math.abs(outer[2].y-2.5)<1e-7);
+});
+test('erasing a bridge creates separate editable IDs and retains the largest island ID', () => {
+  const rgba = new Uint8ClampedArray(9 * 4).fill(255);
+  const map = segment(rgba,9,1,4);
+  const result = correct(map,{kind:'erase',id:1,line:[[2,0]],radius:.4});
+  assert.equal(result.regions.length,2);
+  assert.equal(result.labels[8],1);
+  assert.notEqual(result.labels[0],1);
+  assert.equal(result.labels[2],0);
+  assert.deepEqual(result.regions.map(r=>r.area).sort((a,b)=>a-b),[2,6]);
+  assert.equal(map.regions.length,1);
+});
 test('freehand split follows its bend and conserves the original area', () => {
   const map = segment(new Uint8ClampedArray(5 * 5 * 4).fill(255), 5, 5, 4);
   const cut = (line) => correct(map, { kind: 'split', id: 1, line });
