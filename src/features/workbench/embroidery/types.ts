@@ -41,6 +41,7 @@ export interface DesignObject {
   points?: Point[]; // path 类型的顶点
   pathData?: string;
   reference?: { src: string; width: number; height: number };
+  mask?: import('../tracing/mask').MaskSettings;
   sourceImage?: { src: string; width: number; height: number };
   preprocess?: import('../tracing/preprocess').PreprocessParams;
   trace?: {sourceId:string;regionId:number;area:number;holes:number;neighbors:number[];opacity:number};

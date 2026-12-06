@@ -27,3 +27,10 @@ test('merge, split, recolor and brush change the selected label only',()=>{
  const removed=correct(recolor,{kind:'delete',id:1})
  assert.ok(!removed.labels.includes(1));assert.equal(before.regions.length,3)
 })
+import {maskPixels} from '../../src/features/workbench/tracing/mask.ts'
+test('removing a white border keeps the enclosed white centre; undo can use the original RGBA',()=>{
+ const pixels=new Uint8ClampedArray(7*7*4).fill(255)
+ for(let y=1;y<6;y++)for(let x=1;x<6;x++)if(x===1||x===5||y===1||y===5)pixels.fill(0,4*(7*y+x),4*(7*y+x)+3)
+ maskPixels(pixels,7,7,{auto:true,tolerance:4,marks:[]})
+ assert.equal(pixels[3],0);assert.equal(pixels[4*24+3],255)
+})

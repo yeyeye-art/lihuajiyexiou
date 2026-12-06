@@ -1,4 +1,5 @@
 import {useEffect,useRef,useState} from 'react'
+import {maskPixels,type Mark,type MaskSettings} from './mask'
 import RegionPanel from './RegionPanel'
 import type {DesignObject,Layer} from '../embroidery/types'
 import {readMaterial,rasterURL} from '../utils/material'
@@ -12,6 +13,8 @@ const fields = [
 export default function TracePanel({initial,onApply,close}:Props){
  const [source,setSource]=useState(initial)
  const [params,setParams]=useState({...DEFAULT_PREPROCESS,...initial?.preprocess})
+ const [mask,setMask]=useState<MaskSettings>(initial?.mask||{auto:false,tolerance:30,marks:[]})
+ const [mode,setMode]=useState<Mark['kind']>('remove')
  const [error,say]=useState('')
  const [original,setOriginal]=useState<HTMLImageElement>()
  const [output,setOutput]=useState<HTMLCanvasElement>()
@@ -27,14 +30,14 @@ export default function TracePanel({initial,onApply,close}:Props){
  },[ref])
  useEffect(()=>{setOutput(undefined);preview.current?.replaceChildren()
    if(!original)return
-   try{const c=applyPreprocess(original,params);preview.current?.replaceChildren(c);setOutput(c);say('')}
+   try{const c=applyPreprocess(original,params);if(mask.auto||mask.marks.length){const ctx=c.getContext("2d")!,im=ctx.getImageData(0,0,c.width,c.height);maskPixels(im.data,c.width,c.height,mask);ctx.putImageData(im,0,0)}preview.current?.replaceChildren(c);setOutput(c);say('')}
    catch(e){say((e as Error).message)}
- },[original,params])
+ },[original,params,mask])
  async function upload(file:File){
    const token=++generation.current
    try{const layer=await readMaterial(file);if(token!==generation.current)return
      if(!layer.objects[0].reference){onApply([layer]);return}
-     setParams({...DEFAULT_PREPROCESS});setSource(layer.objects[0]);say('')
+     setMask({auto:false,tolerance:30,marks:[]});setParams({...DEFAULT_PREPROCESS});setSource(layer.objects[0]);say('')
    }catch(e){if(token===generation.current)say((e as Error).message)}
  }
  function layer(name:string,objects:DesignObject[],visible=true):Layer{
@@ -42,16 +45,21 @@ export default function TracePanel({initial,onApply,close}:Props){
  }
  function raster(){
    if(!source||!ref||!output)throw Error('请先载入图片')
-   return {...source,id:crypto.randomUUID(),sourceImage:ref,preprocess:{...params},reference:{src:output.toDataURL(),width:output.width,height:output.height}}
+   return {...source,id:crypto.randomUUID(),sourceImage:ref,mask,preprocess:{...params},reference:{src:output.toDataURL(),width:output.width,height:output.height}}
  }
  return <section className="lh-trace"><h3>智能描摹</h3>
  <button onClick={close}>返回编辑</button><label>打开描摹素材<input type="file" accept="image/png,image/jpeg,image/webp,.svg" onChange={e=>{const f=e.target.files?.[0];e.target.value='';if(f)void upload(f)}}/></label>
  <p role="status">{error}</p>
  <div className="lh-trace-preview"><figure><figcaption>原图</figcaption>{original&&<img src={original.src} alt="原图预览"/>}</figure>
- <figure><figcaption>处理结果</figcaption><div ref={preview}/></figure></div>
+ <figure><figcaption>处理结果</figcaption><div ref={preview} onPointerDown={e=>{if(e.target!==output||!output)return;const b=output.getBoundingClientRect();setMask({...mask,marks:[...mask.marks,{x:(e.clientX-b.left)/b.width,y:(e.clientY-b.top)/b.height,kind:mode}]})}}/></figure></div>
  {original&&<><fieldset><legend>预处理</legend>{fields.map(([k,l,min,max])=><label key={k}>{l}<input type="number" min={min} max={max} step={k==='scale'?0.01:1} value={params[k]} onChange={e=>setParams({...params,[k]:Math.max(min,Math.min(max,Number(e.target.value)))})}/></label>)}
  <label>旋转<select value={params.rotation} onChange={e=>setParams({...params,rotation:Number(e.target.value)})}>{[0,90,180,270].map(n=><option key={n}>{n}</option>)}</select></label>
  {([['flipH','水平镜像'],['flipV','垂直镜像'],['denoise','边缘降噪']] as const).map(([k,l])=><label key={k}><input type="checkbox" checked={params[k]} onChange={e=>setParams({...params,[k]:e.target.checked})}/>{l}</label>)}</fieldset>
+  <fieldset><legend>本地背景与蒙版</legend><label><input type="checkbox" checked={mask.auto} onChange={e=>setMask({...mask,auto:e.target.checked})}/>去除相连的边缘底色</label>
+ <label>边缘容差<input type="range" min="0" max="120" value={mask.tolerance} onChange={e=>setMask({...mask,tolerance:+e.target.value})}/></label>
+ <label>点击处理图<select value={mode} onChange={e=>setMode(e.target.value as Mark['kind'])}><option value="remove">标记背景</option><option value="keep">保护前景色</option><option value="erase">擦除局部</option><option value="brush">恢复局部</option></select></label>
+ <button disabled={!mask.marks.length} onClick={()=>setMask({...mask,marks:mask.marks.slice(0,-1)})}>撤销标记</button>
+ <button disabled={!output} onClick={()=>{output?.toBlob(blob=>{if(!blob)return;const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='处理结果.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)})}}>下载透明 PNG</button></fieldset>
  <button disabled={!output} onClick={()=>onApply([layer(source!.name+' · 处理副本',[raster()])])}>保存处理副本到工程</button>
  {output&&<RegionPanel canvas={output} apply={regions=>{
    const image=raster(),sourceLayer=layer(source!.name+' · 描摹原图',[image],false)
