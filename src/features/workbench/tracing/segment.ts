@@ -27,10 +27,10 @@ export function segment(data:Uint8ClampedArray,width:number,height:number,count:
  const colors=locked.map(s=>{if(!/^#[a-f\d]{6}$/i.test(s))throw Error('锁定色须为六位色值');return [1,3,5].map(i=>parseInt(s.slice(i,i+2),16)) as RGB})
  if(colors.length>count)throw Error('锁定色超过指定色数')
  const centers=colors.map(lab)
- const minima=samples.map(()=>Infinity)
+ const minima=samples.map(v=>Math.min(Infinity,...centers.map(c=>dist(v.lab,c))))
  while(centers.length<count && samples.length){
   let best=0
-  samples.forEach((v,i)=>{if(centers.length)minima[i]=Math.min(minima[i],...centers.map(c=>dist(v.lab,c)));if(minima[i]*v.w>minima[best]*samples[best].w)best=i})
+  samples.forEach((v,i)=>{if(centers.length)minima[i]=Math.min(minima[i],dist(v.lab,centers[centers.length-1]));if(minima[i]*v.w>minima[best]*samples[best].w)best=i})
   if(minima[best]<1e-12)break
   colors.push(samples[best].rgb);centers.push(samples[best].lab)
  }

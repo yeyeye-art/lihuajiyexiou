@@ -319,7 +319,7 @@ export default function Editor({ project, change,startTrace=false }: Props) {
                               o.points?.map((p, i) => (i ? 'L' : 'M') + p.x + ' ' + p.y).join(' ') +
                                 (o.closed ? 'Z' : '')
                             }
-                            fill={o.fillColor}
+                            fill={o.fillColor} fillOpacity={o.trace?.opacity}
                             stroke={o.strokeColor}
                             strokeWidth={o.strokeWidth}
                           />

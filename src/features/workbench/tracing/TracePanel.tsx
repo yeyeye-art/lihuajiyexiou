@@ -1,4 +1,5 @@
 import {useEffect,useRef,useState} from 'react'
+import RegionPanel from './RegionPanel'
 import type {DesignObject,Layer} from '../embroidery/types'
 import {readMaterial,rasterURL} from '../utils/material'
 import {applyPreprocess,DEFAULT_PREPROCESS} from './preprocess'
@@ -51,6 +52,11 @@ export default function TracePanel({initial,onApply,close}:Props){
  {original&&<><fieldset><legend>预处理</legend>{fields.map(([k,l,min,max])=><label key={k}>{l}<input type="number" min={min} max={max} step={k==='scale'?0.01:1} value={params[k]} onChange={e=>setParams({...params,[k]:Math.max(min,Math.min(max,Number(e.target.value)))})}/></label>)}
  <label>旋转<select value={params.rotation} onChange={e=>setParams({...params,rotation:Number(e.target.value)})}>{[0,90,180,270].map(n=><option key={n}>{n}</option>)}</select></label>
  {([['flipH','水平镜像'],['flipV','垂直镜像'],['denoise','边缘降噪']] as const).map(([k,l])=><label key={k}><input type="checkbox" checked={params[k]} onChange={e=>setParams({...params,[k]:e.target.checked})}/>{l}</label>)}</fieldset>
- <button disabled={!output} onClick={()=>onApply([layer(source!.name+' · 处理副本',[raster()])])}>保存处理副本到工程</button></>}
+ <button disabled={!output} onClick={()=>onApply([layer(source!.name+' · 处理副本',[raster()])])}>保存处理副本到工程</button>
+ {output&&<RegionPanel canvas={output} apply={regions=>{
+   const image=raster(),sourceLayer=layer(source!.name+' · 描摹原图',[image],false)
+   const objects=regions.map(r=>({id:crypto.randomUUID(),name:'区域 '+r.id,type:'path' as const,pathData:r.d,fillColor:r.color,strokeColor:'none',strokeWidth:0,transform:{...image.transform},stitch:{...image.stitch},trace:{sourceId:image.id,regionId:r.id,area:r.area,holes:r.holes,neighbors:r.neighbors,opacity:r.opacity}}))
+   onApply([sourceLayer,layer(source!.name+' · 矢量分区',objects)])
+ }}/>}</>}
  </section>
 }

@@ -173,17 +173,18 @@ function applyDenoise(
       for (let dy = -1; dy <= 1; dy++) {
         for (let dx = -1; dx <= 1; dx++) {
           const nidx = ((y + dy) * w + (x + dx)) * 4
+          if (!src.data[nidx+3] || Math.abs(src.data[nidx]-src.data[idx])+Math.abs(src.data[nidx+1]-src.data[idx+1])+Math.abs(src.data[nidx+2]-src.data[idx+2])>75) continue
           r += src.data[nidx]
           g += src.data[nidx + 1]
           b += src.data[nidx + 2]
-          a += src.data[nidx + 3]
+          a++
         }
       }
 
-      dst.data[idx] = r / 9
-      dst.data[idx + 1] = g / 9
-      dst.data[idx + 2] = b / 9
-      dst.data[idx + 3] = src.data[idx + 3]  // Alpha 也平均
+      dst.data[idx] = a ? r/a : src.data[idx]
+      dst.data[idx + 1] = a ? g/a : src.data[idx+1]
+      dst.data[idx + 2] = a ? b/a : src.data[idx+2]
+      dst.data[idx + 3] = src.data[idx + 3]  // 保留原始透明度
     }
   }
 

@@ -43,6 +43,7 @@ export interface DesignObject {
   reference?: { src: string; width: number; height: number };
   sourceImage?: { src: string; width: number; height: number };
   preprocess?: import('../tracing/preprocess').PreprocessParams;
+  trace?: {sourceId:string;regionId:number;area:number;holes:number;neighbors:number[];opacity:number};
   pivot?: Point;
   closed?: boolean; // 是否闭合
   // 变换
