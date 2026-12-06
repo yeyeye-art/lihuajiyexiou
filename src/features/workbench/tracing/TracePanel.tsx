@@ -1,0 +1,56 @@
+import {useEffect,useRef,useState} from 'react'
+import type {DesignObject,Layer} from '../embroidery/types'
+import {readMaterial,rasterURL} from '../utils/material'
+import {applyPreprocess,DEFAULT_PREPROCESS} from './preprocess'
+
+type Props={initial?:DesignObject; onApply:(layers:Layer[])=>void; close:()=>void}
+const fields = [
+ ['cropX','裁剪起点 X',0,99999],['cropY','裁剪起点 Y',0,99999],['cropW','裁剪宽（0 为全宽）',0,99999],['cropH','裁剪高（0 为全高）',0,99999],
+ ['brightness','亮度',-100,100],['contrast','对比度',-100,100],['saturation','饱和度',-100,100],['scale','工作副本比例',0.01,4]
+] as const
+export default function TracePanel({initial,onApply,close}:Props){
+ const [source,setSource]=useState(initial)
+ const [params,setParams]=useState({...DEFAULT_PREPROCESS,...initial?.preprocess})
+ const [error,say]=useState('')
+ const [original,setOriginal]=useState<HTMLImageElement>()
+ const [output,setOutput]=useState<HTMLCanvasElement>()
+ const preview=useRef<HTMLDivElement>(null)
+ const generation=useRef(0)
+ const ref=source?.sourceImage||source?.reference
+ useEffect(()=>()=>{generation.current++},[])
+ useEffect(()=>{let active=true;setOriginal(undefined);setOutput(undefined)
+   if(ref && rasterURL(ref.src)){const img=new Image();img.src=ref.src;img.decode().then(()=>{
+     if(active)setOriginal(img)
+   }).catch(()=>{if(active)say('图片解码失败')})}
+   return ()=>{active=false}
+ },[ref])
+ useEffect(()=>{setOutput(undefined);preview.current?.replaceChildren()
+   if(!original)return
+   try{const c=applyPreprocess(original,params);preview.current?.replaceChildren(c);setOutput(c);say('')}
+   catch(e){say((e as Error).message)}
+ },[original,params])
+ async function upload(file:File){
+   const token=++generation.current
+   try{const layer=await readMaterial(file);if(token!==generation.current)return
+     if(!layer.objects[0].reference){onApply([layer]);return}
+     setParams({...DEFAULT_PREPROCESS});setSource(layer.objects[0]);say('')
+   }catch(e){if(token===generation.current)say((e as Error).message)}
+ }
+ function layer(name:string,objects:DesignObject[],visible=true):Layer{
+   return {id:crypto.randomUUID(),name,objects,visible,locked:false,opacity:1,order:0,createdAt:Date.now()}
+ }
+ function raster(){
+   if(!source||!ref||!output)throw Error('请先载入图片')
+   return {...source,id:crypto.randomUUID(),sourceImage:ref,preprocess:{...params},reference:{src:output.toDataURL(),width:output.width,height:output.height}}
+ }
+ return <section className="lh-trace"><h3>智能描摹</h3>
+ <button onClick={close}>返回编辑</button><label>打开描摹素材<input type="file" accept="image/png,image/jpeg,image/webp,.svg" onChange={e=>{const f=e.target.files?.[0];e.target.value='';if(f)void upload(f)}}/></label>
+ <p role="status">{error}</p>
+ <div className="lh-trace-preview"><figure><figcaption>原图</figcaption>{original&&<img src={original.src} alt="原图预览"/>}</figure>
+ <figure><figcaption>处理结果</figcaption><div ref={preview}/></figure></div>
+ {original&&<><fieldset><legend>预处理</legend>{fields.map(([k,l,min,max])=><label key={k}>{l}<input type="number" min={min} max={max} step={k==='scale'?0.01:1} value={params[k]} onChange={e=>setParams({...params,[k]:Math.max(min,Math.min(max,Number(e.target.value)))})}/></label>)}
+ <label>旋转<select value={params.rotation} onChange={e=>setParams({...params,rotation:Number(e.target.value)})}>{[0,90,180,270].map(n=><option key={n}>{n}</option>)}</select></label>
+ {([['flipH','水平镜像'],['flipV','垂直镜像'],['denoise','边缘降噪']] as const).map(([k,l])=><label key={k}><input type="checkbox" checked={params[k]} onChange={e=>setParams({...params,[k]:e.target.checked})}/>{l}</label>)}</fieldset>
+ <button disabled={!output} onClick={()=>onApply([layer(source!.name+' · 处理副本',[raster()])])}>保存处理副本到工程</button></>}
+ </section>
+}

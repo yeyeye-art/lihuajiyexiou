@@ -34,11 +34,12 @@ export async function readMaterial(file: File): Promise<Layer> {
     const doc = new DOMParser().parseFromString(await file.text(), 'image/svg+xml');
     if (doc.documentElement.localName !== 'svg' || doc.querySelector('parsererror'))
       throw Error('SVG 文件格式有误');
+    const attrs=new Set(['xmlns','id','version','width','height','viewBox','d','points','fill','stroke','stroke-width']);
     for (const el of [doc.documentElement, ...doc.querySelectorAll('svg *')]) {
       if (
         !['svg', 'g', 'path', 'polygon', 'polyline', 'title', 'desc'].includes(el.localName) ||
         [...el.attributes].some(
-          (a) => /^(on|href$|style$|transform$)/i.test(a.localName) || /url\s*\(/i.test(a.value),
+          (a) => !attrs.has(a.name) || /^(on|href$|style$|transform$)/i.test(a.localName) || /url\s*\(/i.test(a.value),
         )
       )
         throw Error('请导出为路径 SVG，并展开变换、移除脚本、样式及外部引用');
@@ -83,6 +84,7 @@ export async function readMaterial(file: File): Promise<Layer> {
     const img = new Image();
     img.src = src;
     await img.decode();
+    if(img.naturalWidth*img.naturalHeight>64000000)throw Error('原图超过 6400 万像素');
     const obj = object(file.name);
     obj.type = 'image';
     obj.reference = { src, width: img.naturalWidth, height: img.naturalHeight };

@@ -41,6 +41,8 @@ export interface DesignObject {
   points?: Point[]; // path 类型的顶点
   pathData?: string;
   reference?: { src: string; width: number; height: number };
+  sourceImage?: { src: string; width: number; height: number };
+  preprocess?: import('../tracing/preprocess').PreprocessParams;
   pivot?: Point;
   closed?: boolean; // 是否闭合
   // 变换
