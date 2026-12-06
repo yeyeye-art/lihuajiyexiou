@@ -83,3 +83,42 @@
     overflow: auto;
   }
 }
+.lh-trace {
+  width: 100%;
+  min-width: 0;
+  overflow: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+.lh-trace-preview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+.lh-trace-preview figure {
+  min-width: 0;
+  margin: 0.4rem 0;
+}
+.lh-trace-preview img,
+.lh-trace-preview canvas,
+.lh-trace svg {
+  max-width: 100%;
+  height: auto;
+  max-height: 42vh;
+  background: #ece9e0;
+}
+.lh-trace fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.6rem 0;
+}
+.lh-trace label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+}
+.lh-trace input[type='number'] {
+  width: 5rem;
+}

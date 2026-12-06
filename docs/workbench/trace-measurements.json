@@ -1,0 +1,487 @@
+[
+  {
+    "name": "butterfly-0.png",
+    "vtracer": {
+      "ms": 76,
+      "bytes": 1028,
+      "paths": 2,
+      "iou": 0.9391
+    },
+    "imagetracer": {
+      "ms": 13,
+      "bytes": 1002,
+      "paths": 2,
+      "iou": 0.9277
+    },
+    "local": "7 个独立区域 · 分区 3 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "butterfly-1.png",
+    "vtracer": {
+      "ms": 83,
+      "bytes": 1290,
+      "paths": 2,
+      "iou": 0.9406
+    },
+    "imagetracer": {
+      "ms": 4,
+      "bytes": 921,
+      "paths": 2,
+      "iou": 0.925
+    },
+    "local": "5 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "butterfly-2.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1038,
+      "paths": 2,
+      "iou": 0.9321
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 959,
+      "paths": 2,
+      "iou": 0.9184
+    },
+    "local": "7 个独立区域 · 分区 3 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "butterfly-3.png",
+    "vtracer": {
+      "ms": 15,
+      "bytes": 1103,
+      "paths": 2,
+      "iou": 0.9355
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 974,
+      "paths": 2,
+      "iou": 0.9153
+    },
+    "local": "5 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "butterfly-4.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1430,
+      "paths": 3,
+      "iou": 0.9262
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 919,
+      "paths": 2,
+      "iou": 0.9173
+    },
+    "local": "7 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "cloud-0.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1465,
+      "paths": 1,
+      "iou": 0.5807
+    },
+    "imagetracer": {
+      "ms": 2,
+      "bytes": 271,
+      "paths": 1,
+      "iou": 0
+    },
+    "local": "2 个独立区域 · 分区 1 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "cloud-1.png",
+    "vtracer": {
+      "ms": 13,
+      "bytes": 1513,
+      "paths": 1,
+      "iou": 0.593
+    },
+    "imagetracer": {
+      "ms": 2,
+      "bytes": 271,
+      "paths": 1,
+      "iou": 0
+    },
+    "local": "2 个独立区域 · 分区 1 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "cloud-2.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1527,
+      "paths": 1,
+      "iou": 0.5702
+    },
+    "imagetracer": {
+      "ms": 2,
+      "bytes": 271,
+      "paths": 1,
+      "iou": 0
+    },
+    "local": "2 个独立区域 · 分区 1 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "cloud-3.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1482,
+      "paths": 1,
+      "iou": 0.5726
+    },
+    "imagetracer": {
+      "ms": 2,
+      "bytes": 271,
+      "paths": 1,
+      "iou": 0
+    },
+    "local": "2 个独立区域 · 分区 1 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "cloud-4.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1405,
+      "paths": 1,
+      "iou": 0.5679
+    },
+    "imagetracer": {
+      "ms": 2,
+      "bytes": 269,
+      "paths": 1,
+      "iou": 0
+    },
+    "local": "2 个独立区域 · 分区 1 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "koi-0.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 720,
+      "paths": 1,
+      "iou": 0.8968
+    },
+    "imagetracer": {
+      "ms": 2,
+      "bytes": 699,
+      "paths": 2,
+      "iou": 0.8929
+    },
+    "local": "2 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "koi-1.png",
+    "vtracer": {
+      "ms": 13,
+      "bytes": 782,
+      "paths": 1,
+      "iou": 0.908
+    },
+    "imagetracer": {
+      "ms": 2,
+      "bytes": 695,
+      "paths": 2,
+      "iou": 0.8919
+    },
+    "local": "2 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "koi-2.png",
+    "vtracer": {
+      "ms": 13,
+      "bytes": 604,
+      "paths": 1,
+      "iou": 0.9036
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 755,
+      "paths": 2,
+      "iou": 0.8958
+    },
+    "local": "2 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "koi-3.png",
+    "vtracer": {
+      "ms": 13,
+      "bytes": 737,
+      "paths": 1,
+      "iou": 0.8926
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 661,
+      "paths": 2,
+      "iou": 0.8886
+    },
+    "local": "3 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "koi-4.png",
+    "vtracer": {
+      "ms": 13,
+      "bytes": 673,
+      "paths": 1,
+      "iou": 0.8922
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 695,
+      "paths": 2,
+      "iou": 0.903
+    },
+    "local": "2 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "line-0.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1843,
+      "paths": 1,
+      "iou": 0.7261
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 1068,
+      "paths": 3,
+      "iou": 0.679
+    },
+    "local": "1 个独立区域 · 分区 1 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "line-1.png",
+    "vtracer": {
+      "ms": 13,
+      "bytes": 1747,
+      "paths": 1,
+      "iou": 0.7475
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 1519,
+      "paths": 3,
+      "iou": 0.6294
+    },
+    "local": "1 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "line-2.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 718,
+      "paths": 1,
+      "iou": 0.6811
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 900,
+      "paths": 3,
+      "iou": 0.512
+    },
+    "local": "1 个独立区域 · 分区 1 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "line-3.png",
+    "vtracer": {
+      "ms": 13,
+      "bytes": 1668,
+      "paths": 1,
+      "iou": 0.7378
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 1093,
+      "paths": 3,
+      "iou": 0.6414
+    },
+    "local": "1 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "line-4.png",
+    "vtracer": {
+      "ms": 18,
+      "bytes": 1447,
+      "paths": 1,
+      "iou": 0.6939
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 931,
+      "paths": 3,
+      "iou": 0.6937
+    },
+    "local": "1 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "pear-0.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1250,
+      "paths": 2,
+      "iou": 0.9256
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 1261,
+      "paths": 3,
+      "iou": 0.9131
+    },
+    "local": "2 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "pear-1.png",
+    "vtracer": {
+      "ms": 17,
+      "bytes": 1124,
+      "paths": 2,
+      "iou": 0.9261
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 1203,
+      "paths": 3,
+      "iou": 0.9069
+    },
+    "local": "2 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "pear-2.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1101,
+      "paths": 2,
+      "iou": 0.9113
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 1213,
+      "paths": 3,
+      "iou": 0.9053
+    },
+    "local": "2 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "pear-3.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1118,
+      "paths": 2,
+      "iou": 0.9178
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 2187,
+      "paths": 11,
+      "iou": 0.9097
+    },
+    "local": "2 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "pear-4.png",
+    "vtracer": {
+      "ms": 14,
+      "bytes": 1118,
+      "paths": 2,
+      "iou": 0.9257
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 1227,
+      "paths": 3,
+      "iou": 0.8908
+    },
+    "local": "2 个独立区域 · 分区 2 ms · 轮廓 1 ms"
+  },
+  {
+    "name": "photo-0.png",
+    "vtracer": {
+      "ms": 41,
+      "bytes": 51994,
+      "paths": 170,
+      "iou": 0.9813
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 20748,
+      "paths": 88,
+      "iou": 0.9172
+    },
+    "local": "101 个独立区域 · 分区 7 ms · 轮廓 2 ms"
+  },
+  {
+    "name": "photo-1.png",
+    "vtracer": {
+      "ms": 43,
+      "bytes": 55994,
+      "paths": 166,
+      "iou": 0.9733
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 20643,
+      "paths": 92,
+      "iou": 0.921
+    },
+    "local": "87 个独立区域 · 分区 8 ms · 轮廓 3 ms"
+  },
+  {
+    "name": "photo-2.png",
+    "vtracer": {
+      "ms": 43,
+      "bytes": 54405,
+      "paths": 167,
+      "iou": 1
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 18265,
+      "paths": 85,
+      "iou": 0.8851
+    },
+    "local": "88 个独立区域 · 分区 8 ms · 轮廓 2 ms"
+  },
+  {
+    "name": "photo-3.png",
+    "vtracer": {
+      "ms": 44,
+      "bytes": 54569,
+      "paths": 160,
+      "iou": 0.9604
+    },
+    "imagetracer": {
+      "ms": 4,
+      "bytes": 21478,
+      "paths": 96,
+      "iou": 0.826
+    },
+    "local": "90 个独立区域 · 分区 7 ms · 轮廓 2 ms"
+  },
+  {
+    "name": "photo-4.png",
+    "vtracer": {
+      "ms": 40,
+      "bytes": 54130,
+      "paths": 148,
+      "iou": 0.9583
+    },
+    "imagetracer": {
+      "ms": 3,
+      "bytes": 19268,
+      "paths": 82,
+      "iou": 0.7632
+    },
+    "local": "102 个独立区域 · 分区 7 ms · 轮廓 2 ms"
+  },
+  {
+    "name": "flower-1024",
+    "preprocessIncludingUploadMs": 127,
+    "local": "699 个独立区域 · 分区 52 ms · 轮廓 28 ms"
+  }
+]
