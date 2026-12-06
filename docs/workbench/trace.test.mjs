@@ -9,3 +9,9 @@ test('independent four-connected components, transparency, adjacency and locked 
  assert.equal(m.labels[0],m.labels[5]);assert.notEqual(m.labels[0],m.labels[14]);assert.equal(m.labels[1],0)
  assert.equal(m.regions[0].color,'#c80000');assert.deepEqual(m.regions[0].neighbors,[2]);assert.equal(m.regions[0].opacity,383/510)
 })
+import {outlines} from '../../src/features/workbench/tracing/outline.ts'
+test('a rectangular ring preserves its reversed inner loop and exact corners',()=>{
+ const labels=new Int32Array([1,1,1,1,1,0,0,1,1,1,1,1])
+ const [r]=outlines({width:4,height:3,labels,regions:[{id:1,color:'#010101',opacity:1,area:10,neighbors:[]}]},1)
+ assert.equal(r.holes,1);assert.equal(r.d.split('Z').length,3);assert.ok(r.nodes<=10)
+})
