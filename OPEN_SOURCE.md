@@ -33,3 +33,6 @@ Driver.js 固定为 1.12.1，使用 MIT 许可；版权声明同时保留在网�
 [绣稿打印分页模块](tools/print-layout/README.md)及其测试和说明按该目录的 MIT 许可开放。
 
 专业译绣工作台第一阶段的原创源码（src/features/workbench/）、示例、说明、运行截图和验收用例（docs/workbench/）按 [MIT License](licenses/WORKBENCH-MIT.txt) 开源。用户导入的照片和作品由其各自权利人授权。
+
+第二阶段工作台新增的原创描摹代码与测试沿用上述工作台 MIT 许可。`docs/workbench/tracing-fixtures/flower.jpg` 和五张 `photo-*.png` 适用 **CC BY 2.0**。使用这六个文件时请保留摄影者署名、原作、许可链接及修改说明。[测试图片逐项授权](docs/workbench/tracing-fixtures/README.md)
+五张花卉照片的矢量描摹结果（`docs/workbench/tracing-results/photo-*.svg`）同样按 CC BY 2.0 提供，署名和原图出处见[测试图片授权](docs/workbench/tracing-fixtures/README.md)。其余 25 张原创几何图样的描摹结果沿用工作台 MIT 许可。
