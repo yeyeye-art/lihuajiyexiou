@@ -21,6 +21,17 @@ export default function RegionPanel({ canvas, apply }: Props) {
   const points = useRef<[number, number][]>([]),
     thread = useRef<Worker | null>(null);
   const current = regions.find((r) => r.id === id);
+  const candidates = regions.filter((r) => current?.neighbors.includes(r.id));
+  function difference(hex: string) {
+    return [1, 3, 5].reduce(
+      (s, i) =>
+        s + (parseInt(hex.slice(i, i + 2), 16) - parseInt(current!.color.slice(i, i + 2), 16)) ** 2,
+      0,
+    );
+  }
+  const suggested = candidates
+    .filter((r) => difference(r.color) < 50 ** 2)
+    .sort((a, b) => difference(a.color) - difference(b.color))[0];
   function cancel() {
     thread.current?.terminate();
     thread.current = null;
@@ -39,10 +50,7 @@ export default function RegionPanel({ canvas, apply }: Props) {
   function run() {
     cancel();
     const palette = locked.trim() ? locked.trim().split(/[\s,，]+/) : [];
-    if (
-      palette.some((c) => !/^#[a-f\d]{6}$/i.test(c)) ||
-      palette.length > colors
-    ) {
+    if (palette.some((c) => !/^#[a-f\d]{6}$/i.test(c)) || palette.length > colors) {
       say('请填写不超过色数的 #RRGGBB 色值');
       return;
     }
@@ -64,9 +72,7 @@ export default function RegionPanel({ canvas, apply }: Props) {
       }
       setRegions(m.regions);
       select((prev) =>
-        m.regions.some((r: Outline) => r.id === prev)
-          ? prev
-          : m.regions[0]?.id || 0,
+        m.regions.some((r: Outline) => r.id === prev) ? prev : m.regions[0]?.id || 0,
       );
       setHistory([m.undo, m.redo]);
       say(
@@ -139,9 +145,7 @@ export default function RegionPanel({ canvas, apply }: Props) {
             min="4"
             max="64"
             value={colors}
-            onChange={(e) =>
-              setColors(Math.min(64, Math.max(4, Math.round(+e.target.value))))
-            }
+            onChange={(e) => setColors(Math.min(64, Math.max(4, Math.round(+e.target.value))))}
           />
         </label>
         <label>
@@ -155,11 +159,7 @@ export default function RegionPanel({ canvas, apply }: Props) {
         </label>
         <label>
           锁定色（空格分隔）
-          <input
-            value={locked}
-            placeholder="#f4ede1"
-            onChange={(e) => setLocked(e.target.value)}
-          />
+          <input value={locked} placeholder="#f4ede1" onChange={(e) => setLocked(e.target.value)} />
         </label>
       </fieldset>
       <button disabled={busy} onClick={run}>
@@ -191,11 +191,9 @@ export default function RegionPanel({ canvas, apply }: Props) {
           <label>
             修正工具
             <select value={tool} onChange={(e) => setTool(e.target.value)}>
-              {['选择', '直线分割', '补画', '擦除', '新增', '轮廓锚点'].map(
-                (v) => (
-                  <option key={v}>{v}</option>
-                ),
-              )}
+              {['选择', '直线分割', '手绘分割', '补画', '擦除', '新增', '轮廓锚点'].map((v) => (
+                <option key={v}>{v}</option>
+              ))}
             </select>
           </label>
           <svg
@@ -210,9 +208,7 @@ export default function RegionPanel({ canvas, apply }: Props) {
             onPointerDown={(e) => {
               if (busy) return;
               if (tool === '选择' || tool === '轮廓锚点') {
-                const n = Number(
-                  (e.target as Element).getAttribute('data-region'),
-                );
+                const n = Number((e.target as Element).getAttribute('data-region'));
                 if (n) select(n);
                 return;
               }
@@ -236,14 +232,18 @@ export default function RegionPanel({ canvas, apply }: Props) {
               points.current = [];
               draw([]);
               const kind =
-                tool === '直线分割'
+                tool === '直线分割' || tool === '手绘分割'
                   ? 'split'
                   : tool === '补画'
                     ? 'paint'
                     : tool === '擦除'
                       ? 'erase'
                       : 'new';
-              edit({ kind, id, line });
+              edit({
+                kind,
+                id,
+                line: tool === '直线分割' ? [line[0], line[line.length - 1]] : line,
+              });
             }}
           >
             {regions.map((r) => (
@@ -296,14 +296,10 @@ export default function RegionPanel({ canvas, apply }: Props) {
                 onChange={(e) => setBatchColor(e.target.value)}
               />
             </label>
-            <button
-              onClick={() => edit({ kind: 'replace', id, color: batchColor })}
-            >
+            <button onClick={() => edit({ kind: 'replace', id, color: batchColor })}>
               替换所有同色区域
             </button>
-            <button onClick={() => edit({ kind: 'palette', id })}>
-              匹配梨花季六色谱
-            </button>
+            <button onClick={() => edit({ kind: 'palette', id })}>匹配梨花季六色谱</button>
             <button onClick={() => edit({ kind: 'local', id, colors: 4 })}>
               仅对此区域重新分四色
             </button>
@@ -312,30 +308,31 @@ export default function RegionPanel({ canvas, apply }: Props) {
               <input
                 type="color"
                 value={current?.color || '#000000'}
-                onChange={(e) =>
-                  edit({ kind: 'color', id, color: e.target.value })
-                }
+                onChange={(e) => edit({ kind: 'color', id, color: e.target.value })}
               />
             </label>
             <label>
               合并相邻区域
               <select
                 value=""
-                onChange={(e) =>
-                  edit({ kind: 'merge', id, other: +e.target.value })
-                }
+                onChange={(e) => edit({ kind: 'merge', id, other: +e.target.value })}
               >
                 <option value="">请选择</option>
-                {current?.neighbors.map((n) => (
-                  <option key={n} value={n}>
-                    区域 {n}
-                  </option>
-                ))}
+                {candidates
+                  .map((r) => r.id)
+                  .map((n) => (
+                    <option key={n} value={n}>
+                      区域 {n}
+                    </option>
+                  ))}
               </select>
             </label>
-            <button onClick={() => edit({ kind: 'delete', id })}>
-              删除区域
-            </button>
+            {suggested && (
+              <button onClick={() => edit({ kind: 'merge', id, other: suggested.id })}>
+                合并建议 · 相邻近色区域 {suggested.id}
+              </button>
+            )}
+            <button onClick={() => edit({ kind: 'delete', id })}>删除区域</button>
           </fieldset>
           {tool === '轮廓锚点' && current && (
             <CurveEditor
@@ -351,16 +348,10 @@ export default function RegionPanel({ canvas, apply }: Props) {
       )}
       {(history[0] > 0 || history[1] > 0) && (
         <>
-          <button
-            disabled={busy || !history[0]}
-            onClick={() => send({ undo: true })}
-          >
+          <button disabled={busy || !history[0]} onClick={() => send({ undo: true })}>
             撤销修正
           </button>
-          <button
-            disabled={busy || !history[1]}
-            onClick={() => send({ redo: true })}
-          >
+          <button disabled={busy || !history[1]} onClick={() => send({ redo: true })}>
             重做修正
           </button>
         </>

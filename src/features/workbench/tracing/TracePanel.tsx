@@ -22,13 +22,7 @@ const fields = [
   ['saturation', '饱和度', -100, 100],
   ['scale', '工作副本比例', 0.01, 4],
 ] as const;
-export default function TracePanel({
-  initial,
-  width,
-  height,
-  onApply,
-  close,
-}: Props) {
+export default function TracePanel({ initial, width, height, onApply, close }: Props) {
   const [source, setSource] = useState(initial);
   const [params, setParams] = useState({
     ...DEFAULT_PREPROCESS,
@@ -43,25 +37,61 @@ export default function TracePanel({
   const [output, setOutput] = useState<HTMLCanvasElement>();
   const preview = useRef<HTMLDivElement>(null);
   const stroke = useRef<Mark[]>([]);
-  const ai=useRef<Worker|null>(null),[aiState,setAiState]=useState('');
-  useEffect(()=>{setAiState('');return ()=>{ai.current?.terminate();ai.current=null;};},[original,params,mask]);
-  function subject(){
-    if(!original)return;
-    if(typeof Worker==='undefined'||typeof OffscreenCanvas==='undefined'||typeof WebAssembly==='undefined'||!crypto.subtle){setAiState('本设备无法运行模型，可继续使用本地蒙版');return;}
-    try{
-      const c=applyPreprocess(original,params), pixels=c.getContext('2d')!.getImageData(0,0,c.width,c.height).data;
-      const worker=new Worker(new URL('./subject.worker.ts',import.meta.url),{type:'module'});ai.current=worker;
-      const stop=(message:string)=>{worker.terminate();ai.current=null;setAiState(message);};
+  const ai = useRef<Worker | null>(null),
+    [aiState, setAiState] = useState('');
+  useEffect(() => {
+    setAiState('');
+    return () => {
+      ai.current?.terminate();
+      ai.current = null;
+    };
+  }, [original, params, mask]);
+  function subject() {
+    if (!original) return;
+    if (
+      typeof Worker === 'undefined' ||
+      typeof OffscreenCanvas === 'undefined' ||
+      typeof WebAssembly === 'undefined' ||
+      !crypto.subtle
+    ) {
+      setAiState('本设备无法运行模型，可继续使用本地蒙版');
+      return;
+    }
+    try {
+      const c = applyPreprocess(original, params),
+        pixels = c.getContext('2d')!.getImageData(0, 0, c.width, c.height).data;
+      const worker = new Worker(new URL('./subject.worker.ts', import.meta.url), {
+        type: 'module',
+      });
+      ai.current = worker;
+      const stop = (message: string) => {
+        worker.terminate();
+        ai.current = null;
+        setAiState(message);
+      };
       setAiState('准备下载模型');
-      worker.onerror=()=>stop('推理失败，可继续使用本地蒙版');
-      worker.onmessage=({data})=>{if(ai.current!==worker)return;
-        if(data.status)setAiState(data.status);
-        else if(data.bits){stop('');setMask(m=>({...m,auto:false,marks:m.marks.filter(p=>p.kind==='erase'||p.kind==='brush'),subject:{bits:data.bits,recipe:JSON.stringify(params)}}));}
-        else stop(data.error+'，可继续使用本地蒙版');};
-      const points=mask.marks.filter(p=>p.kind==='keep'||p.kind==='remove');
-      if(!points.some(p=>p.kind==='keep'))points.unshift({kind:'keep',x:.5,y:.5});
-      worker.postMessage({pixels,width:c.width,height:c.height,points},[pixels.buffer]);
-    }catch(err){ai.current?.terminate();ai.current=null;setAiState((err as Error).message+'，可继续使用本地蒙版');}
+      worker.onerror = () => stop('推理失败，可继续使用本地蒙版');
+      worker.onmessage = ({ data }) => {
+        if (ai.current !== worker) return;
+        if (data.status) setAiState(data.status);
+        else if (data.bits) {
+          stop('');
+          setMask((m) => ({
+            ...m,
+            auto: false,
+            marks: m.marks.filter((p) => p.kind === 'erase' || p.kind === 'brush'),
+            subject: { bits: data.bits, recipe: JSON.stringify(params) },
+          }));
+        } else stop(data.error + '，可继续使用本地蒙版');
+      };
+      const points = mask.marks.filter((p) => p.kind === 'keep' || p.kind === 'remove');
+      if (!points.some((p) => p.kind === 'keep')) points.unshift({ kind: 'keep', x: 0.5, y: 0.5 });
+      worker.postMessage({ pixels, width: c.width, height: c.height, points }, [pixels.buffer]);
+    } catch (err) {
+      ai.current?.terminate();
+      ai.current = null;
+      setAiState((err as Error).message + '，可继续使用本地蒙版');
+    }
   }
   function mark(e: React.PointerEvent<HTMLDivElement>): Mark {
     const b = output!.getBoundingClientRect();
@@ -106,11 +136,11 @@ export default function TracePanel({
     if (!original) return;
     try {
       const c = applyPreprocess(original, params);
-      const subject=mask.subject?.recipe===JSON.stringify(params)?mask.subject:undefined;
+      const subject = mask.subject?.recipe === JSON.stringify(params) ? mask.subject : undefined;
       if (subject || mask.auto || mask.marks.length) {
         const ctx = c.getContext('2d')!,
           im = ctx.getImageData(0, 0, c.width, c.height);
-        maskPixels(im.data, c.width, c.height, {...mask,subject});
+        maskPixels(im.data, c.width, c.height, { ...mask, subject });
         ctx.putImageData(im, 0, 0);
       }
       preview.current?.replaceChildren(c);
@@ -199,21 +229,13 @@ export default function TracePanel({
             }}
             style={{ touchAction: 'none' }}
             onPointerMove={(e) => {
-              if (
-                !stroke.current.length ||
-                !output ||
-                !['brush', 'erase'].includes(mode)
-              )
-                return;
+              if (!stroke.current.length || !output || !['brush', 'erase'].includes(mode)) return;
               const a = stroke.current[stroke.current.length - 1],
                 b = mark(e);
               const steps = Math.min(
                 1024,
                 Math.ceil(
-                  Math.hypot(
-                    (a.x - b.x) * output.width,
-                    (a.y - b.y) * output.height,
-                  ) /
+                  Math.hypot((a.x - b.x) * output.width, (a.y - b.y) * output.height) /
                     Math.max(1, Math.min(output.width, output.height) * 0.015),
                 ),
               );
@@ -230,8 +252,7 @@ export default function TracePanel({
             onPointerUp={() => {
               const added = stroke.current;
               stroke.current = [];
-              if (added.length)
-                setMask((m) => ({ ...m, marks: [...m.marks, ...added] }));
+              if (added.length) setMask((m) => ({ ...m, marks: [...m.marks, ...added] }));
             }}
           />
         </figure>
@@ -262,9 +283,7 @@ export default function TracePanel({
               旋转
               <select
                 value={params.rotation}
-                onChange={(e) =>
-                  setParams({ ...params, rotation: Number(e.target.value) })
-                }
+                onChange={(e) => setParams({ ...params, rotation: Number(e.target.value) })}
               >
                 {[0, 90, 180, 270].map((n) => (
                   <option key={n}>{n}</option>
@@ -282,9 +301,7 @@ export default function TracePanel({
                 <input
                   type="checkbox"
                   checked={params[k]}
-                  onChange={(e) =>
-                    setParams({ ...params, [k]: e.target.checked })
-                  }
+                  onChange={(e) => setParams({ ...params, [k]: e.target.checked })}
                 />
                 {l}
               </label>
@@ -292,9 +309,23 @@ export default function TracePanel({
           </fieldset>
           <fieldset>
             <legend>本地背景与蒙版</legend>
-            <button disabled={!output || !!ai.current} onClick={subject}>AI 提取主体（首次约 25 MB）</button>
-            {ai.current && <button onClick={()=>{ai.current?.terminate();ai.current=null;setAiState('已取消');}}>取消 AI 处理</button>}
-            {mask.subject?.recipe===JSON.stringify(params) && <button onClick={()=>setMask({...mask,subject:undefined})}>移除 AI 蒙版</button>}
+            <button disabled={!output || !!ai.current} onClick={subject}>
+              AI 提取主体（首次约 25 MB）
+            </button>
+            {ai.current && (
+              <button
+                onClick={() => {
+                  ai.current?.terminate();
+                  ai.current = null;
+                  setAiState('已取消');
+                }}
+              >
+                取消 AI 处理
+              </button>
+            )}
+            {mask.subject?.recipe === JSON.stringify(params) && (
+              <button onClick={() => setMask({ ...mask, subject: undefined })}>移除 AI 蒙版</button>
+            )}
             <span role="status">{aiState}</span>
             <label>
               <input
@@ -311,17 +342,12 @@ export default function TracePanel({
                 min="0"
                 max="120"
                 value={mask.tolerance}
-                onChange={(e) =>
-                  setMask({ ...mask, tolerance: +e.target.value })
-                }
+                onChange={(e) => setMask({ ...mask, tolerance: +e.target.value })}
               />
             </label>
             <label>
               点击处理图
-              <select
-                value={mode}
-                onChange={(e) => setMode(e.target.value as Mark['kind'])}
-              >
+              <select value={mode} onChange={(e) => setMode(e.target.value as Mark['kind'])}>
                 <option value="remove">标记背景</option>
                 <option value="keep">保护前景色</option>
                 <option value="erase">擦除局部</option>
@@ -330,9 +356,7 @@ export default function TracePanel({
             </label>
             <button
               disabled={!mask.marks.length}
-              onClick={() =>
-                setMask({ ...mask, marks: mask.marks.slice(0, -1) })
-              }
+              onClick={() => setMask({ ...mask, marks: mask.marks.slice(0, -1) })}
             >
               撤销标记
             </button>
@@ -354,9 +378,7 @@ export default function TracePanel({
           </fieldset>
           <button
             disabled={!output}
-            onClick={() =>
-              onApply([layer(source!.name + ' · 处理副本', [raster()])])
-            }
+            onClick={() => onApply([layer(source!.name + ' · 处理副本', [raster()])])}
           >
             保存处理副本到工程
           </button>
@@ -365,11 +387,7 @@ export default function TracePanel({
               canvas={output}
               apply={(regions) => {
                 const image = raster(),
-                  sourceLayer = layer(
-                    source!.name + ' · 描摹原图',
-                    [image],
-                    false,
-                  );
+                  sourceLayer = layer(source!.name + ' · 描摹原图', [image], false);
                 const objects = regions.map((r) => ({
                   id: crypto.randomUUID(),
                   name: '区域 ' + r.id,
@@ -389,10 +407,7 @@ export default function TracePanel({
                     opacity: r.opacity,
                   },
                 }));
-                onApply([
-                  sourceLayer,
-                  layer(source!.name + ' · 矢量分区', objects),
-                ]);
+                onApply([sourceLayer, layer(source!.name + ' · 矢量分区', objects)]);
               }}
             />
           )}

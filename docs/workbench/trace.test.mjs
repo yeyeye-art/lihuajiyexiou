@@ -27,9 +27,7 @@ test('a rectangular ring preserves its reversed inner loop and exact corners', (
       width: 4,
       height: 3,
       labels,
-      regions: [
-        { id: 1, color: '#010101', opacity: 1, area: 10, neighbors: [] },
-      ],
+      regions: [{ id: 1, color: '#010101', opacity: 1, area: 10, neighbors: [] }],
     },
     1,
   );
@@ -59,6 +57,24 @@ test('merge, split, recolor and brush change the selected label only', () => {
   assert.equal(before.regions.length, 3);
 });
 import { maskPixels } from '../../src/features/workbench/tracing/mask.ts';
+test('freehand split follows its bend and conserves the original area', () => {
+  const map = segment(new Uint8ClampedArray(5 * 5 * 4).fill(255), 5, 5, 4);
+  const cut = (line) => correct(map, { kind: 'split', id: 1, line });
+  const straight = cut([
+      [2, 0],
+      [2, 5],
+    ]),
+    bent = cut([
+      [2, 0],
+      [4, 2],
+      [2, 5],
+    ]);
+  assert.notDeepEqual(bent.labels, straight.labels);
+  assert.equal(
+    bent.regions.reduce((n, r) => n + r.area, 0),
+    25,
+  );
+});
 import {
   encode,
   decode,
@@ -75,9 +91,7 @@ test('curve controls round-trip, stair edges smooth and structural corners stay 
   assert.throws(() => checkGeometry(decode('M0 0L10 10L0 9L12 0Z')));
 });
 test('local colour separation keeps other IDs and pixel ownership; palette replacement preserves geometry', () => {
-  const bytes = new Uint8ClampedArray([
-    255, 0, 0, 255, 0, 128, 0, 255, 13, 90, 50, 255,
-  ]);
+  const bytes = new Uint8ClampedArray([255, 0, 0, 255, 0, 128, 0, 255, 13, 90, 50, 255]);
   const input = {
     width: 3,
     height: 1,
@@ -99,13 +113,7 @@ test('local colour separation keeps other IDs and pixel ownership; palette repla
     ),
   );
   assert.throws(
-    () =>
-      correct(
-        input,
-        { kind: 'geometry', id: 1, geometry: 'M0 0L3 0L0 1Z' },
-        undefined,
-        bytes,
-      ),
+    () => correct(input, { kind: 'geometry', id: 1, geometry: 'M0 0L3 0L0 1Z' }, undefined, bytes),
     /相邻/,
   );
 });
