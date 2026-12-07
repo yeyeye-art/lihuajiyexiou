@@ -1,0 +1,38 @@
+[
+  {
+    "count": 10000,
+    "inputBytes": 3022096,
+    "loadAndFirstFrameMs": 289,
+    "fps": 60,
+    "elapsedMs": 334.10000000009313,
+    "width": 900,
+    "height": 640,
+    "heap": 35244446,
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Ti (0x00002D04) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "count": 50000,
+    "inputBytes": 15171031,
+    "loadAndFirstFrameMs": 1237,
+    "fps": 60,
+    "elapsedMs": 333.5,
+    "width": 900,
+    "height": 640,
+    "heap": 285414963,
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Ti (0x00002D04) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  {
+    "count": 100000,
+    "inputBytes": 30333327,
+    "loadAndFirstFrameMs": 2427,
+    "fps": 60,
+    "elapsedMs": 333.0999999999767,
+    "width": 900,
+    "height": 640,
+    "heap": 420084700,
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Ti (0x00002D04) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  }
+]
