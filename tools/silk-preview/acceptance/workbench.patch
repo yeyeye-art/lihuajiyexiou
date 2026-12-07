@@ -1,0 +1,231 @@
+diff --git a/src/App.tsx b/src/App.tsx
+index a8c2293..0fac9ca 100644
+--- a/src/App.tsx
++++ b/src/App.tsx
+@@ -12,6 +12,7 @@ import Editor from './pro-editor/Editor'
+ 
+ 
+ import StitchWorkspace from './workbench/stitch-design/StitchWorkspace'
++import {visiblePlans} from './rendering/adapter/projectPlans'
+ import { SimulationWorkspace } from './workbench/simulation/SimulationWorkspace'
+ import CraftLabWorkspace from './workbench/craft-lab/CraftLabWorkspace'
+ import CreativeLabWorkspace from './workbench/creative-lab/CreativeLabWorkspace'
+@@ -160,7 +161,7 @@ export default function App() {
+       )}
+       {mode === 'simulation' && (
+         <div className="main-area" style={{ background: '#f9f8f5', padding: 0 }}>
+-          <SimulationWorkspace regions={[]} />
++          <SimulationWorkspace regions={visiblePlans(project)} />
+         </div>
+       )}
+       {mode === 'craft-lab' && (
+diff --git a/src/workbench/stitch-design/StitchWorkspace.tsx b/src/workbench/stitch-design/StitchWorkspace.tsx
+index ca7782b..6ca45ed 100644
+--- a/src/workbench/stitch-design/StitchWorkspace.tsx
++++ b/src/workbench/stitch-design/StitchWorkspace.tsx
+@@ -7,6 +7,7 @@
+ import { useState, useEffect } from 'react'
+ import {useProjectStore} from '../../store/projectStore'
+ import {regionMillimeters} from '../../pro-editor/tracing/regionMillimeters'
++import {signature,type PlannedProject} from '../../rendering/adapter/projectPlans'
+ import {clipSegmentToRegion} from '../../embroidery/geometry/clipping'
+ import { StitchSegment, EmbroideryRegionV2 } from '../../embroidery/stitch-types'
+ import { generateStraightStitches } from '../../embroidery/stitches/straight'
+@@ -32,7 +33,7 @@ export default function StitchWorkspace() {
+   const objects=project?.layers.filter(l=>l.visible).flatMap(l=>l.objects).filter(o=>'trace' in o && o.pathData) || []
+   const [selected,select]=useState('')
+   const object=objects.find(o=>o.id===selected)||objects[0]
+-  useEffect(()=>{setStitches([]);setDiagnostic('')},[project,object,stitchType,angleDeg,spacingMm,stitchLengthMm,batches])
++  useEffect(()=>{setStitches([]);setDiagnostic('')},[object,stitchType,angleDeg,spacingMm,stitchLengthMm,batches])
+   function generate(){
+     if(!object || !project)return
+     setGenerating(true)
+@@ -60,6 +61,14 @@ export default function StitchWorkspace() {
+ 
+       result=result.flatMap(s=>clipSegmentToRegion(s.startMm,s.endMm,outer,holes).map(({start,end})=>({...s,startMm:start,endMm:end,lengthMm:Math.hypot(end.x-start.x,end.y-start.y)}))).map((s,i)=>({...s,id:object.id+'-'+i,regionId:object.id,order:i}))
+       setStitches(result)
++      const path=(ring:Point[])=>ring.map((p,i)=>(i?'L':'M')+p.x+' '+p.y).join('')+'Z'
++      const area=(ring:Point[])=>Math.abs(ring.reduce((sum,p,i)=>{const q=ring[(i+1)%ring.length];return sum+p.x*q.y-p.y*q.x},0))/2
++      const region:EmbroideryRegionV2={id:object.id,name:object.name,color:object.fillColor,
++        outerPathMm:path(outer),holesMm:holes.map(path),areaMm2:area(outer)-holes.reduce((sum,h)=>sum+area(h),0),
++        layerId:project.layers.find(l=>l.objects.some(o=>o.id===object.id))!.id,sourceImageId:object.trace!.sourceId,
++        stitchType,directionDeg:angleDeg,spacingMm,stitchLengthMm,batchId:result[0]?.batchId||'',stitchSegments:result,
++        knots:[],isManualEdited:false,algorithmVersion:'3.7',seed:42}
++      useProjectStore.getState().updateProject(p=>({...p,stitchPlans:{...(p as PlannedProject).stitchPlans,[object.id]:{region,signature:signature(project,object)}}}),'保存区域针迹计划')
+ 
+       // 运行诊断
+       const diag = diagnoseStitches(result, object.id, outer, holes)
+diff --git a/src/workbench/simulation/SimulationWorkspace.tsx b/src/workbench/simulation/SimulationWorkspace.tsx
+index 78c024b..8f157cd 100644
+--- a/src/workbench/simulation/SimulationWorkspace.tsx
++++ b/src/workbench/simulation/SimulationWorkspace.tsx
+@@ -3,7 +3,9 @@
+  * 左侧渲染对象列表 / 中央3D预览 / 右侧材质光照底布控制
+  */
+ 
+-import { useEffect, useRef, useState, useCallback } from 'react'
++import { useEffect, useRef, useState, useCallback, useMemo } from 'react'
++import {renderSceneToCanvas} from '../../rendering/geometry/canvas-renderer'
++import {useProjectStore} from '../../store/projectStore'
+ import type { EmbroideryRegionV2 } from '../../embroidery/stitch-types'
+ import {
+   adaptRegionsToRenderScene,
+@@ -22,43 +24,75 @@ interface SimulationWorkspaceProps {
+ }
+ 
+ export function SimulationWorkspace({ regions }: SimulationWorkspaceProps) {
++  const saved=(useProjectStore.getState().project as {silkView?:{material:ThreadMaterialConfig;lighting:Partial<LightingConfig>;preset:string;view:'front'|'oblique'|'top'}}|null)?.silkView
++  const [flat,setFlat]=useState(false),[fraction,setFraction]=useState(1),[playing,play]=useState(false)
++  const fallback=useRef<HTMLCanvasElement>(null)
++  const initialCamera=useRef((saved as {camera?:{position:number[];target:number[]}}|undefined)?.camera)
++  const initialDisplay=(saved as {display?:{cloth:string;frame:string;quality:number}}|undefined)?.display
++  const [cloth,setCloth]=useState(initialDisplay?.cloth||'#f5f0e8'),[frame,setFrame]=useState(initialDisplay?.frame||'plain'),[quality,setQuality]=useState(initialDisplay?.quality||1)
++  const [isolated,isolate]=useState(''),[batch,pickBatch]=useState('')
++  const [weave,setWeave]=useState((initialDisplay as {weave?:string}|undefined)?.weave||'silk')
+   const canvasRef = useRef<HTMLCanvasElement>(null)
+   const sceneRef = useRef<EmbroideryScene | null>(null)
+ 
+   // 状态
+-  const [activeMaterial, setActiveMaterial] = useState<string>('silk-6a')
+-  const [materialParams, setMaterialParams] = useState<ThreadMaterialConfig>(SILK_PRESET)
+-  const [lightingConfig, setLightingConfig] = useState<Partial<LightingConfig>>({})
+-  const [selectedPreset, setSelectedPreset] = useState<string>('daylight')
+-  const [viewMode, setViewMode] = useState<'front' | 'oblique' | 'top'>('oblique')
++  const [activeMaterial, setActiveMaterial] = useState<string>(saved?.material?.id||'silk-6a')
++  const [materialParams, setMaterialParams] = useState<ThreadMaterialConfig>({...SILK_PRESET,...saved?.material})
++  const [lightingConfig, setLightingConfig] = useState<Partial<LightingConfig>>(saved?.lighting||{})
++  const [selectedPreset, setSelectedPreset] = useState<string>(saved?.preset||'daylight')
++  const [viewMode, setViewMode] = useState<'front' | 'oblique' | 'top'>(saved?.view||'oblique')
+   const [exportSize, setExportSize] = useState<number>(2048)
+   const [sceneStats, setSceneStats] = useState<{ stitches: number; knots: number }>({ stitches: 0, knots: 0 })
+ 
+   // 初始化Three.js场景
+   useEffect(() => {
+-    if (!canvasRef.current) return
++    if (!canvasRef.current || flat) return
+ 
+-    const scene = new EmbroideryScene(canvasRef.current, {
++    const canvas=canvasRef.current
++    const lost=(e:Event)=>{e.preventDefault();setFlat(true)}
++    let scene:EmbroideryScene
++    try{scene = new EmbroideryScene(canvas, {
+       mmToWorldScale: 0.05,
+       backgroundColor: '#faf8f3',
+-    })
++    })}catch{setFlat(true);return}
++    canvas.addEventListener('webglcontextlost',lost)
++    const observer=new ResizeObserver(([entry])=>scene.resize(Math.round(entry.contentRect.width),Math.round(entry.contentRect.height)))
++    observer.observe(canvas)
+     sceneRef.current = scene
+     scene.startRenderLoop()
+ 
+     return () => {
++      canvas.removeEventListener('webglcontextlost',lost)
++      observer.disconnect()
+       scene.dispose()
+       sceneRef.current = null
+     }
+-  }, [])
++  }, [flat])
++
++  const data=useMemo(()=>adaptRegionsToRenderScene(regions.filter(r=>!isolated||r.id===isolated).map(r=>!batch?r:{...r,stitchSegments:r.stitchSegments.filter(s=>s.batchId===batch),knots:r.knots.filter(k=>k.batchId===batch)}),{threadWidthMm:materialParams.visualWidthMm}),[regions,materialParams.visualWidthMm,isolated,batch])
++  function drawFlat(canvas:HTMLCanvasElement){
++    const ctx=canvas.getContext('2d')!
++    let left=Math.floor(data.totalStitches*fraction)
++    const batches=data.batches.map(b=>{const stitches=b.stitches.slice(0,left);left-=stitches.length;return {...b,stitches}})
++    renderSceneToCanvas(ctx,{...data,batches},{canvasWidth:canvas.width,canvasHeight:canvas.height,mmPerPixel:Math.max(.001,(data.bounds.maxX-data.bounds.minX)/(canvas.width*.9),(data.bounds.maxY-data.bounds.minY)/(canvas.height*.9))})
++    if(frame!=='transparent'){
++      ctx.save();ctx.globalCompositeOperation='destination-over';ctx.fillStyle=cloth;ctx.fillRect(0,0,canvas.width,canvas.height);ctx.restore()
++      ctx.strokeStyle='#896541';ctx.lineWidth=canvas.width*.015
++      if(frame==='round'){ctx.beginPath();ctx.arc(canvas.width/2,canvas.height/2,Math.min(canvas.width,canvas.height)*.48,0,2*Math.PI);ctx.stroke()}
++      if(frame==='square')ctx.strokeRect(ctx.lineWidth,ctx.lineWidth,canvas.width-2*ctx.lineWidth,canvas.height-2*ctx.lineWidth)
++    }
++  }
++  useEffect(()=>{if(flat && fallback.current)drawFlat(fallback.current)},[flat,data,fraction,cloth,frame])
++  useEffect(()=>{if(!playing)return;const t=setInterval(()=>setFraction(v=>Math.min(1,v+.015)),60);return ()=>clearInterval(t)},[playing])
++  useEffect(()=>{if(fraction===1)play(false)},[fraction])
+ 
+   // 加载针迹数据
+   useEffect(() => {
+-    if (!sceneRef.current || regions.length === 0) return
+-
+-    const renderScene: RenderSceneData = adaptRegionsToRenderScene(regions)
+-    sceneRef.current.loadScene(renderScene, materialParams)
+-    setSceneStats({ stitches: renderScene.totalStitches, knots: renderScene.totalKnots })
+-  }, [regions, materialParams])
++    sceneRef.current?.loadScene(data,materialParams)
++    setSceneStats({ stitches:data.totalStitches, knots:data.totalKnots })
++  }, [data,materialParams,flat])
++  useEffect(()=>sceneRef.current?.reveal(fraction),[fraction,data,materialParams,flat])
++  useEffect(()=>sceneRef.current?.setDisplay(cloth,frame,quality,weave),[cloth,frame,quality,weave,flat,data,materialParams])
+ 
+   // 更新光照
+   useEffect(() => {
+@@ -70,6 +104,7 @@ export function SimulationWorkspace({ regions }: SimulationWorkspaceProps) {
+   useEffect(() => {
+     if (!sceneRef.current) return
+     sceneRef.current.setView(viewMode)
++    if(initialCamera.current){sceneRef.current.restoreCamera(initialCamera.current);initialCamera.current=undefined}
+   }, [viewMode])
+ 
+   // 材质预设切换
+@@ -99,16 +134,20 @@ export function SimulationWorkspace({ regions }: SimulationWorkspaceProps) {
+ 
+   // 导出图像
+   const handleExport = useCallback(() => {
+-    if (!sceneRef.current) return
+-    const dataURL = sceneRef.current.exportImage(exportSize, exportSize)
++    const surface=document.createElement('canvas')
++    surface.width=surface.height=exportSize
++    if(flat)drawFlat(surface)
++    const dataURL = flat?surface.toDataURL():sceneRef.current?.exportImage(exportSize, exportSize)
++    if(!dataURL)return
+     const link = document.createElement('a')
+     link.download = `lihuaji-simulation-${exportSize}px.png`
+     link.href = dataURL
+     link.click()
+-  }, [exportSize])
++  }, [exportSize,flat,data,fraction,cloth,frame])
+ 
+   return (
+-    <div style={{ display: 'flex', height: '100vh', background: '#f5f3ef' }}>
++    <div className="silk-workspace" style={{ display: 'flex',height:'100%',width:'100%',minWidth:0, background: '#f5f3ef' }}>
++      <style>{`.silk-workspace label{display:block}.silk-workspace>div{min-width:0}@media(max-width:720px){.silk-workspace{display:grid!important;grid-template-columns:1fr;grid-template-rows:minmax(250px,45vh) auto auto;overflow:auto;align-content:start}.silk-workspace>div{box-sizing:border-box;width:100%!important;overflow:visible!important}.silk-workspace>div:nth-of-type(2){grid-row:1}.silk-workspace>div:first-of-type{max-height:8rem;overflow:auto!important}}`}</style>
+       {/* 左侧：渲染对象列表 */}
+       <div style={{ width: '200px', padding: '12px', borderRight: '1px solid #e0ddd5', overflow: 'auto' }}>
+         <h4 style={{ margin: '0 0 8px', fontSize: '13px', color: '#333' }}>绣面对象</h4>
+@@ -138,12 +177,12 @@ export function SimulationWorkspace({ regions }: SimulationWorkspaceProps) {
+ 
+       {/* 中央：3D预览画布 */}
+       <div style={{ flex: 1, position: 'relative' }}>
+-        <canvas
+-          ref={canvasRef}
++        {flat?<canvas key="flat" ref={fallback} width={800} height={600} aria-label="二维针迹预览" style={{width:'100%',objectFit:'contain'}}/>:<canvas
++          key="gpu" ref={canvasRef}
+           width={800}
+           height={600}
+           style={{ width: '100%', height: '100%', display: 'block' }}
+-        />
++        />}
+ 
+         {/* 视图切换按钮 */}
+         <div style={{
+@@ -256,6 +295,18 @@ export function SimulationWorkspace({ regions }: SimulationWorkspaceProps) {
+         </div>
+ 
+         {/* 导出 */}
++        <label>区域<select value={isolated} onChange={e=>{isolate(e.target.value);pickBatch('')}}><option value="">全部</option>{regions.map(r=><option value={r.id} key={r.id}>{r.name}</option>)}</select></label>
++        <label>批次<select value={batch} onChange={e=>pickBatch(e.target.value)}><option value="">全部</option>{Array.from(new Set(regions.filter(r=>!isolated||r.id===isolated).flatMap(r=>r.stitchSegments.map(s=>s.batchId)))).map(id=><option key={id}>{id}</option>)}</select></label>
++        <label>丝线宽度 mm<input type="number" min=".05" max="2" step=".05" value={materialParams.visualWidthMm} onChange={e=>setMaterialParams({...materialParams,visualWidthMm:Math.min(2,Math.max(.05,+e.target.value))})}/></label>
++        <label>光源强度<input type="number" min="0" max="2" step=".1" value={lightingConfig.lightIntensity??1.2} onChange={e=>setLightingConfig({...lightingConfig,lightIntensity:Math.max(0,Math.min(2,+e.target.value))})}/></label>
++        <label>底布颜色<input type="color" value={cloth} onChange={e=>setCloth(e.target.value)}/></label>
++        <label>底布组织<select value={weave} onChange={e=>setWeave(e.target.value)}><option value="silk">细绢</option><option value="linen">粗麻</option></select></label>
++        <label>装裱<select value={frame} onChange={e=>setFrame(e.target.value)}><option value="plain">底布</option><option value="round">圆绷</option><option value="square">方框</option><option value="transparent">透明底</option></select></label>
++        <label>显示画质<select value={quality} onChange={e=>setQuality(+e.target.value)}>{[[.75,'流畅'],[1,'标准'],[2,'高清'],[3,'微观']].map(([n,label])=><option key={n} value={n}>{label}</option>)}</select></label>
++        <button onClick={()=>setFlat(!flat)}>{flat?'尝试三维预览':'切换二维预览'}</button>
++        <label>针序<input type="range" min="0" max="1" step=".001" value={fraction} onChange={e=>{play(false);setFraction(+e.target.value)}}/></label>
++        <button onClick={()=>{if(fraction===1)setFraction(0);play(!playing)}}>{playing?'暂停':'播放针迹'}</button>
++        <button onClick={()=>useProjectStore.getState().updateProject(p=>({...p,silkView:{material:materialParams,lighting:lightingConfig,preset:selectedPreset,view:viewMode,camera:sceneRef.current?.cameraState(),display:{cloth,frame,quality,weave}}}),'保存仿真设置')}>保存仿真设置</button>
+         <h4 style={{ margin: '16px 0 8px', fontSize: '13px', color: '#333' }}>导出</h4>
+         <select
+           value={exportSize}

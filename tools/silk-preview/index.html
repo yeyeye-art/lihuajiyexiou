@@ -1,0 +1,5 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>梨花季 · 针迹预览</title>
+<style>body{margin:auto;max-width:68rem;padding:1.5rem;background:#faf8f3;color:#324438;font:1rem/1.6 system-ui}section{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}canvas{display:block;width:100%;height:auto;max-height:75vh;object-fit:contain;margin-top:1rem}button,select,input{font:inherit}</style>
+<h1>针迹预览</h1><section><label>打开针迹 JSON <input id="file" type="file" accept=".json,application/json"></label>
+<label>光源方向 <input id="light" type="range" min="0" max="360" value="135"></label><button id="mode">切换二维预览</button><button id="save">导出 PNG</button></section>
+<p id="status" role="status"></p><main></main><script type="module" src="./viewer.js"></script></html>

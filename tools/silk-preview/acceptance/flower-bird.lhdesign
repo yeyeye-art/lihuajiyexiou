@@ -1,0 +1,4022 @@
+{
+  "format": "lihuaji-embroidery",
+  "formatVersion": "1.0.0",
+  "exportedAt": "2026-12-07T09:13:30.398Z",
+  "project": {
+    "id": "pear-study-01",
+    "version": "1.0.0",
+    "name": "梨花春枝",
+    "createdAt": 0,
+    "updatedAt": 1796634810398,
+    "fabric": {
+      "id": "silk",
+      "name": "素绉缎",
+      "width": 240,
+      "height": 175,
+      "weave": "silk",
+      "threadCount": 40,
+      "color": "#faf5e9"
+    },
+    "threads": [
+      {
+        "id": "ivory",
+        "name": "绢白",
+        "brand": "",
+        "code": "",
+        "hexColor": "#fffaf0",
+        "category": "floss"
+      },
+      {
+        "id": "green",
+        "name": "叶绿",
+        "brand": "",
+        "code": "",
+        "hexColor": "#819674",
+        "category": "floss"
+      },
+      {
+        "id": "umber",
+        "name": "枝褐",
+        "brand": "",
+        "code": "",
+        "hexColor": "#735a43",
+        "category": "floss"
+      },
+      {
+        "id": "gold",
+        "name": "蕊金",
+        "brand": "",
+        "code": "",
+        "hexColor": "#dfb956",
+        "category": "floss"
+      }
+    ],
+    "layers": [
+      {
+        "id": "branch",
+        "name": "枝叶",
+        "objects": [
+          {
+            "id": "wood",
+            "name": "枝干",
+            "type": "path",
+            "pathData": "M67 305 Q165 259 261 170 L271 165 Q190 259 71 317 Z",
+            "fillColor": "#735a43",
+            "strokeColor": "#967d64",
+            "strokeWidth": 2,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 0
+            },
+            "stitch": {
+              "type": "satin",
+              "direction": "follow",
+              "density": 0.7,
+              "threadId": "umber",
+              "layerHeight": 0
+            },
+            "pivot": {
+              "x": 260,
+              "y": 175
+            }
+          },
+          {
+            "id": "leaf",
+            "name": "春叶",
+            "type": "path",
+            "pathData": "M159 256 Q101 257 76 189 Q136 188 159 256 Z",
+            "fillColor": "#819674",
+            "strokeColor": "#967d64",
+            "strokeWidth": 2,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 0
+            },
+            "stitch": {
+              "type": "satin",
+              "direction": "follow",
+              "density": 0.7,
+              "threadId": "green",
+              "layerHeight": 0
+            },
+            "pivot": {
+              "x": 260,
+              "y": 175
+            }
+          }
+        ],
+        "order": 0,
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "createdAt": 0
+      },
+      {
+        "id": "flower",
+        "name": "花瓣",
+        "objects": [
+          {
+            "id": "petal-0",
+            "name": "梨花瓣 1",
+            "type": "path",
+            "pathData": "M260 175 C236 169 194 122 208 90 C220 63 243 65 254 77 C276 52 312 74 305 103 C299 139 277 164 260 175 Z",
+            "fillColor": "#fffaf0",
+            "strokeColor": "#967d64",
+            "strokeWidth": 2,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 0
+            },
+            "stitch": {
+              "type": "satin",
+              "direction": "follow",
+              "density": 0.7,
+              "threadId": "ivory",
+              "layerHeight": 0
+            },
+            "pivot": {
+              "x": 260,
+              "y": 175
+            }
+          },
+          {
+            "id": "petal-1",
+            "name": "梨花瓣 2",
+            "type": "path",
+            "pathData": "M260 175 C236 169 194 122 208 90 C220 63 243 65 254 77 C276 52 312 74 305 103 C299 139 277 164 260 175 Z",
+            "fillColor": "#fffaf0",
+            "strokeColor": "#967d64",
+            "strokeWidth": 2,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 72
+            },
+            "stitch": {
+              "type": "satin",
+              "direction": "follow",
+              "density": 0.7,
+              "threadId": "ivory",
+              "layerHeight": 0
+            },
+            "pivot": {
+              "x": 260,
+              "y": 175
+            }
+          },
+          {
+            "id": "petal-2",
+            "name": "梨花瓣 3",
+            "type": "path",
+            "pathData": "M260 175 C236 169 194 122 208 90 C220 63 243 65 254 77 C276 52 312 74 305 103 C299 139 277 164 260 175 Z",
+            "fillColor": "#fffaf0",
+            "strokeColor": "#967d64",
+            "strokeWidth": 2,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 144
+            },
+            "stitch": {
+              "type": "satin",
+              "direction": "follow",
+              "density": 0.7,
+              "threadId": "ivory",
+              "layerHeight": 0
+            },
+            "pivot": {
+              "x": 260,
+              "y": 175
+            }
+          },
+          {
+            "id": "petal-3",
+            "name": "梨花瓣 4",
+            "type": "path",
+            "pathData": "M260 175 C236 169 194 122 208 90 C220 63 243 65 254 77 C276 52 312 74 305 103 C299 139 277 164 260 175 Z",
+            "fillColor": "#fffaf0",
+            "strokeColor": "#967d64",
+            "strokeWidth": 2,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 216
+            },
+            "stitch": {
+              "type": "satin",
+              "direction": "follow",
+              "density": 0.7,
+              "threadId": "ivory",
+              "layerHeight": 0
+            },
+            "pivot": {
+              "x": 260,
+              "y": 175
+            }
+          },
+          {
+            "id": "petal-4",
+            "name": "梨花瓣 5",
+            "type": "path",
+            "pathData": "M260 175 C236 169 194 122 208 90 C220 63 243 65 254 77 C276 52 312 74 305 103 C299 139 277 164 260 175 Z",
+            "fillColor": "#fffaf0",
+            "strokeColor": "#967d64",
+            "strokeWidth": 2,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 288
+            },
+            "stitch": {
+              "type": "satin",
+              "direction": "follow",
+              "density": 0.7,
+              "threadId": "ivory",
+              "layerHeight": 0
+            },
+            "pivot": {
+              "x": 260,
+              "y": 175
+            }
+          }
+        ],
+        "order": 1,
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "createdAt": 0
+      },
+      {
+        "id": "center",
+        "name": "花蕊",
+        "objects": [
+          {
+            "id": "pollen",
+            "name": "花蕊",
+            "type": "path",
+            "pathData": "M247 175 A13 13 0 1 0 273 175 A13 13 0 1 0 247 175Z",
+            "fillColor": "#dfb956",
+            "strokeColor": "#967d64",
+            "strokeWidth": 2,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 0
+            },
+            "stitch": {
+              "type": "satin",
+              "direction": "follow",
+              "density": 0.7,
+              "threadId": "gold",
+              "layerHeight": 0
+            },
+            "pivot": {
+              "x": 260,
+              "y": 175
+            }
+          }
+        ],
+        "order": 2,
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "createdAt": 0
+      },
+      {
+        "id": "2061cf8c-e37d-4ff2-8b4a-1444c062efba",
+        "name": "完整花鸟.png · 描摹原图",
+        "objects": [
+          {
+            "id": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+            "name": "完整花鸟.png",
+            "type": "image",
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 0
+            },
+            "stitch": {
+              "type": "unknown",
+              "direction": "follow",
+              "density": 1,
+              "threadId": "",
+              "layerHeight": 0
+            },
+            "fillColor": "#51644d",
+            "strokeColor": "none",
+            "strokeWidth": 1,
+            "reference": {
+              "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAABkCAYAAAABtjuPAAALrUlEQVR4Aeycu48cSRnAq8f2DfeQE4xMwEYHOiECYhzAbsI/wCvkzF+w0gGSJZadPQcOzic5Ib07Ql7/AMkuBCYmQAjBRUuAhS+x7uHH3vZ9v56p2d7unu6qrqrt6u0azTfdXY+vqr7+zfdV1fTuTKVXssCAFkgADmj81LRSCcBEwaAWSAAOav7UeAIwMTCoBRKAg5o/NT5dANO9j8ICCcAobsN0O5EAnO69j2LkCcAobsN0O5EAnO69j2LkCcAobsN0O5EAnN69j2rECcCobsf0OpMAnN49j2rEowfw3+//YfvD3/5pX0tU1k2d6bTAaAEEvP988MfDLMsO8zxfaJG0HBg7R54KRGGBUQIIYIAnFtwWqb2BkTK1jJQQnQVGB6B4uMLjdVkSCPGSXeVS/rAWuFAAXYe68mqNXq9Jt3jJ/ab0lBaPBUYDIPDh1SxNZwyrpd5U3JMFRgFgT/gKE6UwXJgh2o9RANjD860NPpvNvre+SCfRWSB6APF+0VktdcibBYIA6DPsuXg/rCT10zwQQ0QqXgAEODwVWyQiuaw+DzlqIQ+xtUGfOtU2pC9H1bSLv04tbrKAM4DAJzdZ7801ehvxQsUvFQAJVMimDpXTqVe+TueXzwLOAAKfjVmACgFCZFNdwN6Ul9IvjwWcAGwDqMtEQIhs0pFWr10WvBz5TgAKQI0h18Y0omOhQ3O5nqQ760bf6enpXzgmidMCTgD6HJIAt6h4Qy8AfuP2j9IixOeN8qwrGgAZl4Ywzf+wxuWQrlFEBSCdBUJZ2Hh5iED0LNCZJF4LOAEosBwEGpqX8Buob1Gq3b33zvbuvfuHK8nliMj1u/u799718oUOMXAnAGOfX73+0x+E+oKEuBe9dGrwlMoOlVJ8cRG1esl5LlEgX+zeuy9AxgeiE4AMMtYwF2u/sJkv2S082xo8A7WAGBeEzgCuvEx0K81VvwxuyjiLLOHDu9n2Py4InQFk+AHngqjvI0ds6cj+Ir9J14Q8ZKyr7f7waVMC4TsSnvX1cEcvADIXjCzkbed54R0wck3kC1P8Ni19Bs7ir+gAcrjbYNtyMTajSk/+/0j9469/LoTzs0pZFAsTLwAyqFXI8xqKX3x+rJAnT3+vPn3+sBCuac+naCDFYxYw+tTtW9fS+5lrPf7n39WTx48K4bxUU1bNw3tBbwAysK+/+cMdOXqBEOAADwG6z178TSFckyftBHkD4xhA9DP44b2gVwAxig8IgQzY0Nck5FGmKc9XGiDGGZZzphTGw9z65rfV9Rs3C+HcuOIFFfQOIP0GQplfyf4TV3aCd8PjddWiDGW7yrnkDwXhcm+PjWU2ke/LZvKZyHisALz+lZvqW9/9fiGcS/3y20pXuaKv85kvRVU9zAltIQQqvFtV16ZrylJnU76PdCAMvVpeAreGLVfFpnImG8s5X2IgKYu6TK9gAGIkIBRvKBxmGJKkVgkNU2vjLZkyAO8rxiV0eLn7Ato52Fp6YpRlU8jLfN2mwWrZoADqxgBRbqIRhLqO6REvaFrWoRweyKH6WdUleBo6wFPedCvrVzYNALHL6sHQ1gGfnP6XolZydfY1q/JDFl5uoQwN3ZAWqLcd3AMyf5JtjeLfqEnzrd/2l699R4rE93b13mder5jTRTPAB3feGvxhjaAAso0hN0/mOKoVPOXwunZly6F2+Krxer0syJTI1qLBAAQ+VpA2HQImGy9IWerYtGFbVr5AC+awtvUov4QvLq9Hv5TKFjF4PyWvIAAScm3hk74U71deuqVMoKIMZYtKgT5ige/k9FRpeXbyQiH9hxwPfIzBK4AoBD45OoXc61/6scK7iZ7GN3mUacz0lDgUfBq0T54/U8iTp5/Jb+DP1vLs5EQAPFGkW4IoC8B8JxbPp2+TVwAJu6LYCT6pX7zxbkAGbAgej2uEvKJQmI8j8d47Fxl2y9B9KuAhn4vXQ9qGuITxRVuRUl5+8ODOLwTCUlIEp94ABD65cQufYwI6YEMAj2vEZxsrXQV0bJqL7PB42Srd6sBqVynzOR/g4eUADukCrqkz6GhKr6fF+W/qvAAYAr66Ae1SCKFSg298TciTL8sOIsBlIr2hkzZK72y/dNF4CjCETkKoLXRbX36tprMPtDUlAyZ4AVBupFfP58MebHwDVpMQXvFyiI+20LFc8aqN0w/A096O0KksXz+59brauvFqrdb86tVaWnNCnP8hwhlAvF/zgIdNFS/X6Y0uoodl8Pp6q1tv3BT4XlMP//Wod5djnP8xGGcAY/R+DExkozeSPM9v1J2f+7mAVw61wHfrja8KfP+jkZrMr16rpdUT4th0rvdLKScAY/V+eqD8DKjPQx6Xi4+zFpjj2c7vdO1NoVbnl49z4/BbrhXXuROAcQ2l3puLC8PLFab2en3mePQeb7d14yzUcq29XzX8At/cyPupo9j2/hirFicAJfx6D3MCDX+xxt+W6D5Gf3wqm8N6gWEzz7MJtWUjXJnNlCF8Ui0f/IED6cTGtxOAG7X2zAA+vULtqaJazfsXpNrAz359d//5yfOFDXjoMAm1m7zfqy/NUWEg/OwW3+ZzuePRACjetPrrA/t35b72Og81D3xzcXf79v7dQ5Up6y0oQmtXqKXM8eOPZfFxfuX7ihV8wz9upTpeTgCKx/IByZHs1WU+9+Q6xuycjdeb5eowW/4zoE59fULt8eNP1O8efnhO91wWHVcl/J5LbLzA810MfI3NWyQ6AUi4tGirWlT//LVTzeBaPKKXuYvP/zXdx+v1DbXHH32MGdYCfHOjRcd44GNwTgCiQEBpBIi8DbIGr83rrfJ8eNgN3bBLBj4br4d2wmjfUEt9LXPxfPNLCB/jcwYQUAihEo43zYWASENn9burwO3sBUWH80JEh1wM1ia+Qm25DeZ8BvCJjfPoHrUqj2PTuTOAWjHhGBARuennfuiXtF4/9gO31t/3KF8MuTl9aytlutDwFWp1T6/MZgr4uud8hNyfC3xxr3b1uKpHbwCWFQMOUk7rey4AbfKsfVUa1SPkAp/JQsNXqNUduzKbKbZaOuCTL9Y4vZ4eJ8cgAKLYl+BZRZcYWz4v6A18bfO9EKFWD20u8z3g09eVo9ghlzk34I3X65XHFD2AdFZCen0uSIaB8FiWQbF1ka75nu9Qu25YTgi58/piQ6DLJAqcQRfrky0yBOv3KAAknPcNxdQ1tQrwtW0s+w61ul+5UkcvX5sfSchdw6ZUAVz24A6e7q0oH6fX/Xc5jgJABtgnFNtA2wRfyFDLmArJ1eL9g72d3/zql7KQOIPtQYR/v1H01/PHaABk3Kym5SheQj4N3itoO0sy56t6vpChlg7h9U4ztfPe23u9pxfoGbuMCkCMDYQmns2kDPoQFhwctYQKtVq/Wnm9DxZ7xl+mdd1LdjI6ALE/nq0NMPIoQ9kuuc0DBaVCwKefQikl106bfqutFaokJK9XMYhcjhJA6bcCMPGGwlq2kA9ZJaojjrJirj5Voza9mPdlBg8UaCDLD4VWf6vd1AbpGjzmeh68HiovjYwWQH0HABERGAvwTFe9wFed95W9n4aNtOOGx6J0+53HFG5bTTR6AFtH15aZKbym6nodNzwW1VWHfO31pr7IwBZtMkkAC+/XYBXXUItKDV4Kt1ijWyYJYJNZXENtAq/Jqt1p0wSwIfz2DbVsqbCflzxeN2xNJSYJIN6qaow+q9r3DvYy5nhpZVu1pvm1FYDmauMumeXKegMYaPF0SPJ2yttrkgDitQidbVYEOATgEA1d8nZtVrPPmySAmAkICaEFiLJXB2RaSAc4BOAQ6iTxb4HJAqhNWYD49t4BkGnReekY3gKTBzC8iVMLbRZIALZZJ+UFt0AC0MjEqVAoCyQAQ1k26TWyQALQyEypUCgLJABDWTbpNbJAAtDITKlQKAskAENZNuk1skAC0MhM0y0UeuQJwNAWTvpbLZAAbDVPygxtgQRgaAsn/a0WSAC2midlhrbAFwAAAP//FhbajwAAAAZJREFUAwB6T+AUjYLG+gAAAABJRU5ErkJggg==",
+              "width": 160,
+              "height": 100
+            },
+            "sourceImage": {
+              "src": "data:image/png;base64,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",
+              "width": 160,
+              "height": 100
+            },
+            "mask": {
+              "auto": false,
+              "tolerance": 30,
+              "marks": []
+            },
+            "preprocess": {
+              "cropX": 0,
+              "cropY": 0,
+              "cropW": 0,
+              "cropH": 0,
+              "rotation": 0,
+              "flipH": false,
+              "flipV": false,
+              "scale": 1,
+              "brightness": 0,
+              "contrast": 0,
+              "saturation": 0,
+              "denoise": false
+            }
+          }
+        ],
+        "visible": false,
+        "locked": false,
+        "opacity": 1,
+        "order": 3,
+        "createdAt": 1796634810047
+      },
+      {
+        "id": "1765c1e4-b647-4810-9d3d-1c367f908b0f",
+        "name": "完整花鸟.png · 矢量分区",
+        "objects": [
+          {
+            "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+            "name": "区域 1",
+            "type": "path",
+            "pathData": "M48 15L52 15L52 16L54 16L54 17L55 17L55 18L56 18L56 21L57 21L57 30L56 30L56 34L55 34L55 36L54 36L54 37L64 37L64 38L67 38L67 39L69 39L69 40L71 40L71 41L72 41L72 42L73 42L73 43L74 43L74 49L73 49L73 50L72 50L72 51L71 51L71 52L70 52L70 53L67 53L67 54L64 54L64 55L55 55L55 58L56 58L56 62L57 62L57 71L56 71L56 73L55 73L55 75L54 75L54 76L53 76L53 77L48 77L48 76L46 76L46 75L45 75L45 74L44 74L44 73L43 73L43 72L42 72L42 71L41 71L41 69L40 69L40 67L39 67L39 65L38 65L38 61L36 61L36 62L35 62L35 63L33 63L33 64L32 64L32 65L30 65L30 66L27 66L27 67L23 67L23 68L21 68L21 67L18 67L18 66L16 66L16 64L15 64L15 58L16 58L16 56L17 56L17 54L18 54L18 53L19 53L19 52L20 52L20 51L21 51L21 50L22 50L22 49L23 49L23 48L24 48L24 47L26 47L26 45L25 45L25 44L23 44L23 43L22 43L22 42L21 42L21 41L20 41L20 40L19 40L19 39L18 39L18 38L17 38L17 36L16 36L16 34L15 34L15 28L16 28L16 26L17 26L17 25L21 25L21 24L22 24L22 25L27 25L27 26L30 26L30 27L32 27L32 28L33 28L33 29L35 29L35 30L36 30L36 31L38 31L38 27L39 27L39 25L40 25L40 23L41 23L41 21L42 21L42 20L43 20L43 19L44 19L44 18L45 18L45 17L46 17L46 16L48 16ZM42 39L41 39L41 40L38 40L38 41L37 41L37 42L36 42L36 44L35 44L35 47L36 47L36 50L37 50L37 51L38 51L38 52L40 52L40 53L43 53L43 52L46 52L46 51L47 51L47 50L48 50L48 48L49 48L49 45L48 45L48 42L47 42L47 41L46 41L46 40L44 40L44 39Z",
+            "fillColor": "#dca0ac",
+            "strokeColor": "none",
+            "strokeWidth": 0,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 0
+            },
+            "stitch": {
+              "type": "unknown",
+              "direction": "follow",
+              "density": 1,
+              "threadId": "",
+              "layerHeight": 0
+            },
+            "trace": {
+              "sourceId": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+              "regionId": 1,
+              "area": 1905,
+              "holes": 1,
+              "neighbors": [
+                6
+              ],
+              "opacity": 0.9567309968606865
+            }
+          },
+          {
+            "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+            "name": "区域 2",
+            "type": "path",
+            "pathData": "M114 33L122 33L122 34L124 34L124 35L125 35L125 36L126 36L126 37L127 37L127 39L128 39L128 47L127 47L127 49L126 49L126 50L125 50L125 51L124 51L124 52L123 52L123 56L122 56L122 59L121 59L121 61L120 61L120 62L119 62L119 63L118 63L118 64L117 64L117 65L116 65L116 66L115 66L115 67L113 67L113 68L112 68L112 69L110 69L110 70L107 70L107 71L103 71L103 72L98 72L98 71L99 71L99 70L101 70L101 69L102 69L102 68L103 68L103 67L104 67L104 66L106 66L106 65L107 65L107 64L108 64L108 62L109 62L109 61L110 61L110 60L111 60L111 59L112 59L112 57L113 57L113 52L112 52L112 51L110 51L110 50L108 50L108 51L102 51L102 52L99 52L99 53L96 53L96 54L93 54L93 55L91 55L91 56L89 56L89 57L87 57L87 58L85 58L85 59L84 59L84 60L82 60L82 61L81 61L81 58L82 58L82 55L83 55L83 53L84 53L84 52L85 52L85 51L86 51L86 50L87 50L87 49L88 49L88 48L89 48L89 47L91 47L91 46L92 46L92 45L94 45L94 44L97 44L97 43L101 43L101 42L108 42L108 39L109 39L109 37L110 37L110 36L111 36L111 35L112 35L112 34L114 34ZM121 38L120 38L120 42L124 42L124 38Z",
+            "fillColor": "#70878c",
+            "strokeColor": "none",
+            "strokeWidth": 0,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 0
+            },
+            "stitch": {
+              "type": "unknown",
+              "direction": "follow",
+              "density": 1,
+              "threadId": "",
+              "layerHeight": 0
+            },
+            "trace": {
+              "sourceId": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+              "regionId": 2,
+              "area": 739,
+              "holes": 1,
+              "neighbors": [
+                3,
+                4,
+                5,
+                7,
+                8,
+                9
+              ],
+              "opacity": 0.9403539494282152
+            }
+          },
+          {
+            "id": "93d018fe-76f4-4297-8286-492c8fd39b30",
+            "name": "区域 4",
+            "type": "path",
+            "pathData": "M121 38L123 38L123 39L124 39L124 41L123 41L123 42L121 42L121 41L120 41L120 39L121 39Z",
+            "fillColor": "#40423e",
+            "strokeColor": "none",
+            "strokeWidth": 0,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 0
+            },
+            "stitch": {
+              "type": "unknown",
+              "direction": "follow",
+              "density": 1,
+              "threadId": "",
+              "layerHeight": 0
+            },
+            "trace": {
+              "sourceId": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+              "regionId": 4,
+              "area": 12,
+              "holes": 0,
+              "neighbors": [
+                3,
+                2,
+                5,
+                7,
+                8
+              ],
+              "opacity": 1
+            }
+          },
+          {
+            "id": "10cc173c-01d2-452d-8d94-e63e9758c32a",
+            "name": "区域 6",
+            "type": "path",
+            "pathData": "M41 39L44 39L44 40L46 40L46 41L47 41L47 42L48 42L48 45L49 45L49 48L48 48L48 50L47 50L47 51L46 51L46 52L43 52L43 53L40 53L40 52L38 52L38 51L37 51L37 50L36 50L36 47L35 47L35 44L36 44L36 42L37 42L37 41L38 41L38 40L41 40Z",
+            "fillColor": "#ca9641",
+            "strokeColor": "none",
+            "strokeWidth": 0,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 0
+            },
+            "stitch": {
+              "type": "unknown",
+              "direction": "follow",
+              "density": 1,
+              "threadId": "",
+              "layerHeight": 0
+            },
+            "trace": {
+              "sourceId": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+              "regionId": 6,
+              "area": 144,
+              "holes": 0,
+              "neighbors": [
+                1
+              ],
+              "opacity": 1
+            }
+          },
+          {
+            "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+            "name": "区域 9",
+            "type": "path",
+            "pathData": "M108 50L110 50L110 51L112 51L112 52L113 52L113 57L112 57L112 59L111 59L111 60L110 60L110 61L109 61L109 62L108 62L108 64L107 64L107 65L106 65L106 66L104 66L104 67L103 67L103 68L102 68L102 69L101 69L101 70L99 70L99 71L98 71L98 72L97 72L97 73L96 73L96 74L94 74L94 75L93 75L93 76L91 76L91 77L89 77L89 78L88 78L88 79L86 79L86 80L84 80L84 81L82 81L82 82L79 82L79 83L77 83L77 84L74 84L74 85L69 85L69 86L64 86L64 85L62 85L62 84L61 84L61 79L62 79L62 77L63 77L63 76L64 76L64 75L65 75L65 73L66 73L66 72L67 72L67 71L68 71L68 70L69 70L69 69L70 69L70 68L72 68L72 67L73 67L73 66L74 66L74 65L75 65L75 64L77 64L77 63L78 63L78 62L80 62L80 61L82 61L82 60L84 60L84 59L85 59L85 58L87 58L87 57L89 57L89 56L91 56L91 55L93 55L93 54L96 54L96 53L99 53L99 52L102 52L102 51L108 51ZM108 54L107 54L107 55L106 55L106 56L105 56L105 57L104 57L104 59L103 59L103 62L102 62L102 64L103 64L103 63L104 63L104 62L105 62L105 61L106 61L106 59L107 59L107 56L108 56ZM102 57L101 57L101 58L100 58L100 59L99 59L99 60L98 60L98 62L97 62L97 65L96 65L96 67L97 67L97 66L98 66L98 65L99 65L99 64L100 64L100 62L101 62L101 59L102 59ZM96 60L95 60L95 61L94 61L94 62L93 62L93 63L92 63L92 65L91 65L91 68L90 68L90 70L91 70L91 69L92 69L92 68L93 68L93 67L94 67L94 65L95 65L95 62L96 62ZM90 63L89 63L89 64L88 64L88 65L87 65L87 66L86 66L86 68L85 68L85 71L84 71L84 73L85 73L85 72L86 72L86 71L87 71L87 70L88 70L88 68L89 68L89 65L90 65ZM84 66L83 66L83 67L82 67L82 68L81 68L81 69L80 69L80 71L79 71L79 74L78 74L78 76L79 76L79 75L80 75L80 74L81 74L81 73L82 73L82 71L83 71L83 68L84 68ZM78 69L77 69L77 70L76 70L76 71L75 71L75 72L74 72L74 74L73 74L73 77L72 77L72 79L73 79L73 78L74 78L74 77L75 77L75 76L76 76L76 74L77 74L77 71L78 71ZM72 72L71 72L71 73L70 73L70 74L69 74L69 75L68 75L68 77L67 77L67 80L66 80L66 82L67 82L67 81L68 81L68 80L69 80L69 79L70 79L70 77L71 77L71 74L72 74Z",
+            "fillColor": "#627f83",
+            "strokeColor": "none",
+            "strokeWidth": 0,
+            "transform": {
+              "x": 0,
+              "y": 0,
+              "scaleX": 1,
+              "scaleY": 1,
+              "rotation": 0
+            },
+            "stitch": {
+              "type": "unknown",
+              "direction": "follow",
+              "density": 1,
+              "threadId": "",
+              "layerHeight": 0
+            },
+            "trace": {
+              "sourceId": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+              "regionId": 9,
+              "area": 725,
+              "holes": 7,
+              "neighbors": [
+                2,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                25,
+                26,
+                27,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                38,
+                39,
+                40,
+                41,
+                42,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                54,
+                55,
+                56,
+                57,
+                58,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                70,
+                71,
+                72,
+                73,
+                74,
+                76,
+                77,
+                78,
+                79,
+                80,
+                81,
+                82,
+                83,
+                84,
+                86,
+                87,
+                88,
+                89,
+                90,
+                92,
+                93,
+                94,
+                95,
+                96,
+                97,
+                98,
+                99,
+                100,
+                102,
+                103,
+                104,
+                105,
+                107,
+                108,
+                109,
+                110,
+                111,
+                113,
+                114,
+                115,
+                116,
+                117,
+                118,
+                119,
+                120,
+                121
+              ],
+              "opacity": 0.9599567275185936
+            }
+          }
+        ],
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "order": 4,
+        "createdAt": 1796634810047
+      }
+    ],
+    "settings": {
+      "canvasWidth": 480,
+      "canvasHeight": 350,
+      "gridSize": 10,
+      "snapToGrid": false,
+      "units": "mm"
+    },
+    "stitchPlans": {
+      "1b80588c-34e1-40e8-bab6-3ec65cee1f96": {
+        "region": {
+          "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+          "name": "区域 1",
+          "color": "#dca0ac",
+          "outerPathMm": "M24 7.5L26 7.5L26 8L27 8L27 8.5L27.5 8.5L27.5 9L28 9L28 10.5L28.5 10.5L28.5 15L28 15L28 17L27.5 17L27.5 18L27 18L27 18.5L32 18.5L32 19L33.5 19L33.5 19.5L34.5 19.5L34.5 20L35.5 20L35.5 20.5L36 20.5L36 21L36.5 21L36.5 21.5L37 21.5L37 24.5L36.5 24.5L36.5 25L36 25L36 25.5L35.5 25.5L35.5 26L35 26L35 26.5L33.5 26.5L33.5 27L32 27L32 27.5L27.5 27.5L27.5 29L28 29L28 31L28.5 31L28.5 35.5L28 35.5L28 36.5L27.5 36.5L27.5 37.5L27 37.5L27 38L26.5 38L26.5 38.5L24 38.5L24 38L23 38L23 37.5L22.5 37.5L22.5 37L22 37L22 36.5L21.5 36.5L21.5 36L21 36L21 35.5L20.5 35.5L20.5 34.5L20 34.5L20 33.5L19.5 33.5L19.5 32.5L19 32.5L19 30.5L18 30.5L18 31L17.5 31L17.5 31.5L16.5 31.5L16.5 32L16 32L16 32.5L15 32.5L15 33L13.5 33L13.5 33.5L11.5 33.5L11.5 34L10.5 34L10.5 33.5L9 33.5L9 33L8 33L8 32L7.5 32L7.5 29L8 29L8 28L8.5 28L8.5 27L9 27L9 26.5L9.5 26.5L9.5 26L10 26L10 25.5L10.5 25.5L10.5 25L11 25L11 24.5L11.5 24.5L11.5 24L12 24L12 23.5L13 23.5L13 22.5L12.5 22.5L12.5 22L11.5 22L11.5 21.5L11 21.5L11 21L10.5 21L10.5 20.5L10 20.5L10 20L9.5 20L9.5 19.5L9 19.5L9 19L8.5 19L8.5 18L8 18L8 17L7.5 17L7.5 14L8 14L8 13L8.5 13L8.5 12.5L10.5 12.5L10.5 12L11 12L11 12.5L13.5 12.5L13.5 13L15 13L15 13.5L16 13.5L16 14L16.5 14L16.5 14.5L17.5 14.5L17.5 15L18 15L18 15.5L19 15.5L19 13.5L19.5 13.5L19.5 12.5L20 12.5L20 11.5L20.5 11.5L20.5 10.5L21 10.5L21 10L21.5 10L21.5 9.5L22 9.5L22 9L22.5 9L22.5 8.5L23 8.5L23 8L24 8Z",
+          "holesMm": [
+            "M21 19.5L20.5 19.5L20.5 20L19 20L19 20.5L18.5 20.5L18.5 21L18 21L18 22L17.5 22L17.5 23.5L18 23.5L18 25L18.5 25L18.5 25.5L19 25.5L19 26L20 26L20 26.5L21.5 26.5L21.5 26L23 26L23 25.5L23.5 25.5L23.5 25L24 25L24 24L24.5 24L24.5 22.5L24 22.5L24 21L23.5 21L23.5 20.5L23 20.5L23 20L22 20L22 19.5Z"
+          ],
+          "areaMm2": 476.25,
+          "layerId": "1765c1e4-b647-4810-9d3d-1c367f908b0f",
+          "sourceImageId": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+          "stitchType": "straight",
+          "directionDeg": 45,
+          "spacingMm": 1.5,
+          "stitchLengthMm": 5,
+          "batchId": "batch-0",
+          "stitchSegments": [
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-0",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 0,
+              "startMm": {
+                "x": 24.84218531335817,
+                "y": 7.5
+              },
+              "endMm": {
+                "x": 26.671092656679082,
+                "y": 9.328907343320918
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.5864655692481855,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-1",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 1,
+              "startMm": {
+                "x": 26.671092656679082,
+                "y": 9.328907343320918
+              },
+              "endMm": {
+                "x": 28.499999999999996,
+                "y": 11.157814686641835
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.5864655692481855,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-2",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 2,
+              "startMm": {
+                "x": 23.220864969798527,
+                "y": 8
+              },
+              "endMm": {
+                "x": 25.86043248489926,
+                "y": 10.639567515100733
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.7329121786549067,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-3",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 3,
+              "startMm": {
+                "x": 25.86043248489926,
+                "y": 10.639567515100733
+              },
+              "endMm": {
+                "x": 28.499999999999993,
+                "y": 13.279135030201466
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.7329121786549067,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-4",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 4,
+              "startMm": {
+                "x": 22.09954462623888,
+                "y": 9
+              },
+              "endMm": {
+                "x": 25.09954462623888,
+                "y": 12
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.242640687119286,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-5",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 5,
+              "startMm": {
+                "x": 25.09954462623888,
+                "y": 12
+              },
+              "endMm": {
+                "x": 28.09954462623888,
+                "y": 15
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.242640687119286,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-6",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 6,
+              "startMm": {
+                "x": 31.59954462623888,
+                "y": 18.5
+              },
+              "endMm": {
+                "x": 32,
+                "y": 18.90045537376112
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 0.5663294206981613,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-7",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 7,
+              "startMm": {
+                "x": 32.09954462623889,
+                "y": 19.000000000000007
+              },
+              "endMm": {
+                "x": 34.54977231311944,
+                "y": 21.45022768688056
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.4651452256885347,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-8",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 8,
+              "startMm": {
+                "x": 34.54977231311944,
+                "y": 21.45022768688056
+              },
+              "endMm": {
+                "x": 36.99999999999999,
+                "y": 23.900455373761112
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.4651452256885347,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-9",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 9,
+              "startMm": {
+                "x": 21,
+                "y": 10.021775717320764
+              },
+              "endMm": {
+                "x": 24.489112141339618,
+                "y": 13.510887858660382
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.934349710923119,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-10",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 10,
+              "startMm": {
+                "x": 24.489112141339618,
+                "y": 13.510887858660382
+              },
+              "endMm": {
+                "x": 27.978224282679236,
+                "y": 17
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.934349710923119,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-11",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 11,
+              "startMm": {
+                "x": 29.478224282679243,
+                "y": 18.5
+              },
+              "endMm": {
+                "x": 32.73911214133962,
+                "y": 21.760887858660382
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.611591835095267,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-12",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 12,
+              "startMm": {
+                "x": 32.73911214133962,
+                "y": 21.760887858660382
+              },
+              "endMm": {
+                "x": 36,
+                "y": 25.021775717320764
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.611591835095273,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-13",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 13,
+              "startMm": {
+                "x": 20.356903939119597,
+                "y": 11.5
+              },
+              "endMm": {
+                "x": 23.6784519695598,
+                "y": 14.821548030440198
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.6973782727221725,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-14",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 14,
+              "startMm": {
+                "x": 23.6784519695598,
+                "y": 14.821548030440198
+              },
+              "endMm": {
+                "x": 27,
+                "y": 18.143096060880396
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.6973782727221725,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-15",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 15,
+              "startMm": {
+                "x": 27.356903939119604,
+                "y": 18.5
+              },
+              "endMm": {
+                "x": 29.904602626079736,
+                "y": 21.047698686960132
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.602990035939145,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-16",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 16,
+              "startMm": {
+                "x": 29.904602626079736,
+                "y": 21.047698686960132
+              },
+              "endMm": {
+                "x": 32.45230131303987,
+                "y": 23.595397373920264
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.602990035939145,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-17",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 17,
+              "startMm": {
+                "x": 32.45230131303987,
+                "y": 23.595397373920264
+              },
+              "endMm": {
+                "x": 35,
+                "y": 26.143096060880396
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.602990035939145,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-18",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 18,
+              "startMm": {
+                "x": 19.5,
+                "y": 12.764416404440055
+              },
+              "endMm": {
+                "x": 23,
+                "y": 16.264416404440055
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.949747468305833,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-19",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 19,
+              "startMm": {
+                "x": 23,
+                "y": 16.264416404440055
+              },
+              "endMm": {
+                "x": 26.5,
+                "y": 19.764416404440055
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.949747468305833,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-20",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 20,
+              "startMm": {
+                "x": 26.5,
+                "y": 19.764416404440055
+              },
+              "endMm": {
+                "x": 30,
+                "y": 23.264416404440055
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.949747468305833,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-21",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 21,
+              "startMm": {
+                "x": 30,
+                "y": 23.264416404440055
+              },
+              "endMm": {
+                "x": 33.5,
+                "y": 26.764416404440055
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.949747468305833,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-22",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 22,
+              "startMm": {
+                "x": 19,
+                "y": 14.385736747999687
+              },
+              "endMm": {
+                "x": 22.25,
+                "y": 17.635736747999687
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.59619407771256,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-23",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 23,
+              "startMm": {
+                "x": 22.25,
+                "y": 17.635736747999687
+              },
+              "endMm": {
+                "x": 25.5,
+                "y": 20.885736747999687
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.59619407771256,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-24",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 24,
+              "startMm": {
+                "x": 25.5,
+                "y": 20.885736747999687
+              },
+              "endMm": {
+                "x": 28.75,
+                "y": 24.135736747999687
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.59619407771256,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-25",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 25,
+              "startMm": {
+                "x": 28.75,
+                "y": 24.135736747999687
+              },
+              "endMm": {
+                "x": 32,
+                "y": 27.385736747999687
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.59619407771256,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-26",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 26,
+              "startMm": {
+                "x": 16.992942908440668,
+                "y": 14.5
+              },
+              "endMm": {
+                "x": 19.492942908440668,
+                "y": 17
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327378,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-27",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 27,
+              "startMm": {
+                "x": 19.492942908440668,
+                "y": 17
+              },
+              "endMm": {
+                "x": 21.992942908440668,
+                "y": 19.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327378,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-28",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 28,
+              "startMm": {
+                "x": 22,
+                "y": 19.507057091559332
+              },
+              "endMm": {
+                "x": 22.492942908440668,
+                "y": 20
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 0.6971265465924312,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-29",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 29,
+              "startMm": {
+                "x": 24,
+                "y": 21.507057091559332
+              },
+              "endMm": {
+                "x": 26.996471454220337,
+                "y": 24.50352854577967
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.237650569822232,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-30",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 30,
+              "startMm": {
+                "x": 26.996471454220337,
+                "y": 24.50352854577967
+              },
+              "endMm": {
+                "x": 29.992942908440668,
+                "y": 27.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.237650569822223,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-31",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 31,
+              "startMm": {
+                "x": 12.871622564881022,
+                "y": 12.5
+              },
+              "endMm": {
+                "x": 15.371622564881017,
+                "y": 14.999999999999995
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.53553390593273,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-32",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 32,
+              "startMm": {
+                "x": 15.371622564881017,
+                "y": 14.999999999999995
+              },
+              "endMm": {
+                "x": 17.87162256488102,
+                "y": 17.499999999999996
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327404,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-33",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 33,
+              "startMm": {
+                "x": 17.87162256488102,
+                "y": 17.499999999999996
+              },
+              "endMm": {
+                "x": 20.371622564881022,
+                "y": 20
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.535533905932743,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-34",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 34,
+              "startMm": {
+                "x": 24.371622564881022,
+                "y": 24
+              },
+              "endMm": {
+                "x": 27.871622564881022,
+                "y": 27.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.949747468305833,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-35",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 35,
+              "startMm": {
+                "x": 10.5,
+                "y": 12.249697778678616
+              },
+              "endMm": {
+                "x": 13.250100740440462,
+                "y": 14.999798519119077
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.8892297650231913,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-36",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 36,
+              "startMm": {
+                "x": 13.250100740440462,
+                "y": 14.999798519119077
+              },
+              "endMm": {
+                "x": 16.000201480880925,
+                "y": 17.749899259559538
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.8892297650231913,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-37",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 37,
+              "startMm": {
+                "x": 16.000201480880925,
+                "y": 17.749899259559538
+              },
+              "endMm": {
+                "x": 18.75030222132139,
+                "y": 20.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.8892297650231953,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-38",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 38,
+              "startMm": {
+                "x": 23.5,
+                "y": 25.24969777867861
+              },
+              "endMm": {
+                "x": 25.749999999999996,
+                "y": 27.4996977786786
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.181980515339454,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-39",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 39,
+              "startMm": {
+                "x": 25.749999999999996,
+                "y": 27.4996977786786
+              },
+              "endMm": {
+                "x": 28,
+                "y": 29.749697778678595
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.1819805153394642,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-40",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 40,
+              "startMm": {
+                "x": 8.628981877761731,
+                "y": 12.5
+              },
+              "endMm": {
+                "x": 11.752654585174486,
+                "y": 15.623672707412755
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.417540307237803,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-41",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 41,
+              "startMm": {
+                "x": 11.752654585174486,
+                "y": 15.623672707412755
+              },
+              "endMm": {
+                "x": 14.876327292587243,
+                "y": 18.74734541482551
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.417540307237805,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-42",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 42,
+              "startMm": {
+                "x": 14.876327292587243,
+                "y": 18.74734541482551
+              },
+              "endMm": {
+                "x": 18,
+                "y": 21.87101812223827
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.4175403072378066,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-43",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 43,
+              "startMm": {
+                "x": 22.12898187776173,
+                "y": 26
+              },
+              "endMm": {
+                "x": 25.314490938880855,
+                "y": 29.185509061119124
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.50499011729705,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-44",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 44,
+              "startMm": {
+                "x": 25.314490938880855,
+                "y": 29.185509061119124
+              },
+              "endMm": {
+                "x": 28.499999999999986,
+                "y": 32.371018122238254
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.5049901172970594,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-45",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 45,
+              "startMm": {
+                "x": 8,
+                "y": 13.9923384657979
+              },
+              "endMm": {
+                "x": 11.166666666666668,
+                "y": 17.159005132464568
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.478342947514803,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-46",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 46,
+              "startMm": {
+                "x": 11.166666666666668,
+                "y": 17.159005132464568
+              },
+              "endMm": {
+                "x": 14.333333333333337,
+                "y": 20.325671799131236
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.478342947514804,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-47",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 47,
+              "startMm": {
+                "x": 14.333333333333337,
+                "y": 20.325671799131236
+              },
+              "endMm": {
+                "x": 17.5,
+                "y": 23.4923384657979
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.478342947514797,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-48",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 48,
+              "startMm": {
+                "x": 17.5076615342021,
+                "y": 23.5
+              },
+              "endMm": {
+                "x": 18,
+                "y": 23.9923384657979
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 0.6962717356093524,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-49",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 49,
+              "startMm": {
+                "x": 20.5076615342021,
+                "y": 26.5
+              },
+              "endMm": {
+                "x": 23.171774356134733,
+                "y": 29.164112821932633
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.767624484469189,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-50",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 50,
+              "startMm": {
+                "x": 23.171774356134733,
+                "y": 29.164112821932633
+              },
+              "endMm": {
+                "x": 25.835887178067374,
+                "y": 31.828225643865274
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.7676244844691986,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-51",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 51,
+              "startMm": {
+                "x": 25.835887178067374,
+                "y": 31.828225643865274
+              },
+              "endMm": {
+                "x": 28.5,
+                "y": 34.4923384657979
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.7676244844691786,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-52",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 52,
+              "startMm": {
+                "x": 7.500000000000007,
+                "y": 15.613658809357553
+              },
+              "endMm": {
+                "x": 10.916666666666671,
+                "y": 19.030325476024217
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.831896338108072,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-53",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 53,
+              "startMm": {
+                "x": 10.916666666666671,
+                "y": 19.030325476024217
+              },
+              "endMm": {
+                "x": 14.333333333333336,
+                "y": 22.44699214269088
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.831896338108072,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-54",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 54,
+              "startMm": {
+                "x": 14.333333333333336,
+                "y": 22.44699214269088
+              },
+              "endMm": {
+                "x": 17.75,
+                "y": 25.863658809357545
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.831896338108072,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-55",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 55,
+              "startMm": {
+                "x": 17.75,
+                "y": 25.863658809357545
+              },
+              "endMm": {
+                "x": 21.166666666666664,
+                "y": 29.28032547602421
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.831896338108072,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-56",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 56,
+              "startMm": {
+                "x": 21.166666666666664,
+                "y": 29.28032547602421
+              },
+              "endMm": {
+                "x": 24.58333333333333,
+                "y": 32.696992142690874
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.831896338108072,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-57",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 57,
+              "startMm": {
+                "x": 24.58333333333333,
+                "y": 32.696992142690874
+              },
+              "endMm": {
+                "x": 27.999999999999993,
+                "y": 36.11365880935754
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.831896338108072,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-58",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 58,
+              "startMm": {
+                "x": 13,
+                "y": 23.234979152917198
+              },
+              "endMm": {
+                "x": 15.853004169416561,
+                "y": 26.08798332233376
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.034757189895888,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-59",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 59,
+              "startMm": {
+                "x": 15.853004169416561,
+                "y": 26.08798332233376
+              },
+              "endMm": {
+                "x": 18.706008338833122,
+                "y": 28.94098749175032
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.034757189895888,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-60",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 60,
+              "startMm": {
+                "x": 18.706008338833122,
+                "y": 28.94098749175032
+              },
+              "endMm": {
+                "x": 21.559012508249687,
+                "y": 31.793991661166878
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.034757189895888,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-61",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 61,
+              "startMm": {
+                "x": 21.559012508249687,
+                "y": 31.793991661166878
+              },
+              "endMm": {
+                "x": 24.412016677666248,
+                "y": 34.64699583058344
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.034757189895891,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-62",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 62,
+              "startMm": {
+                "x": 24.412016677666248,
+                "y": 34.64699583058344
+              },
+              "endMm": {
+                "x": 27.26502084708281,
+                "y": 37.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.034757189895886,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-63",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 63,
+              "startMm": {
+                "x": 11.643700503523178,
+                "y": 24.000000000000004
+              },
+              "endMm": {
+                "x": 14.893700503523178,
+                "y": 27.250000000000004
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.59619407771256,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-64",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 64,
+              "startMm": {
+                "x": 14.893700503523178,
+                "y": 27.250000000000004
+              },
+              "endMm": {
+                "x": 18.143700503523174,
+                "y": 30.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.596194077712554,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-65",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 65,
+              "startMm": {
+                "x": 19,
+                "y": 31.356299496476826
+              },
+              "endMm": {
+                "x": 21.381233501174393,
+                "y": 33.737532997651215
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.367572712537993,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-66",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 66,
+              "startMm": {
+                "x": 21.381233501174393,
+                "y": 33.737532997651215
+              },
+              "endMm": {
+                "x": 23.762467002348785,
+                "y": 36.11876649882561
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.3675727125379957,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-67",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 67,
+              "startMm": {
+                "x": 23.762467002348785,
+                "y": 36.11876649882561
+              },
+              "endMm": {
+                "x": 26.143700503523178,
+                "y": 38.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.3675727125379957,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-68",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 68,
+              "startMm": {
+                "x": 10.522380159963522,
+                "y": 25
+              },
+              "endMm": {
+                "x": 13.772380159963522,
+                "y": 28.249999999999996
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.596194077712556,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-69",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 69,
+              "startMm": {
+                "x": 13.772380159963522,
+                "y": 28.249999999999996
+              },
+              "endMm": {
+                "x": 17.022380159963525,
+                "y": 31.499999999999996
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.596194077712561,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-70",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 70,
+              "startMm": {
+                "x": 20.5,
+                "y": 34.977619840036475
+              },
+              "endMm": {
+                "x": 23.522380159963525,
+                "y": 38
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.274291012867782,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-71",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 71,
+              "startMm": {
+                "x": 9.5,
+                "y": 26.098940183596113
+              },
+              "endMm": {
+                "x": 12.70052990820194,
+                "y": 29.299470091798053
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.526232802959901,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-72",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 72,
+              "startMm": {
+                "x": 12.70052990820194,
+                "y": 29.299470091798053
+              },
+              "endMm": {
+                "x": 15.90105981640388,
+                "y": 32.49999999999999
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.526232802959901,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-73",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 73,
+              "startMm": {
+                "x": 8.5,
+                "y": 27.22026052715576
+              },
+              "endMm": {
+                "x": 11.389869736422117,
+                "y": 30.110130263577876
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.08689297473972,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-74",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 74,
+              "startMm": {
+                "x": 11.389869736422117,
+                "y": 30.110130263577876
+              },
+              "endMm": {
+                "x": 14.279739472844234,
+                "y": 32.99999999999999
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.08689297473972,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-75",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 75,
+              "startMm": {
+                "x": 8,
+                "y": 28.841580870715404
+              },
+              "endMm": {
+                "x": 10.329209564642298,
+                "y": 31.170790435357702
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.29399975592627,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-76",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 76,
+              "startMm": {
+                "x": 10.329209564642298,
+                "y": 31.170790435357702
+              },
+              "endMm": {
+                "x": 12.658419129284596,
+                "y": 33.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.29399975592627,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-77",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 77,
+              "startMm": {
+                "x": 7.500000000000007,
+                "y": 30.462901214275043
+              },
+              "endMm": {
+                "x": 9.268549392862486,
+                "y": 32.23145060713752
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.501106537112818,
+              "directionDeg": 45
+            },
+            {
+              "id": "1b80588c-34e1-40e8-bab6-3ec65cee1f96-78",
+              "regionId": "1b80588c-34e1-40e8-bab6-3ec65cee1f96",
+              "batchId": "batch-0",
+              "order": 78,
+              "startMm": {
+                "x": 9.268549392862486,
+                "y": 32.23145060713752
+              },
+              "endMm": {
+                "x": 11.037098785724965,
+                "y": 34
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.5011065371128227,
+              "directionDeg": 45
+            }
+          ],
+          "knots": [],
+          "isManualEdited": false,
+          "algorithmVersion": "3.7",
+          "seed": 42
+        },
+        "signature": "[\"M48 15L52 15L52 16L54 16L54 17L55 17L55 18L56 18L56 21L57 21L57 30L56 30L56 34L55 34L55 36L54 36L54 37L64 37L64 38L67 38L67 39L69 39L69 40L71 40L71 41L72 41L72 42L73 42L73 43L74 43L74 49L73 49L73 50L72 50L72 51L71 51L71 52L70 52L70 53L67 53L67 54L64 54L64 55L55 55L55 58L56 58L56 62L57 62L57 71L56 71L56 73L55 73L55 75L54 75L54 76L53 76L53 77L48 77L48 76L46 76L46 75L45 75L45 74L44 74L44 73L43 73L43 72L42 72L42 71L41 71L41 69L40 69L40 67L39 67L39 65L38 65L38 61L36 61L36 62L35 62L35 63L33 63L33 64L32 64L32 65L30 65L30 66L27 66L27 67L23 67L23 68L21 68L21 67L18 67L18 66L16 66L16 64L15 64L15 58L16 58L16 56L17 56L17 54L18 54L18 53L19 53L19 52L20 52L20 51L21 51L21 50L22 50L22 49L23 49L23 48L24 48L24 47L26 47L26 45L25 45L25 44L23 44L23 43L22 43L22 42L21 42L21 41L20 41L20 40L19 40L19 39L18 39L18 38L17 38L17 36L16 36L16 34L15 34L15 28L16 28L16 26L17 26L17 25L21 25L21 24L22 24L22 25L27 25L27 26L30 26L30 27L32 27L32 28L33 28L33 29L35 29L35 30L36 30L36 31L38 31L38 27L39 27L39 25L40 25L40 23L41 23L41 21L42 21L42 20L43 20L43 19L44 19L44 18L45 18L45 17L46 17L46 16L48 16ZM42 39L41 39L41 40L38 40L38 41L37 41L37 42L36 42L36 44L35 44L35 47L36 47L36 50L37 50L37 51L38 51L38 52L40 52L40 53L43 53L43 52L46 52L46 51L47 51L47 50L48 50L48 48L49 48L49 45L48 45L48 42L47 42L47 41L46 41L46 40L44 40L44 39Z\",{\"x\":0,\"y\":0,\"scaleX\":1,\"scaleY\":1,\"rotation\":0},null,240,175,480,350]"
+      },
+      "019d6060-b4fd-48fb-bfc7-9dc7b19f9458": {
+        "region": {
+          "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+          "name": "区域 2",
+          "color": "#70878c",
+          "outerPathMm": "M57 16.5L61 16.5L61 17L62 17L62 17.5L62.5 17.5L62.5 18L63 18L63 18.5L63.5 18.5L63.5 19.5L64 19.5L64 23.5L63.5 23.5L63.5 24.5L63 24.5L63 25L62.5 25L62.5 25.5L62 25.5L62 26L61.5 26L61.5 28L61 28L61 29.5L60.5 29.5L60.5 30.5L60 30.5L60 31L59.5 31L59.5 31.5L59 31.5L59 32L58.5 32L58.5 32.5L58 32.5L58 33L57.5 33L57.5 33.5L56.5 33.5L56.5 34L56 34L56 34.5L55 34.5L55 35L53.5 35L53.5 35.5L51.5 35.5L51.5 36L49 36L49 35.5L49.5 35.5L49.5 35L50.5 35L50.5 34.5L51 34.5L51 34L51.5 34L51.5 33.5L52 33.5L52 33L53 33L53 32.5L53.5 32.5L53.5 32L54 32L54 31L54.5 31L54.5 30.5L55 30.5L55 30L55.5 30L55.5 29.5L56 29.5L56 28.5L56.5 28.5L56.5 26L56 26L56 25.5L55 25.5L55 25L54 25L54 25.5L51 25.5L51 26L49.5 26L49.5 26.5L48 26.5L48 27L46.5 27L46.5 27.5L45.5 27.5L45.5 28L44.5 28L44.5 28.5L43.5 28.5L43.5 29L42.5 29L42.5 29.5L42 29.5L42 30L41 30L41 30.5L40.5 30.5L40.5 29L41 29L41 27.5L41.5 27.5L41.5 26.5L42 26.5L42 26L42.5 26L42.5 25.5L43 25.5L43 25L43.5 25L43.5 24.5L44 24.5L44 24L44.5 24L44.5 23.5L45.5 23.5L45.5 23L46 23L46 22.5L47 22.5L47 22L48.5 22L48.5 21.5L50.5 21.5L50.5 21L54 21L54 19.5L54.5 19.5L54.5 18.5L55 18.5L55 18L55.5 18L55.5 17.5L56 17.5L56 17L57 17Z",
+          "holesMm": [
+            "M60.5 19L60 19L60 21L62 21L62 19Z"
+          ],
+          "areaMm2": 184.75,
+          "layerId": "1765c1e4-b647-4810-9d3d-1c367f908b0f",
+          "sourceImageId": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+          "stitchType": "straight",
+          "directionDeg": 45,
+          "spacingMm": 1.5,
+          "stitchLengthMm": 5,
+          "batchId": "batch-0",
+          "stitchSegments": [
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-0",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 0,
+              "startMm": {
+                "x": 60.22980164066265,
+                "y": 16.5
+              },
+              "endMm": {
+                "x": 62.11490082033133,
+                "y": 18.38509917966868
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.6659328263058413,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-1",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 1,
+              "startMm": {
+                "x": 62.11490082033133,
+                "y": 18.38509917966868
+              },
+              "endMm": {
+                "x": 64,
+                "y": 20.270198359337357
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.665932826305836,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-2",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 2,
+              "startMm": {
+                "x": 58.10848129710301,
+                "y": 16.5
+              },
+              "endMm": {
+                "x": 60.60848129710301,
+                "y": 19
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327378,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-3",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 3,
+              "startMm": {
+                "x": 62,
+                "y": 20.391518702896988
+              },
+              "endMm": {
+                "x": 63.99999999999999,
+                "y": 22.39151870289698
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.82842712474618,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-4",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 4,
+              "startMm": {
+                "x": 56.48716095354337,
+                "y": 17
+              },
+              "endMm": {
+                "x": 60,
+                "y": 20.512839046456623
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.967904621932729,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-5",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 5,
+              "startMm": {
+                "x": 60.48716095354338,
+                "y": 21
+              },
+              "endMm": {
+                "x": 63.5,
+                "y": 24.012839046456616
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.260797840746172,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-6",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 6,
+              "startMm": {
+                "x": 55.36584060998373,
+                "y": 18.000000000000004
+              },
+              "endMm": {
+                "x": 57.743893739989154,
+                "y": 20.378053130005426
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.3630749884974604,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-7",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 7,
+              "startMm": {
+                "x": 57.743893739989154,
+                "y": 20.378053130005426
+              },
+              "endMm": {
+                "x": 60.12194686999458,
+                "y": 22.756106260010853
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.363074988497463,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-8",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 8,
+              "startMm": {
+                "x": 60.12194686999458,
+                "y": 22.756106260010853
+              },
+              "endMm": {
+                "x": 62.5,
+                "y": 25.13415939001627
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.3630749884974507,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-9",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 9,
+              "startMm": {
+                "x": 54.5,
+                "y": 19.25547973357591
+              },
+              "endMm": {
+                "x": 58,
+                "y": 22.75547973357591
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.949747468305833,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-10",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 10,
+              "startMm": {
+                "x": 58,
+                "y": 22.75547973357591
+              },
+              "endMm": {
+                "x": 61.5,
+                "y": 26.25547973357591
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.949747468305833,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-11",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 11,
+              "startMm": {
+                "x": 54,
+                "y": 20.876800077135556
+              },
+              "endMm": {
+                "x": 56.374399974288146,
+                "y": 23.251200051423698
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.357908646136621,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-12",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 12,
+              "startMm": {
+                "x": 56.374399974288146,
+                "y": 23.251200051423698
+              },
+              "endMm": {
+                "x": 58.7487999485763,
+                "y": 25.625600025711847
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.3579086461366314,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-13",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 13,
+              "startMm": {
+                "x": 58.7487999485763,
+                "y": 25.625600025711847
+              },
+              "endMm": {
+                "x": 61.12319992286445,
+                "y": 28
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.357908646136634,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-14",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 14,
+              "startMm": {
+                "x": 52.001879579304806,
+                "y": 21.000000000000007
+              },
+              "endMm": {
+                "x": 54.835212912638134,
+                "y": 23.83333333333334
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.0069384267237655,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-15",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 15,
+              "startMm": {
+                "x": 54.835212912638134,
+                "y": 23.83333333333334
+              },
+              "endMm": {
+                "x": 57.66854624597147,
+                "y": 26.666666666666668
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.006938426723767,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-16",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 16,
+              "startMm": {
+                "x": 57.66854624597147,
+                "y": 26.666666666666668
+              },
+              "endMm": {
+                "x": 60.5018795793048,
+                "y": 29.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.0069384267237655,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-17",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 17,
+              "startMm": {
+                "x": 50.38055923574515,
+                "y": 21.5
+              },
+              "endMm": {
+                "x": 52.19027961787258,
+                "y": 23.309720382127423
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.5593311085076227,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-18",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 18,
+              "startMm": {
+                "x": 52.19027961787258,
+                "y": 23.309720382127423
+              },
+              "endMm": {
+                "x": 54,
+                "y": 25.11944076425485
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.559331108507625,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-19",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 19,
+              "startMm": {
+                "x": 56.5,
+                "y": 27.61944076425485
+              },
+              "endMm": {
+                "x": 59.88055923574514,
+                "y": 30.99999999999999
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.7808327195964,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-20",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 20,
+              "startMm": {
+                "x": 48.5,
+                "y": 21.740761107814475
+              },
+              "endMm": {
+                "x": 50.37961944609276,
+                "y": 23.62038055390724
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.65818331276459,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-21",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 21,
+              "startMm": {
+                "x": 50.37961944609276,
+                "y": 23.62038055390724
+              },
+              "endMm": {
+                "x": 52.25923889218552,
+                "y": 25.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.6581833127645873,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-22",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 22,
+              "startMm": {
+                "x": 56.00000000000001,
+                "y": 29.240761107814475
+              },
+              "endMm": {
+                "x": 58.75923889218553,
+                "y": 32
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.9021530631560815,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-23",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 23,
+              "startMm": {
+                "x": 47,
+                "y": 22.362081451374127
+              },
+              "endMm": {
+                "x": 48.81895927431293,
+                "y": 24.181040725687062
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.5723968751376725,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-24",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 24,
+              "startMm": {
+                "x": 48.81895927431293,
+                "y": 24.181040725687062
+              },
+              "endMm": {
+                "x": 50.63791854862587,
+                "y": 25.999999999999996
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.5723968751376773,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-25",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 25,
+              "startMm": {
+                "x": 55.00000000000001,
+                "y": 30.362081451374134
+              },
+              "endMm": {
+                "x": 57.63791854862587,
+                "y": 33
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.7305801879022473,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-26",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 26,
+              "startMm": {
+                "x": 45.516598205066224,
+                "y": 23
+              },
+              "endMm": {
+                "x": 49.016598205066224,
+                "y": 26.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.949747468305833,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-27",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 27,
+              "startMm": {
+                "x": 54,
+                "y": 31.483401794933776
+              },
+              "endMm": {
+                "x": 56.5,
+                "y": 33.983401794933776
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327378,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-28",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 28,
+              "startMm": {
+                "x": 44.395277861506585,
+                "y": 24
+              },
+              "endMm": {
+                "x": 47.395277861506585,
+                "y": 27
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.242640687119286,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-29",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 29,
+              "startMm": {
+                "x": 53,
+                "y": 32.604722138493415
+              },
+              "endMm": {
+                "x": 55,
+                "y": 34.604722138493415
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.8284271247461903,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-30",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 30,
+              "startMm": {
+                "x": 43.273957517946954,
+                "y": 25
+              },
+              "endMm": {
+                "x": 45.77395751794695,
+                "y": 27.499999999999996
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.53553390593273,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-31",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 31,
+              "startMm": {
+                "x": 51.77395751794695,
+                "y": 33.5
+              },
+              "endMm": {
+                "x": 53.5,
+                "y": 35.22604248205304
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.440992687351537,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-32",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 32,
+              "startMm": {
+                "x": 42.1526371743873,
+                "y": 26.000000000000004
+              },
+              "endMm": {
+                "x": 44.5,
+                "y": 28.347362825612702
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.319672343791909,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-33",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 33,
+              "startMm": {
+                "x": 50.6526371743873,
+                "y": 34.5
+              },
+              "endMm": {
+                "x": 51.652637174387294,
+                "y": 35.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.41421356237309,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-34",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 34,
+              "startMm": {
+                "x": 41.5,
+                "y": 27.468683169172337
+              },
+              "endMm": {
+                "x": 43.03131683082766,
+                "y": 29
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.1656090304466677,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-35",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 35,
+              "startMm": {
+                "x": 49.5,
+                "y": 35.46868316917234
+              },
+              "endMm": {
+                "x": 50.031316830827656,
+                "y": 35.99999999999999
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 0.7513954680735624,
+              "directionDeg": 45
+            },
+            {
+              "id": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458-36",
+              "regionId": "019d6060-b4fd-48fb-bfc7-9dc7b19f9458",
+              "batchId": "batch-0",
+              "order": 36,
+              "startMm": {
+                "x": 40.909996487268025,
+                "y": 29
+              },
+              "endMm": {
+                "x": 41.909996487268025,
+                "y": 30
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.4142135623730951,
+              "directionDeg": 45
+            }
+          ],
+          "knots": [],
+          "isManualEdited": false,
+          "algorithmVersion": "3.7",
+          "seed": 42
+        },
+        "signature": "[\"M114 33L122 33L122 34L124 34L124 35L125 35L125 36L126 36L126 37L127 37L127 39L128 39L128 47L127 47L127 49L126 49L126 50L125 50L125 51L124 51L124 52L123 52L123 56L122 56L122 59L121 59L121 61L120 61L120 62L119 62L119 63L118 63L118 64L117 64L117 65L116 65L116 66L115 66L115 67L113 67L113 68L112 68L112 69L110 69L110 70L107 70L107 71L103 71L103 72L98 72L98 71L99 71L99 70L101 70L101 69L102 69L102 68L103 68L103 67L104 67L104 66L106 66L106 65L107 65L107 64L108 64L108 62L109 62L109 61L110 61L110 60L111 60L111 59L112 59L112 57L113 57L113 52L112 52L112 51L110 51L110 50L108 50L108 51L102 51L102 52L99 52L99 53L96 53L96 54L93 54L93 55L91 55L91 56L89 56L89 57L87 57L87 58L85 58L85 59L84 59L84 60L82 60L82 61L81 61L81 58L82 58L82 55L83 55L83 53L84 53L84 52L85 52L85 51L86 51L86 50L87 50L87 49L88 49L88 48L89 48L89 47L91 47L91 46L92 46L92 45L94 45L94 44L97 44L97 43L101 43L101 42L108 42L108 39L109 39L109 37L110 37L110 36L111 36L111 35L112 35L112 34L114 34ZM121 38L120 38L120 42L124 42L124 38Z\",{\"x\":0,\"y\":0,\"scaleX\":1,\"scaleY\":1,\"rotation\":0},null,240,175,480,350]"
+      },
+      "93d018fe-76f4-4297-8286-492c8fd39b30": {
+        "region": {
+          "id": "93d018fe-76f4-4297-8286-492c8fd39b30",
+          "name": "区域 4",
+          "color": "#40423e",
+          "outerPathMm": "M60.5 19L61.5 19L61.5 19.5L62 19.5L62 20.5L61.5 20.5L61.5 21L60.5 21L60.5 20.5L60 20.5L60 19.5L60.5 19.5Z",
+          "holesMm": [],
+          "areaMm2": 3,
+          "layerId": "1765c1e4-b647-4810-9d3d-1c367f908b0f",
+          "sourceImageId": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+          "stitchType": "straight",
+          "directionDeg": 45,
+          "spacingMm": 1.5,
+          "stitchLengthMm": 5,
+          "batchId": "batch-0",
+          "stitchSegments": [
+            {
+              "id": "93d018fe-76f4-4297-8286-492c8fd39b30-0",
+              "regionId": "93d018fe-76f4-4297-8286-492c8fd39b30",
+              "batchId": "batch-0",
+              "order": 0,
+              "startMm": {
+                "x": 60.25735931288071,
+                "y": 19.5
+              },
+              "endMm": {
+                "x": 61.5,
+                "y": 20.742640687119287
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.7573593128807206,
+              "directionDeg": 45
+            }
+          ],
+          "knots": [],
+          "isManualEdited": false,
+          "algorithmVersion": "3.7",
+          "seed": 42
+        },
+        "signature": "[\"M121 38L123 38L123 39L124 39L124 41L123 41L123 42L121 42L121 41L120 41L120 39L121 39Z\",{\"x\":0,\"y\":0,\"scaleX\":1,\"scaleY\":1,\"rotation\":0},null,240,175,480,350]"
+      },
+      "10cc173c-01d2-452d-8d94-e63e9758c32a": {
+        "region": {
+          "id": "10cc173c-01d2-452d-8d94-e63e9758c32a",
+          "name": "区域 6",
+          "color": "#ca9641",
+          "outerPathMm": "M20.5 19.5L22 19.5L22 20L23 20L23 20.5L23.5 20.5L23.5 21L24 21L24 22.5L24.5 22.5L24.5 24L24 24L24 25L23.5 25L23.5 25.5L23 25.5L23 26L21.5 26L21.5 26.5L20 26.5L20 26L19 26L19 25.5L18.5 25.5L18.5 25L18 25L18 23.5L17.5 23.5L17.5 22L18 22L18 21L18.5 21L18.5 20.5L19 20.5L19 20L20.5 20Z",
+          "holesMm": [],
+          "areaMm2": 36,
+          "layerId": "1765c1e4-b647-4810-9d3d-1c367f908b0f",
+          "sourceImageId": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+          "stitchType": "straight",
+          "directionDeg": 45,
+          "spacingMm": 1.5,
+          "stitchLengthMm": 5,
+          "batchId": "batch-0",
+          "stitchSegments": [
+            {
+              "id": "10cc173c-01d2-452d-8d94-e63e9758c32a-0",
+              "regionId": "10cc173c-01d2-452d-8d94-e63e9758c32a",
+              "batchId": "batch-0",
+              "order": 0,
+              "startMm": {
+                "x": 20.89339828220178,
+                "y": 19.5
+              },
+              "endMm": {
+                "x": 22.69669914110089,
+                "y": 21.303300858899107
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.55025253169417,
+              "directionDeg": 45
+            },
+            {
+              "id": "10cc173c-01d2-452d-8d94-e63e9758c32a-1",
+              "regionId": "10cc173c-01d2-452d-8d94-e63e9758c32a",
+              "batchId": "batch-0",
+              "order": 1,
+              "startMm": {
+                "x": 22.69669914110089,
+                "y": 21.303300858899107
+              },
+              "endMm": {
+                "x": 24.5,
+                "y": 23.106601717798217
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.5502525316941727,
+              "directionDeg": 45
+            },
+            {
+              "id": "10cc173c-01d2-452d-8d94-e63e9758c32a-2",
+              "regionId": "10cc173c-01d2-452d-8d94-e63e9758c32a",
+              "batchId": "batch-0",
+              "order": 2,
+              "startMm": {
+                "x": 19.272077938642134,
+                "y": 20
+              },
+              "endMm": {
+                "x": 21.636038969321067,
+                "y": 22.36396103067893
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.3431457505076247,
+              "directionDeg": 45
+            },
+            {
+              "id": "10cc173c-01d2-452d-8d94-e63e9758c32a-3",
+              "regionId": "10cc173c-01d2-452d-8d94-e63e9758c32a",
+              "batchId": "batch-0",
+              "order": 3,
+              "startMm": {
+                "x": 21.636038969321067,
+                "y": 22.36396103067893
+              },
+              "endMm": {
+                "x": 24,
+                "y": 24.72792206135786
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.3431457505076247,
+              "directionDeg": 45
+            },
+            {
+              "id": "10cc173c-01d2-452d-8d94-e63e9758c32a-4",
+              "regionId": "10cc173c-01d2-452d-8d94-e63e9758c32a",
+              "batchId": "batch-0",
+              "order": 4,
+              "startMm": {
+                "x": 18.150757595082503,
+                "y": 21
+              },
+              "endMm": {
+                "x": 20.57537879754125,
+                "y": 23.42462120245875
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.4289321881345245,
+              "directionDeg": 45
+            },
+            {
+              "id": "10cc173c-01d2-452d-8d94-e63e9758c32a-5",
+              "regionId": "10cc173c-01d2-452d-8d94-e63e9758c32a",
+              "batchId": "batch-0",
+              "order": 5,
+              "startMm": {
+                "x": 20.57537879754125,
+                "y": 23.42462120245875
+              },
+              "endMm": {
+                "x": 23,
+                "y": 25.849242404917497
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.4289321881345245,
+              "directionDeg": 45
+            },
+            {
+              "id": "10cc173c-01d2-452d-8d94-e63e9758c32a-6",
+              "regionId": "10cc173c-01d2-452d-8d94-e63e9758c32a",
+              "batchId": "batch-0",
+              "order": 6,
+              "startMm": {
+                "x": 17.5,
+                "y": 22.470562748477136
+              },
+              "endMm": {
+                "x": 19.5,
+                "y": 24.470562748477136
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.8284271247461903,
+              "directionDeg": 45
+            },
+            {
+              "id": "10cc173c-01d2-452d-8d94-e63e9758c32a-7",
+              "regionId": "10cc173c-01d2-452d-8d94-e63e9758c32a",
+              "batchId": "batch-0",
+              "order": 7,
+              "startMm": {
+                "x": 19.5,
+                "y": 24.470562748477136
+              },
+              "endMm": {
+                "x": 21.5,
+                "y": 26.470562748477136
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.8284271247461903,
+              "directionDeg": 45
+            }
+          ],
+          "knots": [],
+          "isManualEdited": false,
+          "algorithmVersion": "3.7",
+          "seed": 42
+        },
+        "signature": "[\"M41 39L44 39L44 40L46 40L46 41L47 41L47 42L48 42L48 45L49 45L49 48L48 48L48 50L47 50L47 51L46 51L46 52L43 52L43 53L40 53L40 52L38 52L38 51L37 51L37 50L36 50L36 47L35 47L35 44L36 44L36 42L37 42L37 41L38 41L38 40L41 40Z\",{\"x\":0,\"y\":0,\"scaleX\":1,\"scaleY\":1,\"rotation\":0},null,240,175,480,350]"
+      },
+      "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6": {
+        "region": {
+          "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+          "name": "区域 9",
+          "color": "#627f83",
+          "outerPathMm": "M54 25L55 25L55 25.5L56 25.5L56 26L56.5 26L56.5 28.5L56 28.5L56 29.5L55.5 29.5L55.5 30L55 30L55 30.5L54.5 30.5L54.5 31L54 31L54 32L53.5 32L53.5 32.5L53 32.5L53 33L52 33L52 33.5L51.5 33.5L51.5 34L51 34L51 34.5L50.5 34.5L50.5 35L49.5 35L49.5 35.5L49 35.5L49 36L48.5 36L48.5 36.5L48 36.5L48 37L47 37L47 37.5L46.5 37.5L46.5 38L45.5 38L45.5 38.5L44.5 38.5L44.5 39L44 39L44 39.5L43 39.5L43 40L42 40L42 40.5L41 40.5L41 41L39.5 41L39.5 41.5L38.5 41.5L38.5 42L37 42L37 42.5L34.5 42.5L34.5 43L32 43L32 42.5L31 42.5L31 42L30.5 42L30.5 39.5L31 39.5L31 38.5L31.5 38.5L31.5 38L32 38L32 37.5L32.5 37.5L32.5 36.5L33 36.5L33 36L33.5 36L33.5 35.5L34 35.5L34 35L34.5 35L34.5 34.5L35 34.5L35 34L36 34L36 33.5L36.5 33.5L36.5 33L37 33L37 32.5L37.5 32.5L37.5 32L38.5 32L38.5 31.5L39 31.5L39 31L40 31L40 30.5L41 30.5L41 30L42 30L42 29.5L42.5 29.5L42.5 29L43.5 29L43.5 28.5L44.5 28.5L44.5 28L45.5 28L45.5 27.5L46.5 27.5L46.5 27L48 27L48 26.5L49.5 26.5L49.5 26L51 26L51 25.5L54 25.5Z",
+          "holesMm": [
+            "M54 27L53.5 27L53.5 27.5L53 27.5L53 28L52.5 28L52.5 28.5L52 28.5L52 29.5L51.5 29.5L51.5 31L51 31L51 32L51.5 32L51.5 31.5L52 31.5L52 31L52.5 31L52.5 30.5L53 30.5L53 29.5L53.5 29.5L53.5 28L54 28Z",
+            "M51 28.5L50.5 28.5L50.5 29L50 29L50 29.5L49.5 29.5L49.5 30L49 30L49 31L48.5 31L48.5 32.5L48 32.5L48 33.5L48.5 33.5L48.5 33L49 33L49 32.5L49.5 32.5L49.5 32L50 32L50 31L50.5 31L50.5 29.5L51 29.5Z",
+            "M48 30L47.5 30L47.5 30.5L47 30.5L47 31L46.5 31L46.5 31.5L46 31.5L46 32.5L45.5 32.5L45.5 34L45 34L45 35L45.5 35L45.5 34.5L46 34.5L46 34L46.5 34L46.5 33.5L47 33.5L47 32.5L47.5 32.5L47.5 31L48 31Z",
+            "M45 31.5L44.5 31.5L44.5 32L44 32L44 32.5L43.5 32.5L43.5 33L43 33L43 34L42.5 34L42.5 35.5L42 35.5L42 36.5L42.5 36.5L42.5 36L43 36L43 35.5L43.5 35.5L43.5 35L44 35L44 34L44.5 34L44.5 32.5L45 32.5Z",
+            "M42 33L41.5 33L41.5 33.5L41 33.5L41 34L40.5 34L40.5 34.5L40 34.5L40 35.5L39.5 35.5L39.5 37L39 37L39 38L39.5 38L39.5 37.5L40 37.5L40 37L40.5 37L40.5 36.5L41 36.5L41 35.5L41.5 35.5L41.5 34L42 34Z",
+            "M39 34.5L38.5 34.5L38.5 35L38 35L38 35.5L37.5 35.5L37.5 36L37 36L37 37L36.5 37L36.5 38.5L36 38.5L36 39.5L36.5 39.5L36.5 39L37 39L37 38.5L37.5 38.5L37.5 38L38 38L38 37L38.5 37L38.5 35.5L39 35.5Z",
+            "M36 36L35.5 36L35.5 36.5L35 36.5L35 37L34.5 37L34.5 37.5L34 37.5L34 38.5L33.5 38.5L33.5 40L33 40L33 41L33.5 41L33.5 40.5L34 40.5L34 40L34.5 40L34.5 39.5L35 39.5L35 38.5L35.5 38.5L35.5 37L36 37Z"
+          ],
+          "areaMm2": 181.25,
+          "layerId": "1765c1e4-b647-4810-9d3d-1c367f908b0f",
+          "sourceImageId": "f9fa535e-e947-4744-b9e3-6cdf5e2a84b3",
+          "stitchType": "straight",
+          "directionDeg": 45,
+          "spacingMm": 1.5,
+          "stitchLengthMm": 5,
+          "batchId": "batch-0",
+          "stitchSegments": [
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-0",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 0,
+              "startMm": {
+                "x": 54,
+                "y": 25.23448457271992
+              },
+              "endMm": {
+                "x": 56.5,
+                "y": 27.73448457271992
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327378,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-1",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 1,
+              "startMm": {
+                "x": 52.14419508372044,
+                "y": 25.500000000000004
+              },
+              "endMm": {
+                "x": 53.64419508372043,
+                "y": 27
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.121320343559635,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-2",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 2,
+              "startMm": {
+                "x": 54,
+                "y": 27.355804916279563
+              },
+              "endMm": {
+                "x": 56,
+                "y": 29.355804916279563
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.8284271247461903,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-3",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 3,
+              "startMm": {
+                "x": 50.522874740160795,
+                "y": 26
+              },
+              "endMm": {
+                "x": 52.522874740160795,
+                "y": 28
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.8284271247461903,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-4",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 4,
+              "startMm": {
+                "x": 53.5,
+                "y": 28.977125259839205
+              },
+              "endMm": {
+                "x": 55,
+                "y": 30.477125259839205
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.121320343559643,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-5",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 5,
+              "startMm": {
+                "x": 48.901554396601156,
+                "y": 26.5
+              },
+              "endMm": {
+                "x": 50.901554396601156,
+                "y": 28.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.8284271247461903,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-6",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 6,
+              "startMm": {
+                "x": 51,
+                "y": 28.598445603398844
+              },
+              "endMm": {
+                "x": 51.901554396601156,
+                "y": 29.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.2749904548904476,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-7",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 7,
+              "startMm": {
+                "x": 52.90155439660116,
+                "y": 30.500000000000007
+              },
+              "endMm": {
+                "x": 54,
+                "y": 31.598445603398844
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.5534366698557327,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-8",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 8,
+              "startMm": {
+                "x": 47.28023405304152,
+                "y": 27.000000000000007
+              },
+              "endMm": {
+                "x": 49.78023405304152,
+                "y": 29.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327324,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-9",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 9,
+              "startMm": {
+                "x": 50.5,
+                "y": 30.219765946958482
+              },
+              "endMm": {
+                "x": 51.28023405304152,
+                "y": 31
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.1034175796366437,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-10",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 10,
+              "startMm": {
+                "x": 51.78023405304152,
+                "y": 31.5
+              },
+              "endMm": {
+                "x": 53,
+                "y": 32.719765946958475
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.7250095451095415,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-11",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 11,
+              "startMm": {
+                "x": 45.658913709481865,
+                "y": 27.5
+              },
+              "endMm": {
+                "x": 49,
+                "y": 30.841086290518135
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.725009545109561,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-12",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 12,
+              "startMm": {
+                "x": 50.00000000000001,
+                "y": 31.841086290518135
+              },
+              "endMm": {
+                "x": 51.658913709481865,
+                "y": 33.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.3460582667559096,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-13",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 13,
+              "startMm": {
+                "x": 44.5,
+                "y": 28.462406634077777
+              },
+              "endMm": {
+                "x": 47,
+                "y": 30.962406634077777
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327378,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-14",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 14,
+              "startMm": {
+                "x": 47.5,
+                "y": 31.462406634077777
+              },
+              "endMm": {
+                "x": 48.5,
+                "y": 32.46240663407778
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.4142135623730976,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-15",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 15,
+              "startMm": {
+                "x": 49,
+                "y": 32.96240663407778
+              },
+              "endMm": {
+                "x": 50.53759336592223,
+                "y": 34.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.1744853915021056,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-16",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 16,
+              "startMm": {
+                "x": 42.91627302236258,
+                "y": 29
+              },
+              "endMm": {
+                "x": 46,
+                "y": 32.08372697763742
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.361048514430632,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-17",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 17,
+              "startMm": {
+                "x": 47,
+                "y": 33.08372697763741
+              },
+              "endMm": {
+                "x": 49.41627302236258,
+                "y": 35.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.4171260786213966,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-18",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 18,
+              "startMm": {
+                "x": 41.79495267880294,
+                "y": 30
+              },
+              "endMm": {
+                "x": 44,
+                "y": 32.20504732119706
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.1184078273113403,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-19",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 19,
+              "startMm": {
+                "x": 44.5,
+                "y": 32.70504732119706
+              },
+              "endMm": {
+                "x": 45.49999999999999,
+                "y": 33.70504732119705
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.4142135623730852,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-20",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 20,
+              "startMm": {
+                "x": 46,
+                "y": 34.20504732119706
+              },
+              "endMm": {
+                "x": 48.29495267880294,
+                "y": 36.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.245553203367588,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-21",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 21,
+              "startMm": {
+                "x": 40.17363233524329,
+                "y": 30.5
+              },
+              "endMm": {
+                "x": 43,
+                "y": 33.32636766475671
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.997087483751712,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-22",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 22,
+              "startMm": {
+                "x": 44,
+                "y": 34.32636766475671
+              },
+              "endMm": {
+                "x": 47,
+                "y": 37.32636766475671
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.242640687119286,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-23",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 23,
+              "startMm": {
+                "x": 39,
+                "y": 31.447688008316348
+              },
+              "endMm": {
+                "x": 41.05231199168365,
+                "y": 33.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.9024074528599595,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-24",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 24,
+              "startMm": {
+                "x": 41.55231199168365,
+                "y": 34
+              },
+              "endMm": {
+                "x": 42.49999999999999,
+                "y": 34.94768800831634
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.3402332342593157,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-25",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 25,
+              "startMm": {
+                "x": 43.05231199168365,
+                "y": 35.5
+              },
+              "endMm": {
+                "x": 45.55231199168365,
+                "y": 38
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327378,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-26",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 26,
+              "startMm": {
+                "x": 37.5,
+                "y": 32.069008351875986
+              },
+              "endMm": {
+                "x": 40,
+                "y": 34.569008351875986
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327378,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-27",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 27,
+              "startMm": {
+                "x": 41,
+                "y": 35.569008351875986
+              },
+              "endMm": {
+                "x": 44.430991648124014,
+                "y": 39
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.852154921165798,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-28",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 28,
+              "startMm": {
+                "x": 36.5,
+                "y": 33.19032869543563
+              },
+              "endMm": {
+                "x": 38.30967130456437,
+                "y": 35
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.5592617023523414,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-29",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 29,
+              "startMm": {
+                "x": 38.80967130456437,
+                "y": 35.5
+              },
+              "endMm": {
+                "x": 39.49999999999999,
+                "y": 36.190328695435625
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 0.9762722035803862,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-30",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 30,
+              "startMm": {
+                "x": 40.30967130456437,
+                "y": 37
+              },
+              "endMm": {
+                "x": 43,
+                "y": 39.69032869543563
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.8046993283265866,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-31",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 31,
+              "startMm": {
+                "x": 35.18835096100473,
+                "y": 34
+              },
+              "endMm": {
+                "x": 37.18835096100473,
+                "y": 36
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.8284271247461903,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-32",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 32,
+              "startMm": {
+                "x": 38.18835096100473,
+                "y": 37
+              },
+              "endMm": {
+                "x": 39,
+                "y": 37.81164903899527
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.1478450788342003,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-33",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 33,
+              "startMm": {
+                "x": 39.18835096100473,
+                "y": 38
+              },
+              "endMm": {
+                "x": 41.68835096100473,
+                "y": 40.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327378,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-34",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 34,
+              "startMm": {
+                "x": 34.06703061744509,
+                "y": 35
+              },
+              "endMm": {
+                "x": 35.5,
+                "y": 36.43296938255491
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.0265247352745517,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-35",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 35,
+              "startMm": {
+                "x": 36,
+                "y": 36.93296938255491
+              },
+              "endMm": {
+                "x": 36.5,
+                "y": 37.43296938255491
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 0.7071067811865476,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-36",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 36,
+              "startMm": {
+                "x": 37.5,
+                "y": 38.43296938255491
+              },
+              "endMm": {
+                "x": 40.06703061744509,
+                "y": 41
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.630329514217829,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-37",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 37,
+              "startMm": {
+                "x": 33,
+                "y": 36.05428972611456
+              },
+              "endMm": {
+                "x": 34.44571027388544,
+                "y": 37.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.0445430765909096,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-38",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 38,
+              "startMm": {
+                "x": 35.44571027388544,
+                "y": 38.5
+              },
+              "endMm": {
+                "x": 36,
+                "y": 39.05428972611456
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 0.7838840481552808,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-39",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 39,
+              "startMm": {
+                "x": 36.44571027388544,
+                "y": 39.5
+              },
+              "endMm": {
+                "x": 38.5,
+                "y": 41.55428972611456
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.9052043917149235,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-40",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 40,
+              "startMm": {
+                "x": 32.32438993032579,
+                "y": 37.5
+              },
+              "endMm": {
+                "x": 33.49999999999999,
+                "y": 38.6756100696742
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 1.6625637045956323,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-41",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 41,
+              "startMm": {
+                "x": 34.5,
+                "y": 39.67561006967421
+              },
+              "endMm": {
+                "x": 37,
+                "y": 42.17561006967421
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 3.5355339059327378,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-42",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 42,
+              "startMm": {
+                "x": 31.20306958676617,
+                "y": 38.5
+              },
+              "endMm": {
+                "x": 33,
+                "y": 40.29693041323383
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.5412433610359737,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-43",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 43,
+              "startMm": {
+                "x": 33.5,
+                "y": 40.79693041323383
+              },
+              "endMm": {
+                "x": 35.20306958676617,
+                "y": 42.5
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 2.408504107269859,
+              "directionDeg": 45
+            },
+            {
+              "id": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6-44",
+              "regionId": "e1a3c3b5-1f1f-4475-ae86-33e597c5f9e6",
+              "batchId": "batch-0",
+              "order": 44,
+              "startMm": {
+                "x": 30.5,
+                "y": 39.91825075679349
+              },
+              "endMm": {
+                "x": 33.58174924320652,
+                "y": 43
+              },
+              "stitchType": "straight",
+              "threadId": "default",
+              "kind": "surface",
+              "lengthMm": 4.3582515755756726,
+              "directionDeg": 45
+            }
+          ],
+          "knots": [],
+          "isManualEdited": false,
+          "algorithmVersion": "3.7",
+          "seed": 42
+        },
+        "signature": "[\"M108 50L110 50L110 51L112 51L112 52L113 52L113 57L112 57L112 59L111 59L111 60L110 60L110 61L109 61L109 62L108 62L108 64L107 64L107 65L106 65L106 66L104 66L104 67L103 67L103 68L102 68L102 69L101 69L101 70L99 70L99 71L98 71L98 72L97 72L97 73L96 73L96 74L94 74L94 75L93 75L93 76L91 76L91 77L89 77L89 78L88 78L88 79L86 79L86 80L84 80L84 81L82 81L82 82L79 82L79 83L77 83L77 84L74 84L74 85L69 85L69 86L64 86L64 85L62 85L62 84L61 84L61 79L62 79L62 77L63 77L63 76L64 76L64 75L65 75L65 73L66 73L66 72L67 72L67 71L68 71L68 70L69 70L69 69L70 69L70 68L72 68L72 67L73 67L73 66L74 66L74 65L75 65L75 64L77 64L77 63L78 63L78 62L80 62L80 61L82 61L82 60L84 60L84 59L85 59L85 58L87 58L87 57L89 57L89 56L91 56L91 55L93 55L93 54L96 54L96 53L99 53L99 52L102 52L102 51L108 51ZM108 54L107 54L107 55L106 55L106 56L105 56L105 57L104 57L104 59L103 59L103 62L102 62L102 64L103 64L103 63L104 63L104 62L105 62L105 61L106 61L106 59L107 59L107 56L108 56ZM102 57L101 57L101 58L100 58L100 59L99 59L99 60L98 60L98 62L97 62L97 65L96 65L96 67L97 67L97 66L98 66L98 65L99 65L99 64L100 64L100 62L101 62L101 59L102 59ZM96 60L95 60L95 61L94 61L94 62L93 62L93 63L92 63L92 65L91 65L91 68L90 68L90 70L91 70L91 69L92 69L92 68L93 68L93 67L94 67L94 65L95 65L95 62L96 62ZM90 63L89 63L89 64L88 64L88 65L87 65L87 66L86 66L86 68L85 68L85 71L84 71L84 73L85 73L85 72L86 72L86 71L87 71L87 70L88 70L88 68L89 68L89 65L90 65ZM84 66L83 66L83 67L82 67L82 68L81 68L81 69L80 69L80 71L79 71L79 74L78 74L78 76L79 76L79 75L80 75L80 74L81 74L81 73L82 73L82 71L83 71L83 68L84 68ZM78 69L77 69L77 70L76 70L76 71L75 71L75 72L74 72L74 74L73 74L73 77L72 77L72 79L73 79L73 78L74 78L74 77L75 77L75 76L76 76L76 74L77 74L77 71L78 71ZM72 72L71 72L71 73L70 73L70 74L69 74L69 75L68 75L68 77L67 77L67 80L66 80L66 82L67 82L67 81L68 81L68 80L69 80L69 79L70 79L70 77L71 77L71 74L72 74Z\",{\"x\":0,\"y\":0,\"scaleX\":1,\"scaleY\":1,\"rotation\":0},null,240,175,480,350]"
+      }
+    }
+  }
+}
