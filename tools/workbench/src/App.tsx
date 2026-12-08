@@ -1,3 +1,4 @@
+import Assistant from './xiaoli/Assistant'
 /**
  * 梨花季·专业译绣工坊 —— 主应用
  * 第一阶段: 工程数据结构 + 三栏式工作台 + 图层 + 撤销重做 + 自动保存
@@ -83,7 +84,7 @@ export default function App() {
       {/* 顶部工具栏 */}
       <div className="toolbar">
         <strong style={{ marginRight: 16 }}>梨花季·译绣工坊</strong>
-        <button onClick={handleNew}>新建</button>
+        <Assistant key={project?.id} navigate={setMode} mode={mode}/><button onClick={handleNew}>新建</button>
         <button onClick={handleExport} disabled={!project}>导出</button>
         <label style={{ cursor: 'pointer' }}>
           <span style={{
@@ -164,5 +165,6 @@ export default function App() {
     </div>
   )
 }
+
 
 

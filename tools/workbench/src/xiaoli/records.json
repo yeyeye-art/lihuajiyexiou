@@ -1,0 +1,1596 @@
+[
+ {
+  "id": "suxiu",
+  "title": "苏绣",
+  "aliases": [
+   "苏州刺绣",
+   "Ⅶ-18",
+   "VII-18"
+  ],
+  "questions": [],
+  "summary": "国家级非遗项目Ⅶ-18，序号317；2006年首批公布，申报地为江苏苏州。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-suxiu",
+    "title": "苏绣（Ⅶ-18）",
+    "url": "https://www.ihchina.cn/project_details/13978/"
+   }
+  ]
+ },
+ {
+  "id": "suxiu-region",
+  "title": "苏绣的地域范围",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方资料以苏州为中心概括江苏地区的苏绣，列及无锡、常州、镇江、扬州和南通。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "history-origin",
+  "title": "苏绣起源的证据边界",
+  "aliases": [],
+  "questions": [
+   "苏绣的历史有哪些可考证据？"
+  ],
+  "summary": "国家非遗项目页说明苏绣起源不详，以宋代以来实物介绍其发展。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-suxiu",
+    "title": "苏绣（Ⅶ-18）",
+    "url": "https://www.ihchina.cn/project_details/13978/"
+   }
+  ]
+ },
+ {
+  "id": "history-ming",
+  "title": "明代苏绣",
+  "aliases": [],
+  "questions": [],
+  "summary": "明代苏绣采用文人画稿，逐渐呈现精细雅洁的风格。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-suxiu",
+    "title": "苏绣（Ⅶ-18）",
+    "url": "https://www.ihchina.cn/project_details/13978/"
+   }
+  ]
+ },
+ {
+  "id": "history-qing",
+  "title": "清代苏州绣市",
+  "aliases": [],
+  "questions": [],
+  "summary": "清代商品绣发展，苏州获得绣市之称。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-suxiu",
+    "title": "苏绣（Ⅶ-18）",
+    "url": "https://www.ihchina.cn/project_details/13978/"
+   }
+  ]
+ },
+ {
+  "id": "history-dingpei",
+  "title": "丁佩与《绣谱》",
+  "aliases": [],
+  "questions": [],
+  "summary": "丁佩在道光年间总结刺绣技艺，著成《绣谱》。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-suxiu",
+    "title": "苏绣（Ⅶ-18）",
+    "url": "https://www.ihchina.cn/project_details/13978/"
+   }
+  ]
+ },
+ {
+  "id": "history-shenshou",
+  "title": "沈寿与《雪宧绣谱》",
+  "aliases": [],
+  "questions": [
+   "沈寿是谁？"
+  ],
+  "summary": "沈寿创仿真绣，晚年口述《雪宧绣谱》总结经验。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-suxiu",
+    "title": "苏绣（Ⅶ-18）",
+    "url": "https://www.ihchina.cn/project_details/13978/"
+   }
+  ]
+ },
+ {
+  "id": "craft-lineages",
+  "title": "苏绣三大技法谱系",
+  "aliases": [],
+  "questions": [],
+  "summary": "国家项目页列传统细绣、沈寿仿真绣、杨守玉乱针绣三个有影响的谱系。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-suxiu",
+    "title": "苏绣（Ⅶ-18）",
+    "url": "https://www.ihchina.cn/project_details/13978/"
+   }
+  ]
+ },
+ {
+  "id": "craft-fine",
+  "title": "传统细绣",
+  "aliases": [],
+  "questions": [],
+  "summary": "传统细绣为国家项目页列出的苏绣技法谱系之一。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-suxiu",
+    "title": "苏绣（Ⅶ-18）",
+    "url": "https://www.ihchina.cn/project_details/13978/"
+   }
+  ]
+ },
+ {
+  "id": "craft-simulation",
+  "title": "仿真绣",
+  "aliases": [],
+  "questions": [],
+  "summary": "仿真绣为国家项目页列出的苏绣技法谱系之一。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-suxiu",
+    "title": "苏绣（Ⅶ-18）",
+    "url": "https://www.ihchina.cn/project_details/13978/"
+   }
+  ]
+ },
+ {
+  "id": "craft-plain",
+  "title": "平绣",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方资料将平绣列入苏绣六种主要绣制体系；该页面未展开其操作定义。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "craft-random",
+  "title": "乱针绣",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方资料将乱针绣列入苏绣六种主要绣制体系；该页面未展开其操作定义。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "craft-virtual-random",
+  "title": "虚实乱针绣",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方资料将虚实乱针绣列入苏绣六种主要绣制体系；该页面未展开其操作定义。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "craft-double",
+  "title": "双面绣",
+  "aliases": [],
+  "questions": [
+   "双面绣是什么？"
+  ],
+  "summary": "苏州官方资料将双面绣列入苏绣六种主要绣制体系；该页面未展开其操作定义。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "craft-double-three",
+  "title": "双面三异绣",
+  "aliases": [],
+  "questions": [
+   "双面绣是什么？"
+  ],
+  "summary": "苏州官方资料将双面三异绣列入苏绣六种主要绣制体系；该页面未展开其操作定义。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "craft-hair",
+  "title": "发绣",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方资料将发绣列入苏绣六种主要绣制体系；该页面未展开其操作定义。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "term-stitch-count",
+  "title": "苏绣针法数量的官方概述",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方资料概述针法为九大类四十多种，未列出九类的完整名称。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "term-style",
+  "title": "精细雅洁",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方资料用精细雅洁概括明代形成的苏绣艺术风格。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "process-main",
+  "title": "苏绣工艺流程",
+  "aliases": [],
+  "questions": [
+   "苏绣制作有哪些工序？",
+   "一幅绣品是怎么一步步做出来的",
+   "绣花的制作步骤",
+   "先做什么后做什么",
+   "流程 工序 顺序",
+   "一幅苏绣是怎么一步步做出来的",
+   "苏绣的制作步骤是什么"
+  ],
+  "summary": "苏州官方资料列举设计绣稿至装裱的九个工序，顺序如下；不据此推定具体作品的针法顺序。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "process-design",
+  "title": "设计绣稿",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方流程中第1个列举工序为设计绣稿；这里只保存工序名称与次序，不补写未公开的操作参数。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "process-outline",
+  "title": "勾稿",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方流程中第2个列举工序为勾稿；这里只保存工序名称与次序，不补写未公开的操作参数。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "process-dye",
+  "title": "染线",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方流程中第3个列举工序为染线；这里只保存工序名称与次序，不补写未公开的操作参数。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "process-frame",
+  "title": "上绷",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方流程中第4个列举工序为上绷；这里只保存工序名称与次序，不补写未公开的操作参数。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "process-fix",
+  "title": "钉稿",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方流程中第5个列举工序为钉稿；这里只保存工序名称与次序，不补写未公开的操作参数。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "process-match",
+  "title": "配线",
+  "aliases": [],
+  "questions": [
+   "我想了解刺绣配色",
+   "我想让花瓣的颜色过渡自然一点",
+   "颜色搭配 配色 色谱"
+  ],
+  "summary": "苏州官方流程中第6个列举工序为配线；这里只保存工序名称与次序，不补写未公开的操作参数。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "process-embroider",
+  "title": "刺绣",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方流程中第7个列举工序为刺绣；这里只保存工序名称与次序，不补写未公开的操作参数。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "process-unframe",
+  "title": "下绷",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方流程中第8个列举工序为下绷；这里只保存工序名称与次序，不补写未公开的操作参数。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "process-mount",
+  "title": "装裱",
+  "aliases": [],
+  "questions": [],
+  "summary": "苏州官方流程中第9个列举工序为装裱；这里只保存工序名称与次序，不补写未公开的操作参数。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "material-base",
+  "title": "底料",
+  "aliases": [],
+  "questions": [
+   "刺绣有哪些线材和底料？",
+   "绣之前要准备些什么",
+   "用什么布和线",
+   "底布 丝线 绣线 材料"
+  ],
+  "summary": "苏州官方资料将底料列为苏绣主要原料。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "material-thread",
+  "title": "花线",
+  "aliases": [],
+  "questions": [
+   "刺绣有哪些线材和底料？",
+   "绣之前要准备些什么",
+   "用什么布和线",
+   "底布 丝线 绣线 材料"
+  ],
+  "summary": "苏州官方资料将花线列为苏绣主要原料。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "tool-frame",
+  "title": "绷架",
+  "aliases": [],
+  "questions": [
+   "苏绣需要哪些工具？",
+   "绣之前要准备些什么",
+   "绣花需要哪些工具",
+   "新手装备",
+   "绷架 绷凳 绣针 搁手板",
+   "苏绣开始前需要准备什么工具",
+   "苏绣要用什么工具"
+  ],
+  "summary": "苏州官方资料列出的苏绣工具包括绷架。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "tool-bench",
+  "title": "绷凳",
+  "aliases": [],
+  "questions": [
+   "苏绣需要哪些工具？",
+   "绣之前要准备些什么",
+   "绣花需要哪些工具",
+   "新手装备",
+   "绷架 绷凳 绣针 搁手板",
+   "苏绣开始前需要准备什么工具",
+   "苏绣要用什么工具"
+  ],
+  "summary": "苏州官方资料列出的苏绣工具包括绷凳。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "tool-needle",
+  "title": "绣针",
+  "aliases": [],
+  "questions": [
+   "苏绣需要哪些工具？",
+   "绣之前要准备些什么",
+   "绣花需要哪些工具",
+   "新手装备",
+   "绷架 绷凳 绣针 搁手板",
+   "苏绣开始前需要准备什么工具",
+   "苏绣要用什么工具"
+  ],
+  "summary": "苏州官方资料列出的苏绣工具包括绣针。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "tool-rest",
+  "title": "搁手板",
+  "aliases": [],
+  "questions": [
+   "苏绣需要哪些工具？",
+   "绣之前要准备些什么",
+   "绣花需要哪些工具",
+   "新手装备",
+   "绷架 绷凳 绣针 搁手板",
+   "苏绣开始前需要准备什么工具",
+   "苏绣要用什么工具"
+  ],
+  "summary": "苏州官方资料列出的苏绣工具包括搁手板。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "work-art",
+  "title": "苏绣欣赏品",
+  "aliases": [
+   "欣赏品"
+  ],
+  "questions": [],
+  "summary": "苏州官方资料列举的欣赏品有屏风、地屏、台屏和壁挂。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "work-daily",
+  "title": "苏绣日用品",
+  "aliases": [
+   "日用品",
+   "实用品"
+  ],
+  "questions": [],
+  "summary": "苏州官方资料列举的实用品有床上用品、服装和剧装戏衣。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "sz-official",
+    "title": "苏绣",
+    "url": "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/8"
+   }
+  ]
+ },
+ {
+  "id": "institution-suzhou",
+  "title": "苏州刺绣研究所有限公司",
+  "aliases": [],
+  "questions": [],
+  "summary": "国家项目页列其为江苏苏州申报的苏绣项目保护单位。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-suxiu",
+    "title": "苏绣（Ⅶ-18）",
+    "url": "https://www.ihchina.cn/project_details/13978/"
+   }
+  ]
+ },
+ {
+  "id": "branch-wuxi",
+  "title": "苏绣（无锡精微绣）",
+  "aliases": [
+   "无锡精微绣"
+  ],
+  "questions": [],
+  "summary": "2008年公布的国家级扩展项目，编号Ⅶ-18，申报地为江苏省无锡市。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-wuxi",
+    "title": "苏绣（无锡精微绣）",
+    "url": "https://www.ihchina.cn/project_details/13979.html"
+   }
+  ]
+ },
+ {
+  "id": "institution-wuxi",
+  "title": "无锡市民间艺术博物馆",
+  "aliases": [],
+  "questions": [],
+  "summary": "该单位列为苏绣（无锡精微绣）项目的保护单位。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-wuxi",
+    "title": "苏绣（无锡精微绣）",
+    "url": "https://www.ihchina.cn/project_details/13979.html"
+   }
+  ]
+ },
+ {
+  "id": "branch-nantong",
+  "title": "苏绣（南通仿真绣）",
+  "aliases": [
+   "南通仿真绣"
+  ],
+  "questions": [],
+  "summary": "2008年公布的国家级扩展项目，编号Ⅶ-18，申报地为江苏省南通市。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-nantong",
+    "title": "苏绣（南通仿真绣）",
+    "url": "https://www.ihchina.cn/project_details/13980.html"
+   }
+  ]
+ },
+ {
+  "id": "institution-nantong",
+  "title": "南通市沈寿艺术馆有限公司",
+  "aliases": [],
+  "questions": [],
+  "summary": "该单位列为苏绣（南通仿真绣）项目的保护单位。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-nantong",
+    "title": "苏绣（南通仿真绣）",
+    "url": "https://www.ihchina.cn/project_details/13980.html"
+   }
+  ]
+ },
+ {
+  "id": "branch-yangzhou",
+  "title": "苏绣（扬州刺绣）",
+  "aliases": [
+   "扬州刺绣"
+  ],
+  "questions": [],
+  "summary": "2014年公布的国家级扩展项目，编号Ⅶ-18，申报地为江苏省扬州市。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-yangzhou",
+    "title": "苏绣（扬州刺绣）",
+    "url": "https://www.ihchina.cn/project_details/13981.html"
+   }
+  ]
+ },
+ {
+  "id": "institution-yangzhou",
+  "title": "扬州刺绣研究所有限公司",
+  "aliases": [],
+  "questions": [],
+  "summary": "该单位列为苏绣（扬州刺绣）项目的保护单位。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-yangzhou",
+    "title": "苏绣（扬州刺绣）",
+    "url": "https://www.ihchina.cn/project_details/13981.html"
+   }
+  ]
+ },
+ {
+  "id": "branch-changzhou",
+  "title": "苏绣（常州乱针绣）",
+  "aliases": [
+   "常州乱针绣"
+  ],
+  "questions": [],
+  "summary": "2021年公布的国家级扩展项目，编号Ⅶ-18，申报地为江苏省常州市。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-changzhou",
+    "title": "苏绣（常州乱针绣）",
+    "url": "https://www.ihchina.cn/project_details/23716.html"
+   }
+  ]
+ },
+ {
+  "id": "institution-changzhou",
+  "title": "常州市乱针绣行业协会",
+  "aliases": [],
+  "questions": [],
+  "summary": "该单位列为苏绣（常州乱针绣）项目的保护单位。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-changzhou",
+    "title": "苏绣（常州乱针绣）",
+    "url": "https://www.ihchina.cn/project_details/23716.html"
+   }
+  ]
+ },
+ {
+  "id": "craft-wuxi",
+  "title": "无锡精微绣的微细表现",
+  "aliases": [],
+  "questions": [],
+  "summary": "无锡项目页说明其以微小画幅表现人物、场景、文字与图案。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-wuxi",
+    "title": "苏绣（无锡精微绣）",
+    "url": "https://www.ihchina.cn/project_details/13979.html"
+   }
+  ]
+ },
+ {
+  "id": "craft-nantong",
+  "title": "沈绣",
+  "aliases": [
+   "美术绣"
+  ],
+  "questions": [],
+  "summary": "南通仿真绣亦称沈绣、美术绣，常表现人物肖像及风景。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-nantong",
+    "title": "苏绣（南通仿真绣）",
+    "url": "https://www.ihchina.cn/project_details/13980.html"
+   }
+  ]
+ },
+ {
+  "id": "craft-yangzhou",
+  "title": "扬州水墨写意绣",
+  "aliases": [],
+  "questions": [],
+  "summary": "扬州刺绣以水墨写意见长，把绘画与刺绣表达结合。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-yangzhou",
+    "title": "苏绣（扬州刺绣）",
+    "url": "https://www.ihchina.cn/project_details/13981.html"
+   }
+  ]
+ },
+ {
+  "id": "craft-changzhou",
+  "title": "常州乱针绣的线条组织",
+  "aliases": [],
+  "questions": [],
+  "summary": "常州项目页介绍以交错、长短并用的丝线表现画面，吸收素描与油画理念。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-changzhou",
+    "title": "苏绣（常州乱针绣）",
+    "url": "https://www.ihchina.cn/project_details/23716.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-li-eying",
+  "title": "李娥瑛",
+  "aliases": [],
+  "questions": [],
+  "summary": "李娥瑛为第一批国家级非遗项目苏绣代表性传承人。官方编号01-0078。",
+  "scope": "suzhou-suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-li-eying",
+    "title": "李娥瑛",
+    "url": "https://www.ihchina.cn/ccr_detail/2626.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-gu-wenxia",
+  "title": "顾文霞",
+  "aliases": [],
+  "questions": [],
+  "summary": "顾文霞为第一批国家级非遗项目苏绣代表性传承人。官方编号01-0079。",
+  "scope": "suzhou-suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-gu-wenxia",
+    "title": "顾文霞",
+    "url": "https://www.ihchina.cn/ccr_detail/2627.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-yao-jianping",
+  "title": "姚建萍",
+  "aliases": [],
+  "questions": [],
+  "summary": "姚建萍为第三批国家级非遗项目苏绣代表性传承人。官方编号03-1238。",
+  "scope": "suzhou-suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-yao-jianping",
+    "title": "姚建萍",
+    "url": "https://www.ihchina.cn/ccr_detail/2685.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-yu-fuzhen",
+  "title": "余福臻",
+  "aliases": [],
+  "questions": [],
+  "summary": "余福臻为第四批国家级非遗项目苏绣代表性传承人。官方编号04-1764。",
+  "scope": "suzhou-suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-yu-fuzhen",
+    "title": "余福臻",
+    "url": "https://www.ihchina.cn/ccr_detail/2768.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-zhang-yuying",
+  "title": "张玉英",
+  "aliases": [],
+  "questions": [],
+  "summary": "张玉英为第四批国家级非遗项目苏绣代表性传承人。官方编号04-1765。",
+  "scope": "suzhou-suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-zhang-yuying",
+    "title": "张玉英",
+    "url": "https://www.ihchina.cn/ccr_detail/2769.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-jiang-xueying",
+  "title": "蒋雪英",
+  "aliases": [],
+  "questions": [],
+  "summary": "蒋雪英为第四批国家级非遗项目苏绣代表性传承人。官方编号04-1766。",
+  "scope": "suzhou-suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-jiang-xueying",
+    "title": "蒋雪英",
+    "url": "https://www.ihchina.cn/ccr_detail/2770.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-yao-huifen",
+  "title": "姚惠芬",
+  "aliases": [],
+  "questions": [],
+  "summary": "姚惠芬为第四批国家级非遗项目苏绣代表性传承人。官方编号04-1767。",
+  "scope": "suzhou-suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-yao-huifen",
+    "title": "姚惠芬",
+    "url": "https://www.ihchina.cn/ccr_detail/2771.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-zhang-meifang",
+  "title": "张美芳",
+  "aliases": [],
+  "questions": [],
+  "summary": "张美芳为第四批国家级非遗项目苏绣代表性传承人。官方编号04-1768。",
+  "scope": "suzhou-suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-zhang-meifang",
+    "title": "张美芳",
+    "url": "https://www.ihchina.cn/ccr_detail/2772.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-zhao-hongyu",
+  "title": "赵红育",
+  "aliases": [],
+  "questions": [],
+  "summary": "赵红育为第三批国家级非遗项目苏绣（无锡精微绣）代表性传承人。官方编号03-1239。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-zhao-hongyu",
+    "title": "赵红育",
+    "url": "https://www.ihchina.cn/ccr_detail/2686.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-jin-leilei",
+  "title": "金蕾蕾",
+  "aliases": [],
+  "questions": [],
+  "summary": "金蕾蕾为第三批国家级非遗项目苏绣（南通仿真绣）代表性传承人。官方编号03-1240。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-jin-leilei",
+    "title": "金蕾蕾",
+    "url": "https://www.ihchina.cn/ccr_detail/2687.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-wu-xiaoping",
+  "title": "吴晓平",
+  "aliases": [],
+  "questions": [],
+  "summary": "吴晓平为第五批国家级非遗项目苏绣（扬州刺绣）代表性传承人。官方编号05-2596。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-wu-xiaoping",
+    "title": "吴晓平",
+    "url": "https://www.ihchina.cn/ccr_detail/2850.html"
+   }
+  ]
+ },
+ {
+  "id": "inheritor-sun-yanyun",
+  "title": "孙燕云",
+  "aliases": [],
+  "questions": [],
+  "summary": "孙燕云为国家级非遗项目苏绣（常州乱针绣）代表性传承人。当前官方页未填序号及出生日期。",
+  "scope": "suxiu-branch",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "ih-person-sun-yanyun",
+    "title": "孙燕云",
+    "url": "https://www.ihchina.cn/ccr_detail/30353.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-plain",
+  "title": "平针",
+  "aliases": [
+   "齐针",
+   "直针"
+  ],
+  "questions": [
+   "平针是什么？",
+   "最基础的针法",
+   "入门针法",
+   "平行排列的线"
+  ],
+  "summary": "以整齐排列的绣线填入纹样，保持绣面平整且不露底。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-lemma-243051",
+    "title": "平针1",
+    "url": "https://www.dpm.org.cn/lemmas/243051.html"
+   },
+   {
+    "id": "dpm-lemma-245181",
+    "title": "齐针",
+    "url": "https://www.dpm.org.cn/lemmas/245181.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-tao",
+  "title": "套针",
+  "aliases": [],
+  "questions": [
+   "套针有哪些分型？"
+  ],
+  "summary": "故宫将套针列为苏绣主要针法，并列出平套、集套和散套等分型。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-lemma-239950",
+    "title": "套针",
+    "url": "https://www.dpm.org.cn/lemmas/239950.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-pingtao",
+  "title": "平套针",
+  "aliases": [
+   "平套"
+  ],
+  "questions": [
+   "套针有哪些分型？"
+  ],
+  "summary": "后层线条嵌入前层之间，形成平整、色彩衔接自然的块面。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-229672",
+    "title": "顾绣五十三参图册：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/229672.html"
+   },
+   {
+    "id": "dpm-lemma-239950",
+    "title": "套针",
+    "url": "https://www.dpm.org.cn/lemmas/239950.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-jitao",
+  "title": "集套针",
+  "aliases": [
+   "集套"
+  ],
+  "questions": [
+   "套针有哪些分型？"
+  ],
+  "summary": "用于圆形纹样，针线向圆心汇集。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-lemma-239950",
+    "title": "套针",
+    "url": "https://www.dpm.org.cn/lemmas/239950.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-santao",
+  "title": "散套针",
+  "aliases": [
+   "散套"
+  ],
+  "questions": [
+   "散套针怎么理解？",
+   "我想让花瓣的颜色过渡自然一点",
+   "花瓣 渐变 颜色过渡 长短相嵌",
+   "套针有哪些分型？"
+  ],
+  "summary": "线条错落相嵌，由外向内绣制，可表现花卉、树石及翎毛。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-lemma-245175",
+    "title": "散套针",
+    "url": "https://www.dpm.org.cn/lemmas/245175.html"
+   },
+   {
+    "id": "dpm-lemma-239950",
+    "title": "套针",
+    "url": "https://www.dpm.org.cn/lemmas/239950.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-qiang",
+  "title": "戗针",
+  "aliases": [
+   "抢针"
+  ],
+  "questions": [],
+  "summary": "分层绣制以表达色调变化；相关词条分别列正戗、反戗或正抢、反抢、迭抢。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-230670",
+    "title": "香色纱绣八团夔龙单袍：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+   },
+   {
+    "id": "dpm-229675",
+    "title": "顾绣渔樵耕读图轴：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/229675.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-jie",
+  "title": "接针",
+  "aliases": [],
+  "questions": [],
+  "summary": "后针接续前针末端，连成条形，可用于文字及部分鸟类羽毛。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-229477",
+    "title": "广绣百鸟争鸣图：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/229477.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-chan",
+  "title": "缠针",
+  "aliases": [],
+  "questions": [],
+  "summary": "用短线沿形体排列，适合小型单色花、叶、干。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-230670",
+    "title": "香色纱绣八团夔龙单袍：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-gun",
+  "title": "滚针",
+  "aliases": [],
+  "questions": [
+   "滚针怎么理解？",
+   "用什么针法绣弯曲的线",
+   "曲线 弯线 轮廓 连续线条"
+  ],
+  "summary": "针迹连续相接形成条纹，转折处针脚缩短。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-229477",
+    "title": "广绣百鸟争鸣图：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/229477.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-dazi",
+  "title": "打籽针",
+  "aliases": [
+   "打籽"
+  ],
+  "questions": [
+   "打籽针是什么？"
+  ],
+  "summary": "绣线绕成小粒状结，逐粒组成绣面。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-230670",
+    "title": "香色纱绣八团夔龙单袍：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-wang",
+  "title": "网针",
+  "aliases": [],
+  "questions": [
+   "网针是什么？"
+  ],
+  "summary": "故宫将其列为苏绣针法，以横直斜线组成连续几何格，再在格内绣花纹。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-229477",
+    "title": "广绣百鸟争鸣图：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/229477.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-wangxiu",
+  "title": "网绣",
+  "aliases": [],
+  "questions": [],
+  "summary": "先用线布置菱形方格，再依格挑绣；故宫列横、直、斜三种缠针组织。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-231169",
+    "title": "酱色绸满绣孔雀羽地金蟒纹袍料：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/231169.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-shi",
+  "title": "施针",
+  "aliases": [],
+  "questions": [],
+  "summary": "先以稀针铺底，再逐层增加稀针以加密、加色，保持线条组织灵活。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-229393",
+    "title": "缂丝加绣九阳消寒图：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/229393.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-xiechan",
+  "title": "斜缠针",
+  "aliases": [],
+  "questions": [],
+  "summary": "绣线斜向排列，适宜单色形体，要求排列整齐且不重叠露底。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-230670",
+    "title": "香色纱绣八团夔龙单袍：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-song",
+  "title": "松针",
+  "aliases": [],
+  "questions": [],
+  "summary": "细直绒线从外向中心落针，错落排列成圆形。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-229477",
+    "title": "广绣百鸟争鸣图：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/229477.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-dingxian",
+  "title": "钉线",
+  "aliases": [],
+  "questions": [
+   "钉线和钉针是什么？"
+  ],
+  "summary": "以针脚把已经铺成的线条固定。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-230670",
+    "title": "香色纱绣八团夔龙单袍：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-souhe",
+  "title": "擞和针",
+  "aliases": [
+   "长短针",
+   "羼针"
+  ],
+  "questions": [],
+  "summary": "长短线错落分层嵌合，组织近于套针，可表现花鸟、人物、树石和书法。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-lemma-239955",
+    "title": "擞和针",
+    "url": "https://www.dpm.org.cn/lemmas/239955.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-jimao",
+  "title": "鸡毛针",
+  "aliases": [],
+  "questions": [],
+  "summary": "以人字形或交叉线条组织，适于表现建筑转角和尖瓣小花。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-229672",
+    "title": "顾绣五十三参图册：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/229672.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-ding",
+  "title": "钉针",
+  "aliases": [],
+  "questions": [
+   "钉线和钉针是什么？"
+  ],
+  "summary": "用针脚加固长线，使已绣线条整齐。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-lemma-243239",
+    "title": "钉针",
+    "url": "https://www.dpm.org.cn/lemmas/243239.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-kelin",
+  "title": "刻鳞针",
+  "aliases": [],
+  "questions": [],
+  "summary": "先铺长直针，再绣鳞羽状线条。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-229672",
+    "title": "顾绣五十三参图册：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/229672.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-pingjin",
+  "title": "平金",
+  "aliases": [],
+  "questions": [],
+  "summary": "金线铺出纹样，丝线钉固；故宫记载京绣、苏绣都曾采用此法。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-230670",
+    "title": "香色纱绣八团夔龙单袍：相关针法词条",
+    "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+   }
+  ]
+ },
+ {
+  "id": "stitch-zhengchuan",
+  "title": "正串",
+  "aliases": [],
+  "questions": [],
+  "summary": "纱地上的计数刺绣，针线方向与纬线垂直，按跨过的纬线根数称几丝串。",
+  "scope": "traditional-embroidery-general",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "dpm-lemma-245174",
+    "title": "正串",
+    "url": "https://www.dpm.org.cn/lemmas/245174.html"
+   }
+  ]
+ },
+ {
+  "id": "standard-gb",
+  "title": "GB/T 38029-2019《苏绣》",
+  "aliases": [
+   "GB/T 38029-2019"
+  ],
+  "questions": [],
+  "summary": "GB/T 38029-2019，名称《苏绣》。核验时目录标注现行；2019-08-30发布，2020-03-01实施，主管部门为中国纺织工业联合会。仅收录目录元数据。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "standard-gb",
+    "title": "GB/T 38029-2019 苏绣",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=EADE307A2B81C3ECF89679A3FD5D25E8"
+   }
+  ]
+ },
+ {
+  "id": "standard-db",
+  "title": "DB3205/T 1076-2023《苏式传统文化 苏绣技艺与文化传承指南》",
+  "aliases": [
+   "DB3205/T 1076-2023"
+  ],
+  "questions": [],
+  "summary": "DB3205/T 1076-2023，名称《苏式传统文化 苏绣技艺与文化传承指南》。核验时目录标注现行；2023-05-12发布，2023-05-19实施，主管部门为苏州市市场监督管理局。仅收录目录元数据。",
+  "scope": "suxiu",
+  "review": "official-source-paraphrase",
+  "expertReviewed": false,
+  "sources": [
+   {
+    "id": "standard-db",
+    "title": "DB3205/T 1076-2023 苏式传统文化 苏绣技艺与文化传承指南",
+    "url": "https://std.samr.gov.cn/db/search/stdDBDetailed?id=FBB7EB7A5351D7F1E05397BE0A0A096C"
+   }
+  ]
+ }
+]
