@@ -46,6 +46,7 @@ export const EmbroideryStudio: React.FC<EmbroideryStudioProps> = ({ param }) => 
           <strong>专业工作台</strong>
           <span>编辑图层、调整对象并保存工程</span>
         </a>
+        <a href="./workbench/"><strong>小梨工艺工作台</strong><span>分析区域、比较针迹并导出工艺图纸</span></a>
       </nav>
       <div hidden={!isWorkbench}>
         {(isWorkbench || visitedWorkbench) && (
@@ -72,3 +73,4 @@ export const EmbroideryStudio: React.FC<EmbroideryStudioProps> = ({ param }) => 
     </div>
   );
 };
+
