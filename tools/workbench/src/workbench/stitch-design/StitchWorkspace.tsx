@@ -1,3 +1,4 @@
+import {buildPlan} from './plan'
 /**
  * V3.5: 工艺设计工作区
  * StitchWorkspace.tsx
@@ -6,16 +7,9 @@
  */
 import { useState, useEffect } from 'react'
 import {useProjectStore} from '../../store/projectStore'
-import {regionMillimeters} from '../../pro-editor/tracing/regionMillimeters'
 import {signature,type PlannedProject} from '../../rendering/adapter/projectPlans'
-import {clipSegmentToRegion} from '../../embroidery/geometry/clipping'
-import { StitchSegment, EmbroideryRegionV2 } from '../../embroidery/stitch-types'
-import { generateStraightStitches } from '../../embroidery/stitches/straight'
-import { generateTaoStitches } from '../../embroidery/stitches/tao'
-import { generateGunStitches } from '../../embroidery/stitches/gun'
-import { diagnoseStitches } from '../../embroidery/diagnostics/boundary-check'
+import { StitchSegment } from '../../embroidery/stitch-types'
 import { exportStitchesJSON, exportStitchesCSV, exportStitchesSVG, downloadFile } from '../../embroidery/export/stitch-export'
-import { Point } from '../../embroidery/geometry/containment'
 
 type StitchType = 'straight' | 'tao' | 'gun'
 
@@ -30,8 +24,8 @@ export default function StitchWorkspace() {
   const [generating, setGenerating] = useState(false)
 
   const project=useProjectStore(s=>s.project) as import('../../pro-editor/embroidery/types').EmbroideryProject | null
-  const objects=project?.layers.filter(l=>l.visible).flatMap(l=>l.objects).filter(o=>'trace' in o && o.pathData) || []
-  const [selected,select]=useState('')
+  const objects=project?.layers.filter(l=>l.visible&&!l.locked).flatMap(l=>l.objects).filter(o=>'trace' in o && o.pathData) || []
+  const selected=useProjectStore(s=>s.selectedObjectIds[0]);const select=(id:string)=>useProjectStore.getState().selectObjects([id])
   const object=objects.find(o=>o.id===selected)||objects[0]
   useEffect(()=>{setStitches([]);setDiagnostic('')},[object,stitchType,angleDeg,spacingMm,stitchLengthMm,batches])
   function generate(){
@@ -40,43 +34,17 @@ export default function StitchWorkspace() {
     setDiagnostic('')
 
     try {
-      const {outer,holes}=regionMillimeters(project,object)
-      let result: StitchSegment[] = []
-
-      if (stitchType === 'straight') {
-        result = generateStraightStitches(outer, holes, {
-          angleDeg, spacingMm, stitchLengthMm
-        }, 42)
-      } else if (stitchType === 'tao') {
-        result = generateTaoStitches(outer, holes, {
-          angleDeg, spacingMm, stitchLengthMm,
-          batches, overlapMm: 1, lengthVariation: 0.3
-        }, 42)
-      } else if (stitchType === 'gun') {
-        const centerline = [...outer,outer[0]]
-        result = generateGunStitches(centerline, {
-          centerline, spacingMm, stitchLengthMm, curvatureShorten: 0.5
-        })
-      }
-
-      result=result.flatMap(s=>clipSegmentToRegion(s.startMm,s.endMm,outer,holes).map(({start,end})=>({...s,startMm:start,endMm:end,lengthMm:Math.hypot(end.x-start.x,end.y-start.y)}))).map((s,i)=>({...s,id:object.id+'-'+i,regionId:object.id,order:i}))
-      setStitches(result)
-      const path=(ring:Point[])=>ring.map((p,i)=>(i?'L':'M')+p.x+' '+p.y).join('')+'Z'
-      const area=(ring:Point[])=>Math.abs(ring.reduce((sum,p,i)=>{const q=ring[(i+1)%ring.length];return sum+p.x*q.y-p.y*q.x},0))/2
-      const region:EmbroideryRegionV2={id:object.id,name:object.name,color:object.fillColor,
-        outerPathMm:path(outer),holesMm:holes.map(path),areaMm2:area(outer)-holes.reduce((sum,h)=>sum+area(h),0),
-        layerId:project.layers.find(l=>l.objects.some(o=>o.id===object.id))!.id,sourceImageId:object.trace!.sourceId,
-        stitchType,directionDeg:angleDeg,spacingMm,stitchLengthMm,batchId:result[0]?.batchId||'',stitchSegments:result,
-        knots:[],isManualEdited:false,algorithmVersion:'3.7',seed:42}
+      const {region,diagnosis:diag}=buildPlan(project,object,stitchType,angleDeg,spacingMm,stitchLengthMm,batches)
+      const result=region.stitchSegments;setStitches(result)
       useProjectStore.getState().updateProject(p=>({...p,stitchPlans:{...(p as PlannedProject).stitchPlans,[object.id]:{region,signature:signature(project,object)}}}),'保存区域针迹计划')
 
       // 运行诊断
-      const diag = diagnoseStitches(result, object.id, outer, holes)
+
       const errors = diag.issues.filter(i => i.severity === 'error').length
       const warnings = diag.issues.filter(i => i.severity === 'warning').length
       setDiagnostic(
         `生成 ${result.length} 针 | 总长 ${diag.stats.totalLengthMm}mm | ` +
-        `错误 ${errors} | 警告 ${warnings} | 覆盖率 ${diag.stats.coveragePercent}%`
+        `错误 ${errors} | 警告 ${warnings} | 估算覆盖率 ${diag.stats.coveragePercent}%`
       )
 
     } catch(e){setStitches([]);setDiagnostic((e as Error).message)}
@@ -187,3 +155,7 @@ export default function StitchWorkspace() {
     </div>
   )
 }
+
+
+
+

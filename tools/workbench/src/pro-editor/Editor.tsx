@@ -1,3 +1,4 @@
+import {useProjectStore} from '../store/projectStore'
 import { useRef, useState } from 'react';
 import type { PointerEvent } from 'react';
 import type { DesignObject, EmbroideryProject, Layer, Point } from './embroidery/types';
@@ -16,7 +17,7 @@ const uid = () => crypto.randomUUID();
 export default function Editor({ project, change, startTrace = false }: Props) {
   const [tracing, setTracing] = useState(startTrace);
   const [active, setActive] = useState(project.layers[0]?.id || '');
-  const [selected, select] = useState<string[]>([]);
+  const selected=useProjectStore(s=>s.selectedObjectIds); const select=useProjectStore(s=>s.selectObjects);
   const [view, setView] = useState({ x: 0, y: 0, zoom: 1 });
   const [pan, setPan] = useState(false);
   const [message, say] = useState('');
@@ -472,3 +473,4 @@ export default function Editor({ project, change, startTrace = false }: Props) {
     </div>
   );
 }
+

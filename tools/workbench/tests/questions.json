@@ -1,0 +1,414 @@
+[
+  {
+    "question": "介绍苏绣",
+    "record": "suxiu"
+  },
+  {
+    "question": "介绍苏绣的地域范围",
+    "record": "suxiu-region"
+  },
+  {
+    "question": "介绍苏绣起源的证据边界",
+    "record": "history-origin"
+  },
+  {
+    "question": "介绍明代苏绣",
+    "record": "history-ming"
+  },
+  {
+    "question": "介绍清代苏州绣市",
+    "record": "history-qing"
+  },
+  {
+    "question": "介绍丁佩与《绣谱》",
+    "record": "history-dingpei"
+  },
+  {
+    "question": "介绍沈寿与《雪宧绣谱》",
+    "record": "history-shenshou"
+  },
+  {
+    "question": "介绍苏绣三大技法谱系",
+    "record": "craft-lineages"
+  },
+  {
+    "question": "介绍传统细绣",
+    "record": "craft-fine"
+  },
+  {
+    "question": "介绍仿真绣",
+    "record": "craft-simulation"
+  },
+  {
+    "question": "介绍平绣",
+    "record": "craft-plain"
+  },
+  {
+    "question": "介绍乱针绣",
+    "record": "craft-random"
+  },
+  {
+    "question": "介绍虚实乱针绣",
+    "record": "craft-virtual-random"
+  },
+  {
+    "question": "介绍双面绣",
+    "record": "craft-double"
+  },
+  {
+    "question": "介绍双面三异绣",
+    "record": "craft-double-three"
+  },
+  {
+    "question": "介绍发绣",
+    "record": "craft-hair"
+  },
+  {
+    "question": "介绍苏绣针法数量的官方概述",
+    "record": "term-stitch-count"
+  },
+  {
+    "question": "介绍精细雅洁",
+    "record": "term-style"
+  },
+  {
+    "question": "介绍苏绣工艺流程",
+    "record": "process-main"
+  },
+  {
+    "question": "介绍设计绣稿",
+    "record": "process-design"
+  },
+  {
+    "question": "介绍勾稿",
+    "record": "process-outline"
+  },
+  {
+    "question": "介绍染线",
+    "record": "process-dye"
+  },
+  {
+    "question": "介绍上绷",
+    "record": "process-frame"
+  },
+  {
+    "question": "介绍钉稿",
+    "record": "process-fix"
+  },
+  {
+    "question": "介绍配线",
+    "record": "process-match"
+  },
+  {
+    "question": "介绍刺绣",
+    "record": "process-embroider"
+  },
+  {
+    "question": "介绍下绷",
+    "record": "process-unframe"
+  },
+  {
+    "question": "介绍装裱",
+    "record": "process-mount"
+  },
+  {
+    "question": "介绍底料",
+    "record": "material-base"
+  },
+  {
+    "question": "介绍花线",
+    "record": "material-thread"
+  },
+  {
+    "question": "介绍绷架",
+    "record": "tool-frame"
+  },
+  {
+    "question": "介绍绷凳",
+    "record": "tool-bench"
+  },
+  {
+    "question": "介绍绣针",
+    "record": "tool-needle"
+  },
+  {
+    "question": "介绍搁手板",
+    "record": "tool-rest"
+  },
+  {
+    "question": "介绍苏绣欣赏品",
+    "record": "work-art"
+  },
+  {
+    "question": "介绍苏绣日用品",
+    "record": "work-daily"
+  },
+  {
+    "question": "介绍苏州刺绣研究所有限公司",
+    "record": "institution-suzhou"
+  },
+  {
+    "question": "介绍苏绣（无锡精微绣）",
+    "record": "branch-wuxi"
+  },
+  {
+    "question": "介绍无锡市民间艺术博物馆",
+    "record": "institution-wuxi"
+  },
+  {
+    "question": "介绍苏绣（南通仿真绣）",
+    "record": "branch-nantong"
+  },
+  {
+    "question": "介绍南通市沈寿艺术馆有限公司",
+    "record": "institution-nantong"
+  },
+  {
+    "question": "介绍苏绣（扬州刺绣）",
+    "record": "branch-yangzhou"
+  },
+  {
+    "question": "介绍扬州刺绣研究所有限公司",
+    "record": "institution-yangzhou"
+  },
+  {
+    "question": "介绍苏绣（常州乱针绣）",
+    "record": "branch-changzhou"
+  },
+  {
+    "question": "介绍常州市乱针绣行业协会",
+    "record": "institution-changzhou"
+  },
+  {
+    "question": "介绍无锡精微绣的微细表现",
+    "record": "craft-wuxi"
+  },
+  {
+    "question": "介绍沈绣",
+    "record": "craft-nantong"
+  },
+  {
+    "question": "介绍扬州水墨写意绣",
+    "record": "craft-yangzhou"
+  },
+  {
+    "question": "介绍常州乱针绣的线条组织",
+    "record": "craft-changzhou"
+  },
+  {
+    "question": "介绍李娥瑛",
+    "record": "inheritor-li-eying"
+  },
+  {
+    "question": "介绍顾文霞",
+    "record": "inheritor-gu-wenxia"
+  },
+  {
+    "question": "介绍姚建萍",
+    "record": "inheritor-yao-jianping"
+  },
+  {
+    "question": "介绍余福臻",
+    "record": "inheritor-yu-fuzhen"
+  },
+  {
+    "question": "介绍张玉英",
+    "record": "inheritor-zhang-yuying"
+  },
+  {
+    "question": "介绍蒋雪英",
+    "record": "inheritor-jiang-xueying"
+  },
+  {
+    "question": "介绍姚惠芬",
+    "record": "inheritor-yao-huifen"
+  },
+  {
+    "question": "介绍张美芳",
+    "record": "inheritor-zhang-meifang"
+  },
+  {
+    "question": "介绍赵红育",
+    "record": "inheritor-zhao-hongyu"
+  },
+  {
+    "question": "介绍金蕾蕾",
+    "record": "inheritor-jin-leilei"
+  },
+  {
+    "question": "介绍吴晓平",
+    "record": "inheritor-wu-xiaoping"
+  },
+  {
+    "question": "介绍孙燕云",
+    "record": "inheritor-sun-yanyun"
+  },
+  {
+    "question": "介绍平针",
+    "record": "stitch-plain"
+  },
+  {
+    "question": "介绍套针",
+    "record": "stitch-tao"
+  },
+  {
+    "question": "介绍平套针",
+    "record": "stitch-pingtao"
+  },
+  {
+    "question": "介绍集套针",
+    "record": "stitch-jitao"
+  },
+  {
+    "question": "介绍散套针",
+    "record": "stitch-santao"
+  },
+  {
+    "question": "介绍戗针",
+    "record": "stitch-qiang"
+  },
+  {
+    "question": "介绍接针",
+    "record": "stitch-jie"
+  },
+  {
+    "question": "介绍缠针",
+    "record": "stitch-chan"
+  },
+  {
+    "question": "介绍滚针",
+    "record": "stitch-gun"
+  },
+  {
+    "question": "介绍打籽针",
+    "record": "stitch-dazi"
+  },
+  {
+    "question": "介绍网针",
+    "record": "stitch-wang"
+  },
+  {
+    "question": "介绍网绣",
+    "record": "stitch-wangxiu"
+  },
+  {
+    "question": "介绍施针",
+    "record": "stitch-shi"
+  },
+  {
+    "question": "介绍斜缠针",
+    "record": "stitch-xiechan"
+  },
+  {
+    "question": "介绍松针",
+    "record": "stitch-song"
+  },
+  {
+    "question": "介绍钉线",
+    "record": "stitch-dingxian"
+  },
+  {
+    "question": "介绍擞和针",
+    "record": "stitch-souhe"
+  },
+  {
+    "question": "介绍鸡毛针",
+    "record": "stitch-jimao"
+  },
+  {
+    "question": "介绍钉针",
+    "record": "stitch-ding"
+  },
+  {
+    "question": "介绍刻鳞针",
+    "record": "stitch-kelin"
+  },
+  {
+    "question": "介绍平金",
+    "record": "stitch-pingjin"
+  },
+  {
+    "question": "介绍正串",
+    "record": "stitch-zhengchuan"
+  },
+  {
+    "question": "介绍GB/T 38029-2019《苏绣》",
+    "record": "standard-gb"
+  },
+  {
+    "question": "介绍DB3205/T 1076-2023《苏式传统文化 苏绣技艺与文化传承指南》",
+    "record": "standard-db"
+  },
+  {
+    "question": "分析当前作品",
+    "action": "inspect"
+  },
+  {
+    "question": "查看当前区域",
+    "action": "inspect"
+  },
+  {
+    "question": "推荐花瓣针法",
+    "action": "plan"
+  },
+  {
+    "question": "比较方案",
+    "action": "plan"
+  },
+  {
+    "question": "简化工艺",
+    "action": "plan"
+  },
+  {
+    "question": "改为叶脉方向",
+    "action": "plan"
+  },
+  {
+    "question": "修复越界针迹",
+    "action": "plan"
+  },
+  {
+    "question": "改为青绿配色",
+    "action": "palette"
+  },
+  {
+    "question": "推荐梨白配色",
+    "action": "palette"
+  },
+  {
+    "question": "推荐朱砂配色",
+    "action": "palette"
+  },
+  {
+    "question": "检查针迹问题",
+    "action": "diagnose"
+  },
+  {
+    "question": "诊断当前针迹",
+    "action": "diagnose"
+  },
+  {
+    "question": "查询上次试绣",
+    "action": "trials"
+  },
+  {
+    "question": "查看历史试绣记录",
+    "action": "trials"
+  },
+  {
+    "question": "生成工艺说明书",
+    "action": "report"
+  },
+  {
+    "question": "预览丝线仿真",
+    "action": "simulation"
+  },
+  {
+    "question": "导出工程",
+    "action": "export"
+  },
+  {
+    "question": "火星刺星针",
+    "action": "knowledge"
+  }
+]

@@ -50,7 +50,7 @@ export const useProjectStore = create<ProjectState>((set, get) => ({
   selectedLayerId: null,
   isDirty: false,
 
-  setProject: (p) => set({ project: p, past: [], future: [], isDirty: false }),
+  setProject: (p) => set({ project: p, selectedObjectIds: [], past: [], future: [], isDirty: false }),
 
   updateProject: (updater, label = '修改') => {
     const { project, past } = get()
@@ -142,3 +142,4 @@ export const useProjectStore = create<ProjectState>((set, get) => ({
   selectObjects: (ids) => set({ selectedObjectIds: ids }),
   selectLayer: (id) => set({ selectedLayerId: id })
 }))
+

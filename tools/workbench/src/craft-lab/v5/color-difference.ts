@@ -127,3 +127,30 @@ export function generateComparisonReport(
 
   return report
 }
+/** CIEDE2000, reference viewing conditions (kL=kC=kH=1). */
+export function deltaE00(p:{L:number;a:number;b:number}, q:typeof p){
+ const rad=Math.PI/180
+ const chroma=(v:typeof p)=>Math.hypot(v.a,v.b)
+ const mean=(chroma(p)+chroma(q))/2
+ const g=(1-Math.sqrt(mean**7/(mean**7+25**7)))/2
+ const c1=Math.hypot(p.a*(1+g),p.b),c2=Math.hypot(q.a*(1+g),q.b)
+ const hue=(v:typeof p)=>(Math.atan2(v.b,v.a*(1+g))/rad+360)%360
+ const h1=hue(p),h2=hue(q)
+ let dh=h2-h1
+ if(!c1||!c2)dh=0
+ else if(Math.abs(dh)>180)dh-=Math.sign(dh)*360
+ let h=(h1+h2)/2
+ if(!c1||!c2)h=h1+h2
+ else if(Math.abs(h1-h2)>180)h+=h<180?180:-180
+ const l=(p.L+q.L)/2,c=(c1+c2)/2
+ const t=1-.17*Math.cos((h-30)*rad)+.24*Math.cos(2*h*rad)+.32*Math.cos((3*h+6)*rad)-.2*Math.cos((4*h-63)*rad)
+ const dL=(q.L-p.L)/(1+.015*(l-50)**2/Math.sqrt(20+(l-50)**2))
+ const dC=(c2-c1)/(1+.045*c)
+ const dH=2*Math.sqrt(c1*c2)*Math.sin(dh*rad/2)/(1+.015*c*t)
+ const rt=-2*Math.sqrt(c**7/(c**7+25**7))*Math.sin(60*rad*Math.exp(-(((h-275)/25)**2)))
+ return Math.sqrt(dL*dL+dC*dC+dH*dH+rt*dC*dH)
+}
+export function hexDelta00(a:string,b:string){
+ const lab=(s:string)=>{const {r,g,b}=hexToRgb(s);return rgbToLab(r,g,b)}
+ return Number(deltaE00(lab(a),lab(b)).toFixed(2))
+}
