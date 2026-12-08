@@ -1,0 +1,308 @@
+{
+  "id": "pear-study-01",
+  "version": "1.0.0",
+  "name": "梨花春枝",
+  "createdAt": 0,
+  "updatedAt": 0,
+  "fabric": {
+    "id": "silk",
+    "name": "素绉缎",
+    "width": 240,
+    "height": 175,
+    "weave": "silk",
+    "threadCount": 40,
+    "color": "#faf5e9"
+  },
+  "threads": [
+    {
+      "id": "ivory",
+      "name": "绢白",
+      "brand": "",
+      "code": "",
+      "hexColor": "#fffaf0",
+      "category": "floss"
+    },
+    {
+      "id": "green",
+      "name": "叶绿",
+      "brand": "",
+      "code": "",
+      "hexColor": "#819674",
+      "category": "floss"
+    },
+    {
+      "id": "umber",
+      "name": "枝褐",
+      "brand": "",
+      "code": "",
+      "hexColor": "#735a43",
+      "category": "floss"
+    },
+    {
+      "id": "gold",
+      "name": "蕊金",
+      "brand": "",
+      "code": "",
+      "hexColor": "#dfb956",
+      "category": "floss"
+    }
+  ],
+  "layers": [
+    {
+      "id": "branch",
+      "name": "枝叶",
+      "objects": [
+        {
+          "id": "wood",
+          "name": "枝干",
+          "type": "path",
+          "pathData": "M67 305 Q165 259 261 170 L271 165 Q190 259 71 317 Z",
+          "fillColor": "#735a43",
+          "strokeColor": "#967d64",
+          "strokeWidth": 2,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0
+          },
+          "stitch": {
+            "type": "satin",
+            "direction": "follow",
+            "density": 0.7,
+            "threadId": "umber",
+            "layerHeight": 0
+          },
+          "pivot": {
+            "x": 260,
+            "y": 175
+          }
+        },
+        {
+          "id": "leaf",
+          "name": "春叶",
+          "type": "path",
+          "pathData": "M159 256 Q101 257 76 189 Q136 188 159 256 Z",
+          "fillColor": "#819674",
+          "strokeColor": "#967d64",
+          "strokeWidth": 2,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0
+          },
+          "stitch": {
+            "type": "satin",
+            "direction": "follow",
+            "density": 0.7,
+            "threadId": "green",
+            "layerHeight": 0
+          },
+          "pivot": {
+            "x": 260,
+            "y": 175
+          }
+        }
+      ],
+      "order": 0,
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "createdAt": 0
+    },
+    {
+      "id": "flower",
+      "name": "花瓣",
+      "objects": [
+        {
+          "id": "petal-0",
+          "name": "梨花瓣 1",
+          "type": "path",
+          "pathData": "M260 175 C236 169 194 122 208 90 C220 63 243 65 254 77 C276 52 312 74 305 103 C299 139 277 164 260 175 Z",
+          "fillColor": "#fffaf0",
+          "strokeColor": "#967d64",
+          "strokeWidth": 2,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0
+          },
+          "stitch": {
+            "type": "satin",
+            "direction": "follow",
+            "density": 0.7,
+            "threadId": "ivory",
+            "layerHeight": 0
+          },
+          "pivot": {
+            "x": 260,
+            "y": 175
+          }
+        },
+        {
+          "id": "petal-1",
+          "name": "梨花瓣 2",
+          "type": "path",
+          "pathData": "M260 175 C236 169 194 122 208 90 C220 63 243 65 254 77 C276 52 312 74 305 103 C299 139 277 164 260 175 Z",
+          "fillColor": "#fffaf0",
+          "strokeColor": "#967d64",
+          "strokeWidth": 2,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 72
+          },
+          "stitch": {
+            "type": "satin",
+            "direction": "follow",
+            "density": 0.7,
+            "threadId": "ivory",
+            "layerHeight": 0
+          },
+          "pivot": {
+            "x": 260,
+            "y": 175
+          }
+        },
+        {
+          "id": "petal-2",
+          "name": "梨花瓣 3",
+          "type": "path",
+          "pathData": "M260 175 C236 169 194 122 208 90 C220 63 243 65 254 77 C276 52 312 74 305 103 C299 139 277 164 260 175 Z",
+          "fillColor": "#fffaf0",
+          "strokeColor": "#967d64",
+          "strokeWidth": 2,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 144
+          },
+          "stitch": {
+            "type": "satin",
+            "direction": "follow",
+            "density": 0.7,
+            "threadId": "ivory",
+            "layerHeight": 0
+          },
+          "pivot": {
+            "x": 260,
+            "y": 175
+          }
+        },
+        {
+          "id": "petal-3",
+          "name": "梨花瓣 4",
+          "type": "path",
+          "pathData": "M260 175 C236 169 194 122 208 90 C220 63 243 65 254 77 C276 52 312 74 305 103 C299 139 277 164 260 175 Z",
+          "fillColor": "#fffaf0",
+          "strokeColor": "#967d64",
+          "strokeWidth": 2,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 216
+          },
+          "stitch": {
+            "type": "satin",
+            "direction": "follow",
+            "density": 0.7,
+            "threadId": "ivory",
+            "layerHeight": 0
+          },
+          "pivot": {
+            "x": 260,
+            "y": 175
+          }
+        },
+        {
+          "id": "petal-4",
+          "name": "梨花瓣 5",
+          "type": "path",
+          "pathData": "M260 175 C236 169 194 122 208 90 C220 63 243 65 254 77 C276 52 312 74 305 103 C299 139 277 164 260 175 Z",
+          "fillColor": "#fffaf0",
+          "strokeColor": "#967d64",
+          "strokeWidth": 2,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 288
+          },
+          "stitch": {
+            "type": "satin",
+            "direction": "follow",
+            "density": 0.7,
+            "threadId": "ivory",
+            "layerHeight": 0
+          },
+          "pivot": {
+            "x": 260,
+            "y": 175
+          }
+        }
+      ],
+      "order": 1,
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "createdAt": 0
+    },
+    {
+      "id": "center",
+      "name": "花蕊",
+      "objects": [
+        {
+          "id": "pollen",
+          "name": "花蕊",
+          "type": "path",
+          "pathData": "M247 175 A13 13 0 1 0 273 175 A13 13 0 1 0 247 175Z",
+          "fillColor": "#dfb956",
+          "strokeColor": "#967d64",
+          "strokeWidth": 2,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0
+          },
+          "stitch": {
+            "type": "satin",
+            "direction": "follow",
+            "density": 0.7,
+            "threadId": "gold",
+            "layerHeight": 0
+          },
+          "pivot": {
+            "x": 260,
+            "y": 175
+          }
+        }
+      ],
+      "order": 2,
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "createdAt": 0
+    }
+  ],
+  "settings": {
+    "canvasWidth": 480,
+    "canvasHeight": 350,
+    "gridSize": 10,
+    "snapToGrid": false,
+    "units": "mm"
+  }
+}

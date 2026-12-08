@@ -1,0 +1,124 @@
+.lh-editor {
+  display: grid;
+  grid-template-columns: minmax(145px, 190px) minmax(0, 1fr) minmax(150px, 200px);
+  gap: 0.7rem;
+  color: #423d34;
+  width: 100%;
+  align-items: start;
+}
+.lh-editor aside,
+.lh-editor section {
+  background: #fffcf4;
+  border: 1px solid #ddd3bf;
+  border-radius: 8px;
+  padding: 0.7rem;
+  min-width: 0;
+}
+.lh-editor h3 {
+  margin: 0.2rem 0 0.6rem;
+}
+.lh-editor button,
+.lh-tools button,
+.lh-file {
+  padding: 0.35rem 0.55rem;
+  border: 1px solid #b9ae99;
+  background: #fffdf7;
+  color: #39382d;
+  border-radius: 5px;
+  margin: 0.15rem;
+  cursor: pointer;
+}
+.lh-editor button[aria-pressed='true'] {
+  background: #e0e8d9;
+  border-color: #566f52;
+}
+.lh-editor button:disabled {
+  opacity: 0.5;
+}
+.lh-editor label {
+  display: block;
+  margin: 0.65rem 0;
+  font-size: 0.9rem;
+}
+.lh-editor input {
+  display: block;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.lh-layer {
+  display: block;
+  width: 95%;
+  text-align: left;
+}
+.lh-board {
+  display: block;
+  width: 100%;
+  height: clamp(260px, 55vh, 680px);
+  background: #e9e4d8;
+  touch-action: none;
+}
+.lh-selected {
+  filter: drop-shadow(0 0 2px #975036);
+}
+.lh-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-bottom: 0.45rem;
+}
+@media (max-width: 760px) {
+  .lh-editor {
+    grid-template-columns: 1fr 1fr;
+  }
+  .lh-editor section {
+    grid-column: 1/-1;
+    grid-row: 1;
+  }
+  .lh-board {
+    height: 36vh;
+  }
+  .lh-editor aside {
+    max-height: 45vh;
+    overflow: auto;
+  }
+}
+.lh-trace {
+  width: 100%;
+  min-width: 0;
+  overflow: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+.lh-trace-preview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+.lh-trace-preview figure {
+  min-width: 0;
+  margin: 0.4rem 0;
+}
+.lh-trace-preview img,
+.lh-trace-preview canvas,
+.lh-trace svg {
+  max-width: 100%;
+  height: auto;
+  max-height: 42vh;
+  background: #ece9e0;
+}
+.lh-trace fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.6rem 0;
+}
+.lh-trace label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+}
+.lh-trace input[type='number'] {
+  width: 5rem;
+}
