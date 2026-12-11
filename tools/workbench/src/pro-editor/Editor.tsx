@@ -10,12 +10,15 @@ type Props = {
   project: EmbroideryProject;
   change: (p: EmbroideryProject) => void;
   startTrace?: boolean;
+  onTraceChange?: (open: boolean) => void;
 };
 type Gesture = { start: Point; ids: string[]; pan: boolean; dx: number; dy: number };
 const uid = () => crypto.randomUUID();
 
-export default function Editor({ project, change, startTrace = false }: Props) {
-  const [tracing, setTracing] = useState(startTrace);
+export default function Editor({ project, change, startTrace = false, onTraceChange }: Props) {
+  const [localTrace, setLocalTrace] = useState(startTrace);
+  const tracing = onTraceChange ? startTrace : localTrace;
+  const setTracing = onTraceChange ?? setLocalTrace;
   const [active, setActive] = useState(project.layers[0]?.id || '');
   const selected=useProjectStore(s=>s.selectedObjectIds); const select=useProjectStore(s=>s.selectObjects);
   const [view, setView] = useState({ x: 0, y: 0, zoom: 1 });
