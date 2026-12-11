@@ -1,5 +1,6 @@
+import {search} from "./engine";
 import { useEffect, useRef, useState } from "react";
-export default function Model({ question, examples, suggest }) {
+export default function Model({ question, examples, suggest, cite }) {
   const [status, say] = useState(""),
     [ready, setReady] = useState(false),
     [busy, wait] = useState(false);
@@ -41,6 +42,15 @@ export default function Model({ question, examples, suggest }) {
         const { clearModelCache } = await import("./local-model");
         await clearModelCache();
         say("已清理模型缓存");
+      } else if(action==="evidence"){
+        const hits=search(question)
+        if(!hits.length){say("没有可引用的本地记录");return}
+        const ids=hits.map(r=>r.id)
+        const output=await session.current.answer([{role:"system",content:"根据给定资料选择最能回答问题的来源 ID。只输出结构化 command。资料不足返回空字符串。"}, {role:"user",content:JSON.stringify({question:question.slice(0,240),sources:hits.map(r=>({id:r.id,summary:r.summary.slice(0,240)}))})}],new AbortController().signal,ids)
+        if(token!==generation.current)return
+        const record=hits.find(r=>r.id===JSON.parse(output).command)
+        if(!record){say("模型未找到足够依据");return}
+        cite([record]);say("已按所选来源显示回答")
       } else {
         const answer = await session.current.answer(
           [
@@ -82,6 +92,7 @@ export default function Model({ question, examples, suggest }) {
       >
         解释我的指令
       </button>
+      <button disabled={!ready||busy||!question.trim()} onClick={()=>execute("evidence")}>按资料回答</button>
       <button onClick={stop}>停止</button>
       <button disabled={ready || busy} onClick={() => execute("clear")}>
         清理缓存
@@ -90,4 +101,5 @@ export default function Model({ question, examples, suggest }) {
     </details>
   );
 }
+
 

@@ -365,7 +365,7 @@
   },
   {
     "question": "修复越界针迹",
-    "action": "plan"
+    "action": "repair"
   },
   {
     "question": "改为青绿配色",

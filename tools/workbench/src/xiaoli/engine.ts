@@ -1,4 +1,6 @@
-import records from "./records.json";
+import core from "./records.json";
+import motifs from "./motifs.json";
+const records=[...core,...motifs];
 import MiniSearch from "minisearch";
 const tokens = (s: string) =>
   s.toLowerCase().match(/[a-z0-9]+|[\u3400-\u9fff]/g) || [];
@@ -23,6 +25,8 @@ export function search(question: string) {
     .slice(0, 5);
 }
 const commands = [
+  ["globalPalette",/^设计整图配色$/],
+  ["repair",/^修复越界针迹$/],
  ["parameters",/^查询已复核线距$/],
   ["tag",/^标注为(花瓣|叶片|枝干|羽毛|花蕊|未判定)$/],
   ["ensemble",/^推荐全作品针法$/],
@@ -33,7 +37,7 @@ const commands = [
   ["inspect", /^(分析|查看)(当前)?(作品|工程|区域)$/],
   [
     "plan",
-    /^(推荐(花瓣|区域)?针法|比较方案|简化工艺|改为叶脉方向|修复越界针迹)$/,
+    /^(推荐(花瓣|区域)?针法|比较方案|简化工艺|改为叶脉方向)$/,
   ],
   ["palette", /^(改为|推荐)(青绿|梨白|朱砂)配色$/],
   ["diagnose", /^(检查|诊断)(当前)?针迹(问题)?$/],
@@ -42,12 +46,24 @@ const commands = [
   ["simulation", /^预览丝线仿真$/],
   ["export", /^导出工程$/],
 ] as const;
+const proposals=new Set(['globalPalette','repair','tag','trial','plan','palette'])
+const regional=new Set(['repair','parameters','tag','threads','samples','swatches','trial','plan','palette','diagnose'])
+export const registry=commands.map(([name,pattern])=>({
+ name,pattern,permission:proposals.has(name)?'propose':'read',
+ scope:name==='globalPalette'?'editable-regions':regional.has(name)?'region':'project',
+ schema:{type:'object',properties:{command:{type:'string',pattern:pattern.source,maxLength:240}},required:['command'],additionalProperties:false}
+}))
+export function validateTool(value:unknown){
+ if(!value||typeof value!=='object'||Object.keys(value).length!==1||!('command' in value)||typeof value.command!=='string'||value.command.length>240)return undefined
+ const text=value.command
+ return registry.find(tool=>tool.pattern.test(text))
+}
 export function intent(q: string) {
   const text = q
     .trim()
     .replace(/^(?:小梨[，, ]*)?(?:请问|请)?(?:帮我|帮忙)?/, "")
     .replace(/[。？！?!]$/, "");
-  return commands.find(([, rx]) => rx.test(text))?.[0] || "knowledge";
+  return validateTool({command:text})?.name || "knowledge";
 }
 export function axis(points: { x: number; y: number }[]) {
   const n = points.length,
@@ -98,7 +114,7 @@ export function describeGeometry(
     holes.length +
     " 个孔洞 · " +
     rings.reduce((n, r) => n + r.length, 0) +
-    " 个轮廓节点 · 主轴 " +
+    " 个轮廓节点 · 数字轮廓复杂度 "+Math.round(100*(1-Math.min(1,4*Math.PI*Math.max(0,area(outer)-holes.reduce((s,h)=>s+area(h),0))/Math.max(1e-9,perimeter**2))))+"/100（同周长圆为零） · 主轴 " +
     axis(outer) +
     "°"
   );
@@ -108,3 +124,19 @@ export function describeGeometry(
 
 
 
+
+
+export function shapeHint(points:{x:number;y:number}[],color:string){
+ const theta=axis(points)*Math.PI/180
+ const u=points.map(p=>p.x*Math.cos(theta)+p.y*Math.sin(theta)),v=points.map(p=>-p.x*Math.sin(theta)+p.y*Math.cos(theta))
+ const extent=(a:number[])=>a.reduce((s,n)=>Math.max(s,n),-Infinity)-a.reduce((s,n)=>Math.min(s,n),Infinity)
+ const ratio=extent(u)/Math.max(1e-6,extent(v)),red=parseInt(color.slice(1,3),16),green=parseInt(color.slice(3,5),16),blue=parseInt(color.slice(5,7),16)
+ if(ratio>4)return '枝干'
+ if(ratio>1.4&&green>red&&green>=blue)return '叶片'
+ if(ratio<2.8&&red>green*1.12&&red>blue*1.05)return '花瓣'
+ return '未判定'
+}
+export function relatedKnowledge(tag:string){
+ const relation:Record<string,string[]>={花瓣:['stitch-santao','stitch-tao'],羽毛:['stitch-santao'],枝干:['stitch-gun'],叶片:['stitch-plain'],花蕊:['stitch-dazi']}
+ return (relation[tag]||[]).flatMap(id=>core.filter(row=>row.id===id))
+}

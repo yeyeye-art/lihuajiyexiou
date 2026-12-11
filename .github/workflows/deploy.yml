@@ -49,6 +49,7 @@ jobs:
           npm ci
           node tests/assistant.test.mjs
           npm run build -- --base ./ --outDir ../../_site/workbench --emptyOutDir
+          WORKBENCH_DIST=../../_site/workbench BROWSER_CHANNEL=chrome node tests/browser.cjs
 
       - name: Check Database and Normalization Drift
         run: git diff --exit-code content/ contracts/
@@ -74,4 +75,5 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
 

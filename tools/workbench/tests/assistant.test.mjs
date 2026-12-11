@@ -15,7 +15,7 @@ const {
   platform: "node",
   format: "esm",
 });
-const { intent, search, deltaE00, axis } = await import(
+const { intent, search, deltaE00, axis,validateTool,shapeHint,relatedKnowledge,registry } = await import(
   "data:text/javascript;base64," +
     Buffer.from(output.contents).toString("base64")
 );
@@ -85,3 +85,9 @@ console.log(
     unsupportedCommands: 30,
   }),
 );
+assert.equal(validateTool({command:'修复越界针迹'}).permission,'propose')
+for(const tool of registry){assert.equal(tool.schema.additionalProperties,false);assert.ok(tool.schema.properties.command.pattern)}
+for(const value of [null,[],{}, {command:9},{command:'改为青绿配色',id:'other'}, {command:'a'.repeat(241)}])assert.equal(validateTool(value),undefined)
+assert.ok(relatedKnowledge('羽毛').every(r=>r.sources.length&&r.summary.includes('翎毛')))
+assert.ok(search('介绍牡丹').some(r=>r.id==='motif-peony'&&r.sources.length))
+assert.equal(shapeHint([{x:0,y:1},{x:3,y:0},{x:6,y:1},{x:3,y:2}],'#479257'),'叶片')

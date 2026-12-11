@@ -1,0 +1,952 @@
+[
+  {
+    "id": "motif-pear",
+    "title": "梨花",
+    "aliases": [
+      "梨花"
+    ],
+    "questions": [],
+    "summary": "馆藏陈师曾作品以一枝梨花为题材；该条不证明梨花必然象征相守。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "pear-source",
+        "title": "陈师曾梨花图轴",
+        "url": "https://www.dpm.org.cn/collection/paint/231017.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-peony",
+    "title": "牡丹",
+    "aliases": [
+      "牡丹"
+    ],
+    "questions": [],
+    "summary": "官方牡丹展将牡丹联系于幸福、美满和富贵。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "peony-source",
+        "title": "天下无双品，人间第一花",
+        "url": "https://gugongzhanlan.dpm.org.cn/exhibitShare/2"
+      }
+    ]
+  },
+  {
+    "id": "motif-lotus",
+    "title": "莲花",
+    "aliases": [
+      "莲花"
+    ],
+    "questions": [],
+    "summary": "元代盘饰有莲池鸳鸯与缠枝莲；只能作为历史形态证据。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "lotus-source",
+        "title": "青花鸳鸯荷花（满池娇）纹花口盘",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226855.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-plum",
+    "title": "梅花",
+    "aliases": [
+      "梅花"
+    ],
+    "questions": [],
+    "summary": "属于四君子题材；品格解释针对该类题材，非苏绣专属。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "gentlemen-source",
+        "title": "五清",
+        "url": "https://www.dpm.org.cn/lemmas/241515.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-orchid",
+    "title": "兰草",
+    "aliases": [
+      "兰草"
+    ],
+    "questions": [],
+    "summary": "属于四君子题材；品格解释针对该类题材，非苏绣专属。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "gentlemen-source",
+        "title": "五清",
+        "url": "https://www.dpm.org.cn/lemmas/241515.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-bamboo",
+    "title": "竹叶",
+    "aliases": [
+      "竹叶"
+    ],
+    "questions": [],
+    "summary": "属于四君子题材；品格解释针对该类题材，非苏绣专属。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "gentlemen-source",
+        "title": "五清",
+        "url": "https://www.dpm.org.cn/lemmas/241515.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-fish",
+    "title": "鱼纹",
+    "aliases": [
+      "鱼"
+    ],
+    "questions": [],
+    "summary": "吉祥图案词条以鱼联系富足有余。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-butterfly",
+    "title": "蝶纹",
+    "aliases": [
+      "蝶"
+    ],
+    "questions": [],
+    "summary": "相向双蝶是喜相逢图案的一种，含义依赖成对组合。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "meeting-source",
+        "title": "黄色缂丝云蝠寿袷袍：喜相逢与八宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230507.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-bat",
+    "title": "蝠纹",
+    "aliases": [
+      "蝠"
+    ],
+    "questions": [],
+    "summary": "吉祥图案词条以蝙蝠谐福。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-cloud",
+    "title": "祥云",
+    "aliases": [
+      "祥云"
+    ],
+    "questions": [],
+    "summary": "建筑彩画讲座介绍祥云寄托吉祥愿望；不是苏绣专属证据。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "cloud-source",
+        "title": "紫禁城里的五色瑞光——建筑祥云彩画",
+        "url": "https://www.dpm.org.cn/gugongforum/detail/247422.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-fruit",
+    "title": "石榴纹",
+    "aliases": [
+      "石榴"
+    ],
+    "questions": [],
+    "summary": "石榴是三多纹组成之一，与多子祝愿有关；不用于推断用户生育意愿。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "three-source",
+        "title": "三多纹",
+        "url": "https://www.dpm.org.cn/lemmas/241996.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-ruyi",
+    "title": "如意云头",
+    "aliases": [
+      "如意云头"
+    ],
+    "questions": [],
+    "summary": "博物馆教育页介绍如意云头装饰与祈福祝颂。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "ruyi-source",
+        "title": "如意，如意，如我心意",
+        "url": "https://young.dpm.org.cn/article/562"
+      }
+    ]
+  },
+  {
+    "id": "motif-chrysanthemum",
+    "title": "菊",
+    "aliases": [
+      "菊"
+    ],
+    "questions": [],
+    "summary": "为四君子组合之一。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "gentlemen-source",
+        "title": "五清",
+        "url": "https://www.dpm.org.cn/lemmas/241515.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-pine",
+    "title": "松",
+    "aliases": [
+      "松"
+    ],
+    "questions": [],
+    "summary": "五清的增补元素之一。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "gentlemen-source",
+        "title": "五清",
+        "url": "https://www.dpm.org.cn/lemmas/241515.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-narcissus",
+    "title": "水仙",
+    "aliases": [
+      "水仙"
+    ],
+    "questions": [],
+    "summary": "五清的可选增补题材。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "gentlemen-source",
+        "title": "五清",
+        "url": "https://www.dpm.org.cn/lemmas/241515.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-scholar-rock",
+    "title": "奇石",
+    "aliases": [
+      "奇石"
+    ],
+    "questions": [],
+    "summary": "五清的可选增补题材。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "gentlemen-source",
+        "title": "五清",
+        "url": "https://www.dpm.org.cn/lemmas/241515.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-four-gentlemen",
+    "title": "四君子",
+    "aliases": [
+      "四君子"
+    ],
+    "questions": [],
+    "summary": "组合包含梅、兰、竹、菊。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "gentlemen-source",
+        "title": "五清",
+        "url": "https://www.dpm.org.cn/lemmas/241515.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-five-pure",
+    "title": "五清",
+    "aliases": [
+      "五清"
+    ],
+    "questions": [],
+    "summary": "在四君子之外增补松、水仙或奇石。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "gentlemen-source",
+        "title": "五清",
+        "url": "https://www.dpm.org.cn/lemmas/241515.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-peach",
+    "title": "寿桃",
+    "aliases": [
+      "寿桃"
+    ],
+    "questions": [],
+    "summary": "与佛手、石榴组合为三多。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "three-source",
+        "title": "三多纹",
+        "url": "https://www.dpm.org.cn/lemmas/241996.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-finger-citron",
+    "title": "佛手",
+    "aliases": [
+      "佛手"
+    ],
+    "questions": [],
+    "summary": "三多纹的组成。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "three-source",
+        "title": "三多纹",
+        "url": "https://www.dpm.org.cn/lemmas/241996.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-three-abundances",
+    "title": "三多纹",
+    "aliases": [
+      "三多"
+    ],
+    "questions": [],
+    "summary": "由佛手、寿桃、石榴组成。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "three-source",
+        "title": "三多纹",
+        "url": "https://www.dpm.org.cn/lemmas/241996.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-mandarin-duck",
+    "title": "鸳鸯",
+    "aliases": [
+      "鸳鸯"
+    ],
+    "questions": [],
+    "summary": "馆藏元代盘上描绘鸳鸯莲池。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "lotus-source",
+        "title": "青花鸳鸯荷花（满池娇）纹花口盘",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226855.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-heron",
+    "title": "鹭鸶",
+    "aliases": [
+      "鹭鸶"
+    ],
+    "questions": [],
+    "summary": "满池娇说明提及莲池小景中的鹭鸶。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "lotus-source",
+        "title": "青花鸳鸯荷花（满池娇）纹花口盘",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226855.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-lotus-pond",
+    "title": "满池娇",
+    "aliases": [
+      "满池娇"
+    ],
+    "questions": [],
+    "summary": "历史上用于池塘花鸟景色的图案名称。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "lotus-source",
+        "title": "青花鸳鸯荷花（满池娇）纹花口盘",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226855.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-lotus-scroll",
+    "title": "缠枝莲",
+    "aliases": [
+      "缠枝莲"
+    ],
+    "questions": [],
+    "summary": "该盘壁部以莲花和缠绕枝茎装饰。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "lotus-source",
+        "title": "青花鸳鸯荷花（满池娇）纹花口盘",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226855.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-diamond-brocade",
+    "title": "菱形锦纹",
+    "aliases": [
+      "菱形锦"
+    ],
+    "questions": [],
+    "summary": "该盘折沿的几何装饰。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "lotus-source",
+        "title": "青花鸳鸯荷花（满池娇）纹花口盘",
+        "url": "https://www.dpm.org.cn/collection/ceramic/226855.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-magpie",
+    "title": "喜鹊",
+    "aliases": [
+      "喜鹊"
+    ],
+    "questions": [],
+    "summary": "词条用喜鹊表达喜庆。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-whitehead",
+    "title": "白头翁",
+    "aliases": [
+      "白头翁"
+    ],
+    "questions": [],
+    "summary": "与牡丹组成富贵白头。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-deer",
+    "title": "鹿",
+    "aliases": [
+      "鹿"
+    ],
+    "questions": [],
+    "summary": "与鹤组成鹤鹿同春。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-crane",
+    "title": "鹤",
+    "aliases": [
+      "鹤"
+    ],
+    "questions": [],
+    "summary": "与鹿组成鹤鹿同春。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-lingzhi",
+    "title": "灵芝",
+    "aliases": [
+      "灵芝"
+    ],
+    "questions": [],
+    "summary": "杂宝元素，亦见灵仙祝寿组合。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-coin",
+    "title": "古钱",
+    "aliases": [
+      "古钱"
+    ],
+    "questions": [],
+    "summary": "杂宝纹中的器物元素。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-fangsheng",
+    "title": "方胜",
+    "aliases": [
+      "方胜"
+    ],
+    "questions": [],
+    "summary": "杂宝纹中的元素。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-qing",
+    "title": "磬",
+    "aliases": [
+      "磬"
+    ],
+    "questions": [],
+    "summary": "该袍双鱼衔磬表达吉庆有余。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-ingot",
+    "title": "元宝",
+    "aliases": [
+      "元宝"
+    ],
+    "questions": [],
+    "summary": "杂宝纹中的器物元素。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-scroll-book",
+    "title": "书",
+    "aliases": [
+      "书"
+    ],
+    "questions": [],
+    "summary": "杂宝纹中的元素。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-scroll-paint",
+    "title": "画",
+    "aliases": [
+      "画"
+    ],
+    "questions": [],
+    "summary": "杂宝纹中的元素。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-mugwort",
+    "title": "艾叶",
+    "aliases": [
+      "艾叶"
+    ],
+    "questions": [],
+    "summary": "杂宝纹中的植物元素。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-banana-leaf",
+    "title": "蕉叶",
+    "aliases": [
+      "蕉叶"
+    ],
+    "questions": [],
+    "summary": "杂宝纹中的植物元素。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-treasure",
+    "title": "杂宝纹",
+    "aliases": [
+      "杂宝"
+    ],
+    "questions": [],
+    "summary": "以多种吉祥物组合为装饰。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-ku-dragon",
+    "title": "夔龙",
+    "aliases": [
+      "夔龙"
+    ],
+    "questions": [],
+    "summary": "该袍主纹为团夔龙。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "auspicious-source",
+        "title": "香色纱绣八团夔龙单袍：吉祥图案与杂宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230670.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-floral-roundel",
+    "title": "团花",
+    "aliases": [
+      "团花"
+    ],
+    "questions": [],
+    "summary": "圆形组织的装饰图案。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "pattern-source",
+        "title": "青花釉里红凤穿花纹壮罐：缠枝、回纹、团花词条",
+        "url": "https://www.dpm.org.cn/collection/ceramic/227118.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-scrolling-branch",
+    "title": "缠枝纹",
+    "aliases": [
+      "缠枝"
+    ],
+    "questions": [],
+    "summary": "以枝蔓相互缠绕构成连续图案。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "pattern-source",
+        "title": "青花釉里红凤穿花纹壮罐：缠枝、回纹、团花词条",
+        "url": "https://www.dpm.org.cn/collection/ceramic/227118.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-meander",
+    "title": "回纹",
+    "aliases": [
+      "回"
+    ],
+    "questions": [],
+    "summary": "几何边饰的一种。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "pattern-source",
+        "title": "青花釉里红凤穿花纹壮罐：缠枝、回纹、团花词条",
+        "url": "https://www.dpm.org.cn/collection/ceramic/227118.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-lotus-petal",
+    "title": "莲瓣纹",
+    "aliases": [
+      "莲瓣"
+    ],
+    "questions": [],
+    "summary": "词条介绍莲花瓣在瓷器上的历史应用。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "pattern-source",
+        "title": "青花釉里红凤穿花纹壮罐：缠枝、回纹、团花词条",
+        "url": "https://www.dpm.org.cn/collection/ceramic/227118.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-peony-scroll",
+    "title": "缠枝牡丹",
+    "aliases": [
+      "缠枝牡丹"
+    ],
+    "questions": [],
+    "summary": "缠枝花纹的题材之一。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "pattern-source",
+        "title": "青花釉里红凤穿花纹壮罐：缠枝、回纹、团花词条",
+        "url": "https://www.dpm.org.cn/collection/ceramic/227118.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-meeting",
+    "title": "喜相逢",
+    "aliases": [
+      "喜相逢"
+    ],
+    "questions": [],
+    "summary": "相向双蝶、双喜鹊等组合形式。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "meeting-source",
+        "title": "黄色缂丝云蝠寿袷袍：喜相逢与八宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230507.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-long-life-character",
+    "title": "寿字纹",
+    "aliases": [
+      "寿字"
+    ],
+    "questions": [],
+    "summary": "云蝠寿袷袍中的文字纹样。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "meeting-source",
+        "title": "黄色缂丝云蝠寿袷袍：喜相逢与八宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230507.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-waves",
+    "title": "立水纹",
+    "aliases": [
+      "立水"
+    ],
+    "questions": [],
+    "summary": "服饰下摆的水脚与波浪装饰。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "meeting-source",
+        "title": "黄色缂丝云蝠寿袷袍：喜相逢与八宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230507.html"
+      }
+    ]
+  },
+  {
+    "id": "motif-eight-auspicious",
+    "title": "八吉祥",
+    "aliases": [
+      "八吉祥"
+    ],
+    "questions": [],
+    "summary": "具有佛教语境的八件吉祥供器组合，不在本版自动生成。",
+    "scope": "纹样文化",
+    "expertReviewed": false,
+    "review": "项目资料整理",
+    "sources": [
+      {
+        "id": "meeting-source",
+        "title": "黄色缂丝云蝠寿袷袍：喜相逢与八宝词条",
+        "url": "https://www.dpm.org.cn/collection/embroider/230507.html"
+      }
+    ]
+  }
+]

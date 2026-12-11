@@ -1,3 +1,4 @@
+import {repair,palettes,rules,RULE_VERSION} from './refinements.js';
 import Guide from './Guide.jsx';
 import {hexDelta00} from '../craft-lab/v5/color-difference';
 import { leafPlan } from "./leaf";
@@ -8,7 +9,7 @@ import { regionMillimeters } from "../pro-editor/tracing/regionMillimeters";
 import { buildPlan } from "../workbench/stitch-design/plan";
 import { visiblePlans, signature } from "../rendering/adapter/projectPlans";
 import { diagnoseStitches } from "../embroidery/diagnostics/boundary-check";
-import { axis, intent, search, describeGeometry } from "./engine";
+import { axis, intent, search, shapeHint, relatedKnowledge, describeGeometry } from "./engine";
 import { exportProject } from "../pro-editor/utils/projectIO";
 import { report, planHash } from "../craft-lab/v5/output.js";
 import "./panel.css";
@@ -23,7 +24,7 @@ const examples = [
   "查询上次试绣","查看分区色板","查找相似试绣",
   "生成工艺说明书",
   "预览丝线仿真",
-  "导出工程","推荐全作品针法","匹配工程线材","查询已复核线距",
+  "导出工程","推荐全作品针法","设计整图配色","匹配工程线材","查询已复核线距",
   "创建试绣任务",
 ];
 const colors = {
@@ -68,6 +69,11 @@ export default function Assistant({ navigate, mode }) {
     try {
       const plans = visiblePlans(p),
         action = intent(text);
+      if(action==='globalPalette'){
+        if(!objects.length)throw Error('请先生成描摹区域')
+        propose(palettes(objects).map(v=>({...v,project:p,anchor:o?.id})))
+        tell('作用范围为下列可见且未锁定的描摹区域，按原色亮度分配角色。');return
+      }
       if(action==='ensemble'){
         if(objects.length>40)throw Error('请分批分析，每次最多 40 个区域')
         const suggestions=objects.map(obj=>{
@@ -104,7 +110,7 @@ export default function Assistant({ navigate, mode }) {
                 (() => {
                   const { outer, holes } = regionMillimeters(p, o);
                   return (
-                    describeGeometry(outer, holes) +
+                    describeGeometry(outer, holes) + " · 物象候选 "+(o.semanticLabel||shapeHint(outer,o.fillColor))+"（可修正）" +
                     " · " +
                     (o.trace?.neighbors?.length || 0) +
                     " 个相邻分区"
@@ -184,6 +190,13 @@ export default function Assistant({ navigate, mode }) {
         const matches=(lab.observations||[]).filter(r=>r.region===o.id&&r.photo&&r.nextSpacing&&latest.get(r.id)?.decision==='认可本次样本参数')
         tell(matches.map(r=>r.nextSpacing+' mm · '+r.date+' · 制作人 '+r.author+' · 复核 '+latest.get(r.id).author+' · '+latest.get(r.id).note).join('\n')||'暂无当前区域带实物照片和人工复核的参数。');return
       }
+      if(action==='repair'){
+        if(!before)throw Error('该区域暂无有效计划')
+        const result=repair(before,outer,holes)
+        if(!result.count){tell('当前计划没有需要修复的几何问题');return}
+        propose([{project:p,id:o.id,region:result.region,blocked:!!result.remaining||!result.region.stitchSegments.length,label:'局部修复 '+result.count+' 个异常针段 · 复检 '+result.remaining+' 个问题'}])
+        tell('修复将裁切越界针段、分割过长针段并移除零长度针段。其余针段保留原坐标。');return
+      }
       if(action==='samples'){
         const area=before?.areaMm2, rows=(p.craftLab?.trials||[]).filter(t=>t.geometry&&area>0&&Math.abs(Math.log(t.geometry.area/area))<.45)
         tell(rows.map(t=>t.name+' · '+t.status+' · '+t.geometry.area.toFixed(1)+' mm²').join('\n')||'暂无带相似面积快照的试绣档案。');return
@@ -198,7 +211,7 @@ export default function Assistant({ navigate, mode }) {
         tell(hits.map(({t,d})=>[t.name,t.brand,t.code,'屏幕 ΔE00 '+d].filter(Boolean).join(' · ')).join('\n')||'当前工程没有带参考色的线材。');return
       }
       const base = { project: p, id: o.id };
-      const nameTag=o.semanticLabel||o.name.match(/花瓣|叶片|枝干|羽毛|花蕊/)?.[0]||'未判定'
+      const nameTag=o.semanticLabel||o.name.match(/花瓣|叶片|枝干|羽毛|花蕊/)?.[0]||shapeHint(outer,o.fillColor)
       if(action==='tag'){
         const tag=text.trim().match(/(花瓣|叶片|枝干|羽毛|花蕊|未判定)$/)?.[1]
         if(!tag)throw Error('请选择支持的物象标签')
@@ -214,7 +227,7 @@ export default function Assistant({ navigate, mode }) {
               id: crypto.randomUUID(),
               name: o.name + "试绣",
               region: o.name,
-              regionId: o.id,
+              regionId: o?.id,
               status: "待试绣",
               projectId: p.id,
               planHash: digest,geometry:{area:before.areaMm2,axis:angle,holes:holes.length},settings:{stitch:before.stitchType,spacing:before.spacingMm,direction:before.directionDeg},
@@ -261,12 +274,12 @@ export default function Assistant({ navigate, mode }) {
         ["均衡", nameTag==="枝干"?"gun":"tao", 1.5, 4, 2, angle],
         ["细节", "tao", 1, 3, 3, (angle + 15) % 180],
       ];
-      if (text.includes("花瓣")) cite(search("介绍套针"));
+      cite(relatedKnowledge(text.includes("花瓣")?"花瓣":nameTag));
       const choices = variants.map(
         ([label, type, spacing, length, batches, direction]) => {
           const { region, diagnosis } =
             text === "改为叶脉方向"
-              ? leafPlan(p, o, angle, 15 + batches * 5, spacing, length)
+              ? leafPlan(p, o, angle, 15 + batches * 5, spacing, length,guide?.project===p&&guide.object===o?guide.points:undefined)
               : buildPlan(p, o, type, direction, spacing, length, batches);
           const errors = diagnosis.issues.filter((i) => i.severity === "error");
           return {
@@ -307,17 +320,17 @@ export default function Assistant({ navigate, mode }) {
       !options.includes(c) ||
       c.blocked ||
       useProjectStore.getState().project !== c.project ||
-      o?.id !== c.id
+      o?.id !== (c.mapping?c.anchor:c.id)
     ) {
       clear();
       tell("工程或作用对象已变化，请重新生成候选");
       return;
     }
     const audit = {
-      ruleVersion: "6.0.1",
+      ruleVersion: RULE_VERSION,
       at: new Date().toISOString(),
-      regionId: o.id,
-      decision: accept ? "采纳" : "拒绝",
+      regionId: o?.id,
+      affected: c.mapping?.map(item=>item.id)||[c.id],decision: accept ? "采纳" : "拒绝",
       proposal: c.label,
     };
     if (!accept) {
@@ -338,6 +351,10 @@ export default function Assistant({ navigate, mode }) {
           ...previous,
           assistantHistory: [...(previous.assistantHistory || []), audit],
         };
+        if(c.mapping){
+          const changes=new Map(c.mapping.map(item=>[item.id,item.to]))
+          return {...current,layers:current.layers.map(l=>l.locked||!l.visible?l:{...l,objects:l.objects.map(obj=>changes.has(obj.id)?{...obj,fillColor:changes.get(obj.id)}:obj)})}
+        }
         if(c.tag)return {...current,layers:current.layers.map(l=>({...l,objects:l.objects.map(obj=>obj.id===c.id?{...obj,semanticLabel:c.tag}:obj)}))};
         return c.trial
           ? {
@@ -370,10 +387,10 @@ export default function Assistant({ navigate, mode }) {
                 },
               };
       },
-      "小梨 · " + o.name + " · " + c.label,
+      "小梨 · " + (c.mapping?"整图":o.name) + " · " + c.label,
     );
     clear();
-    tell("已应用到 " + o.name + "，可从工具栏撤销");
+    tell("已应用到 " + (c.mapping?"整图":o.name) + "，可从工具栏撤销");
   }
   return (
     <>
@@ -405,7 +422,7 @@ export default function Assistant({ navigate, mode }) {
             </select>
           </label>
           {o&&<label>物象标签 <select aria-label="建议物象标签" value={o.semanticLabel||""} onChange={e=>run("标注为"+e.target.value)}><option value="">选择或修正</option>{["花瓣","叶片","枝干","羽毛","花蕊","未判定"].map(v=><option key={v}>{v}</option>)}</select></label>}
-          {o&&<Guide key={o.id} project={p} object={o} onChange={angle=>{setGuide(angle==null?null:{object:o,project:p,angle});clear()}}/>}
+          {o&&<Guide key={o.id} project={p} object={o} onChange={(angle,points)=>{setGuide(angle==null?null:{object:o,project:p,angle,points});clear()}}/>}
           <form
             onSubmit={(e) => {
               e.preventDefault();
@@ -434,6 +451,7 @@ export default function Assistant({ navigate, mode }) {
             ))}
           </details>
           <Model
+            cite={items=>{clear();cite(items);tell("本地模型检索回答 · 以下文字来自项目资料")}}
             question={q}
             examples={examples}
             suggest={(text) => {
@@ -467,16 +485,17 @@ export default function Assistant({ navigate, mode }) {
                     }}
                   />
                 )}{" "}
-                {o?.name} · {c.label}
+                {c.mapping?"整图":o?.name} · {c.label}
               </p>
+              {c.mapping&&<ul>{c.mapping.map(v=><li key={v.id}>{v.name} · {v.from} → <span style={{borderBottom:"4px solid "+v.to}}>{v.to}</span></li>)}</ul>}
               <button
-                disabled={c.blocked || p !== c.project || o?.id !== c.id}
+                disabled={c.blocked || p !== c.project || o?.id !== (c.mapping?c.anchor:c.id)}
                 onClick={() => apply(c)}
               >
                 确认应用
               </button>
               <button
-                disabled={p !== c.project || o?.id !== c.id}
+                disabled={p !== c.project || o?.id !== (c.mapping?c.anchor:c.id)}
                 onClick={() => apply(c, false)}
               >
                 记录拒绝
@@ -490,7 +509,7 @@ export default function Assistant({ navigate, mode }) {
               .reverse()
               .map((h, i) => (
                 <p key={i}>
-                  {h.at} · {h.decision} · {h.proposal}
+                  {h.at} · 规则 {h.ruleVersion||"未记录"} · {h.decision} · {h.proposal} {rules[h.ruleVersion]?.repair==="regenerate-region"?"（历史区域重算法）":""}
                 </p>
               ))}
           </details>
@@ -499,6 +518,11 @@ export default function Assistant({ navigate, mode }) {
     </>
   );
 }
+
+
+
+
+
 
 
 

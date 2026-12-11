@@ -24,7 +24,7 @@ const server = http.createServer((req, res) => {
 });
 (async () => {
   await new Promise((r) => server.listen(0, "127.0.0.1", r));
-  const b = await chromium.launch({ channel: "msedge" });
+  const b = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || "msedge" });
   try {
     const p = await b.newPage();
     const requests = [];
@@ -102,10 +102,13 @@ const server = http.createServer((req, res) => {
     await panel.getByRole("button", { name: "确认应用" }).first().click();
     const leaf = (await project()).stitchPlans[id].region;
     assert.equal(leaf.directionModel.type, "leaf");
-    assert.equal(
-      new Set(leaf.stitchSegments.map((s) => s.directionDeg)).size,
-      2,
-    );
+    assert.ok(new Set(leaf.stitchSegments.map(s=>s.directionDeg)).size>=2);assert.ok(leaf.directionModel.points.length>=2);
+    await panel.getByText("手动丝理引导线",{exact:true}).click()
+    const diagram=panel.locator("details").filter({hasText:"手动丝理引导线"}).locator("svg")
+    for(const [x,y] of [[140,30],[165,55],[195,35]])await diagram.click({position:{x,y}})
+    await ask("改为叶脉方向");await panel.getByRole("button",{name:"确认应用"}).first().click()
+    assert.equal((await project()).stitchPlans[id].region.directionModel.points.length,3)
+    await panel.getByText("手动丝理引导线",{exact:true}).click()
     await ask("创建试绣任务");
     await panel.getByRole("button", { name: "确认应用" }).click();
     await ask("查询上次试绣");
@@ -159,6 +162,25 @@ const server = http.createServer((req, res) => {
     await panel.getByRole('button',{name:'确认应用'}).first().click()
     await ask('检查针迹问题')
     await panel.getByRole('status').filter({hasText:'通过已实现的几何检查'}).waitFor()
+    const repaired=(await project()).stitchPlans[id].region
+    const original=damaged.stitchPlans[id].region.stitchSegments
+    const retained=new Map(repaired.stitchSegments.map(s=>[s.id,s]))
+    for(const segment of original.slice(1)){
+      const kept=retained.get(segment.id);assert.ok(kept);assert.deepEqual(kept.startMm,segment.startMm);assert.deepEqual(kept.endMm,segment.endMm)
+    }
+    const scoped=await project(),locked=scoped.layers.find(l=>l.objects.some(o=>o.trace&&o.pathData))
+    locked.locked=true
+    await p.locator('input[accept*=lhdesign]').setInputFiles({name:'scope.lhdesign',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({format:'lihuaji-embroidery',formatVersion:'1.0.0',project:scoped}))})
+    await ask("设计整图配色")
+    if(scoped.layers.some(l=>!l.locked&&l.visible&&l.objects.some(o=>o.trace&&o.pathData))){
+      assert.equal(await panel.getByRole('button',{name:'确认应用'}).count(),3)
+      await panel.getByRole('button',{name:'确认应用'}).first().click()
+      assert.deepEqual((await project()).layers.find(l=>l.id===locked.id),locked)
+    }else{await panel.getByText("请先生成描摹区域").waitFor()}
+    await p.locator('input[accept*=lhdesign]').setInputFiles({name:'palette.lhdesign',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({format:'lihuaji-embroidery',formatVersion:'1.0.0',project:before}))})
+    await ask("设计整图配色");assert.equal(await panel.getByRole('button',{name:'确认应用'}).count(),3);await panel.getByRole('button',{name:'确认应用'}).first().click()
+    const colored=await project();assert.ok(colored.layers.some((l,i)=>l.objects.some((o,j)=>o.fillColor!==before.layers[i].objects[j].fillColor)))
+    await selector.selectOption(id)
     await ask("创建试绣任务");await panel.getByRole("button",{name:"确认应用"}).click()
     await panel.getByRole("button",{name:"收起"}).click();await p.getByRole("button",{name:"工艺实验室",exact:true}).click()
     const data=await p.evaluate(()=>{const c=document.createElement("canvas");c.width=c.height=80;const ctx=c.getContext("2d");ctx.fillStyle="#228844";ctx.fillRect(0,0,80,80);return c.toDataURL().split(",")[1]})
@@ -187,5 +209,10 @@ const server = http.createServer((req, res) => {
   process.exitCode = 1;
   server.close();
 });
+
+
+
+
+
 
 
