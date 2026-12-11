@@ -25,7 +25,7 @@ const examples = [
   "生成工艺说明书",
   "预览丝线仿真",
   "导出工程","推荐全作品针法","设计整图配色","匹配工程线材","查询已复核线距",
-  "创建试绣任务","文创设计建议",
+  "创建试绣任务","文创设计建议","查找资产 梨花",
 ];
 const colors = {
   青绿: ["#C8D6C9", "#7B9480", "#3F5A4F"],
@@ -69,6 +69,7 @@ export default function Assistant({ navigate, mode }) {
     try {
       const plans = visiblePlans(p),
         action = intent(text);
+      if(action==='library'){const {localSearch}=await import('../library/store');const hits=await localSearch(text.slice(text.indexOf('查找资产')+4).trim());tell(hits.map(r=>r.name+' · '+r.kind+' · '+r.rights).join('\n')||'本机资料库暂无匹配资产');return}
       if(action==='products'){const rows=p.products||[];tell(rows.length?rows.map(q=>q.name+' · '+q.w+' × '+q.h+' mm · '+(q.kind==='fan'?'建议在圆弧边缘预留装框空间':q.kind==='bag'||q.kind==='clutch'?'建议分别核对正反面及提手位置':'建议检查预留边缘与纹样比例')+' · 当前正面 '+q.front.items.length+' 个纹样').join('\n'):'请在文创设计中从已保存的针迹创建产品');return}
       if(action==='globalPalette'){
         if(!objects.length)throw Error('请先生成描摹区域')
@@ -519,14 +520,3 @@ export default function Assistant({ navigate, mode }) {
     </>
   );
 }
-
-
-
-
-
-
-
-
-
-
-

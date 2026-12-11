@@ -12,6 +12,7 @@ class ProjectDB extends Dexie {
     this.version(1).stores({
       projects: 'id, name, updatedAt'
     })
+    this.version(2).stores({assets:'id,hash,kind,updated,*deps', originals:'hash', revisions:'[id+rev],id,hash', folders:'id'})
   }
 }
 
