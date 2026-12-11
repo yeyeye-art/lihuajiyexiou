@@ -1,0 +1,39 @@
+.product-lab {
+  height: 100%;
+  overflow: auto;
+  padding: 1rem;
+  color: #304237;
+  background: #faf8f1;
+}
+.product-tools,
+.product-columns {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.product-columns > div {
+  flex: 1;
+  min-width: min(100%, 290px);
+}
+.product-lab label {
+  display: inline-flex;
+  gap: 0.4em;
+  align-items: center;
+  margin: 0.35em;
+  flex-wrap: wrap;
+}
+.product-lab input[type="number"] {
+  width: 6em;
+}
+.product-preview canvas {
+  width: 100%;
+  max-height: 52vh;
+  object-fit: contain;
+}
+.product-lab button {
+  margin: 0.25em;
+}
+.product-lab details {
+  padding: 0.6em;
+  border-top: 1px solid #d9d9c8;
+}

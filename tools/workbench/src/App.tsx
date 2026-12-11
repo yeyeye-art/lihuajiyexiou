@@ -1,3 +1,4 @@
+import Product from './product/Product'
 import Assistant from './xiaoli/Assistant'
 /**
  * 梨花季·专业译绣工坊 —— 主应用
@@ -19,7 +20,7 @@ import CraftLabWorkspace from './craft-lab/v5/CraftLab'
 import { EmbroideryRegionV2 } from './embroidery/stitch-types'
 import { useState } from 'react'
 
-type WorkMode = 'workbench' | 'tracing' | 'stitch' | 'simulation' | 'craft-lab'
+type WorkMode = 'workbench' | 'tracing' | 'stitch' | 'simulation' | 'craft-lab' | 'creative'
 
 export default function App() {
   const [mode, setMode] = useState<WorkMode>('workbench')
@@ -124,6 +125,7 @@ export default function App() {
         >
           工艺实验室
         </button>
+        <button onClick={()=>setMode('creative')}>文创设计</button>
         <div className="sep" />
         <button onClick={undo} disabled={!canUndo()}>↩ 撤销</button>
         <button onClick={redo} disabled={!canRedo()}>↪ 重做</button>
@@ -156,6 +158,7 @@ export default function App() {
           {project && <CraftLabWorkspace key={project.id} project={project} regions={visiblePlans(project)} change={fn=>updateProject(p=>({...p,craftLab:fn(("craftLab" in p ? p.craftLab : undefined) as Parameters<typeof fn>[0] ?? {materials:[],trials:[],reviews:[]})}),"更新工艺档案")} restore={async file=>{const next=await importProject(file);setProject(next);useProjectStore.setState({isDirty:true})}}/>}
         </div>
       )}
+      {mode==='creative' && <Product/>}
       {/* 状态栏 */}
       <div className="status-bar">
         <span>对象: {selectedObjectIds.length} 个选中</span>
@@ -165,6 +168,7 @@ export default function App() {
     </div>
   )
 }
+
 
 
 
