@@ -28,6 +28,8 @@ export default function StitchWorkspace() {
   const selected=useProjectStore(s=>s.selectedObjectIds[0]);const select=(id:string)=>useProjectStore.getState().selectObjects([id])
   const object=objects.find(o=>o.id===selected)||objects[0]
   useEffect(()=>{setStitches([]);setDiagnostic('')},[object,stitchType,angleDeg,spacingMm,stitchLengthMm,batches])
+  const preset=(object as typeof object & {assetStitchPreset?:{type:StitchType;direction:number;density:number}})?.assetStitchPreset
+  useEffect(()=>{if(preset&&['straight','tao','gun'].includes(preset.type)&&Number.isFinite(preset.direction)&&preset.density>0&&preset.density<=20){setStitchType(preset.type);setAngleDeg(preset.direction);setSpacingMm(preset.density)}},[object?.id,preset])
   function generate(){
     if(!object || !project)return
     setGenerating(true)
@@ -155,7 +157,3 @@ export default function StitchWorkspace() {
     </div>
   )
 }
-
-
-
-

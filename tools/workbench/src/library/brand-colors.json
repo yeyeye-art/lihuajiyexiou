@@ -1,0 +1,56 @@
+[
+  {
+    "id": "lh-1",
+    "name": "绢白",
+    "hex": "#F8F6EF",
+    "links": [
+      "https://github.com/yzou6525-ai/lihuaji/blob/main/assets/exhibition.js"
+    ],
+    "license": "Original site palette"
+  },
+  {
+    "id": "lh-2",
+    "name": "梨花白",
+    "hex": "#EDE9DF",
+    "links": [
+      "https://github.com/yzou6525-ai/lihuaji/blob/main/assets/exhibition.js"
+    ],
+    "license": "Original site palette"
+  },
+  {
+    "id": "lh-3",
+    "name": "青瓷绿",
+    "hex": "#C8D6C9",
+    "links": [
+      "https://github.com/yzou6525-ai/lihuaji/blob/main/assets/exhibition.js"
+    ],
+    "license": "Original site palette"
+  },
+  {
+    "id": "lh-4",
+    "name": "远山绿",
+    "hex": "#7B9480",
+    "links": [
+      "https://github.com/yzou6525-ai/lihuaji/blob/main/assets/exhibition.js"
+    ],
+    "license": "Original site palette"
+  },
+  {
+    "id": "lh-5",
+    "name": "墨竹绿",
+    "hex": "#3F5A4F",
+    "links": [
+      "https://github.com/yzou6525-ai/lihuaji/blob/main/assets/exhibition.js"
+    ],
+    "license": "Original site palette"
+  },
+  {
+    "id": "lh-6",
+    "name": "朱砂红",
+    "hex": "#C95A4A",
+    "links": [
+      "https://github.com/yzou6525-ai/lihuaji/blob/main/assets/exhibition.js"
+    ],
+    "license": "Original site palette"
+  }
+]

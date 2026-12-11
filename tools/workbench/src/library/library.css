@@ -1,0 +1,53 @@
+.asset-library {
+  height: 100%;
+  overflow: auto;
+  padding: 1rem;
+  color: #284435;
+  background: #faf8f2;
+}
+.asset-library label {
+  display: inline-flex;
+  gap: 0.35em;
+  align-items: center;
+  margin: 0.35em;
+  flex-wrap: wrap;
+}
+.asset-library button {
+  margin: 0.25em;
+}
+.asset-library fieldset {
+  padding: 0.6rem;
+  border: 1px solid #d6daca;
+}
+.asset-grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 1rem;
+}
+.asset-grid section {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.asset-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 5px;
+}
+.asset-cards label {
+  padding: 8px;
+  background: white;
+  border: 1px solid #ddded3;
+}
+.asset-cards img {
+  max-width: 80px;
+  max-height: 65px;
+}
+.asset-cards small {
+  display: block;
+  width: 100%;
+}
+@media (max-width: 700px) {
+  .asset-grid {
+    display: block;
+  }
+}

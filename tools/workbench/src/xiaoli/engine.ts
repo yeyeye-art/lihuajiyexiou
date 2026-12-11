@@ -25,6 +25,7 @@ export function search(question: string) {
     .slice(0, 5);
 }
 const commands = [
+ ["library",/^查找资产\s+.{1,100}$/],
  ["products",/^文创设计建议$/],
   ["globalPalette",/^设计整图配色$/],
   ["repair",/^修复越界针迹$/],
@@ -141,4 +142,3 @@ export function relatedKnowledge(tag:string){
  const relation:Record<string,string[]>={花瓣:['stitch-santao','stitch-tao'],羽毛:['stitch-santao'],枝干:['stitch-gun'],叶片:['stitch-plain'],花蕊:['stitch-dazi']}
  return (relation[tag]||[]).flatMap(id=>core.filter(row=>row.id===id))
 }
-
