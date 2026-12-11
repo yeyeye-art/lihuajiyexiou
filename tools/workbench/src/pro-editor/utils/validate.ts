@@ -1,3 +1,4 @@
+import {validateProducts} from '../../product/validate';
 import type { EmbroideryProject } from '../embroidery/types';
 import { safePaint, rasterURL } from './material';
 
@@ -10,7 +11,7 @@ export function validProject(p: EmbroideryProject): boolean {
     return true;
   }
   return (
-    !!p &&
+    !!p && validateProducts((p as EmbroideryProject & {products?:unknown}).products) &&
     typeof p.id === 'string' &&
     typeof p.name === 'string' &&
     positive(p.settings?.canvasWidth) &&
@@ -87,3 +88,4 @@ export function validProject(p: EmbroideryProject): boolean {
     )
   );
 }
+
